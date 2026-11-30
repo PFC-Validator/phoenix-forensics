@@ -9,7 +9,7 @@
 
 ## Immediate source(s)
 
-- https://philipp-payments.pages.dev/evidence/exhibits/authority/sources/AUTH-S14_terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k_migration_transactions.json
+- Original packet URL redacted for privacy.
 
 ## Upstream original source(s)
 

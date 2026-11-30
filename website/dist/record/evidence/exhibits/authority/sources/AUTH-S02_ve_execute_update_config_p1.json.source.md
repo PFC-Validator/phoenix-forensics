@@ -9,7 +9,7 @@
 
 ## Immediate source(s)
 
-- https://philipp-payments.pages.dev/evidence/exhibits/authority/sources/AUTH-S02_ve_execute_update_config_p1.json
+- Original packet URL redacted for privacy.
 
 ## Upstream original source(s)
 

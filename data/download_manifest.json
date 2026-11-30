@@ -1357,82 +1357,74 @@
   },
   {
     "file": "packet/evidence/exhibits/voting_record/mb_voting_record.csv",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/voting_record/mb_voting_record.csv"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/voting_record/mb_voting_record.csv"
   },
   {
     "file": "packet/evidence/exhibits/voting_record/mb_voting_record.json",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/voting_record/mb_voting_record.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/voting_record/mb_voting_record.json"
   },
   {
     "file": "packet/evidence/exhibits/voting_record/findings.txt",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/voting_record/findings.txt"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/voting_record/findings.txt"
   },
   {
     "file": "packet/evidence/source_index.json",
-    "url": "https://philipp-payments.pages.dev/evidence/source_index.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/source_index.json"
   },
   {
     "file": "packet/evidence/SHA256SUMS.txt",
-    "url": "https://philipp-payments.pages.dev/evidence/SHA256SUMS.txt"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/SHA256SUMS.txt"
   },
   {
     "file": "packet/evidence/transaction_chronology.json",
-    "url": "https://philipp-payments.pages.dev/evidence/transaction_chronology.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/transaction_chronology.json"
   },
   {
     "file": "packet/evidence/exhibits/current/board_config.json",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/current/board_config.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/current/board_config.json"
   },
   {
     "file": "packet/evidence/exhibits/current/board_members.json",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/current/board_members.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/current/board_members.json"
   },
   {
     "file": "packet/evidence/exhibits/current/proposal9.json",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/current/proposal9.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/current/proposal9.json"
   },
   {
     "file": "packet/evidence/exhibits/current/proposal9_votes.json",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/current/proposal9_votes.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/current/proposal9_votes.json"
   },
   {
     "file": "packet/evidence/exhibits/current/hub_info.json",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/current/hub_info.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/current/hub_info.json"
   },
   {
     "file": "packet/evidence/exhibits/current/ics20_info.json",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/current/ics20_info.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/current/ics20_info.json"
   },
   {
     "file": "packet/evidence/exhibits/current/hub_config.json",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/current/hub_config.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/current/hub_config.json"
   },
   {
     "file": "packet/evidence/exhibits/current/bylaws_current.pdf",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/current/bylaws_current.pdf"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/current/bylaws_current.pdf"
   },
   {
     "file": "packet/evidence/exhibits/legacy/Belege/E05c.json",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/legacy/Belege/E05c.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/legacy/Belege/E05c.json"
   },
   {
     "file": "packet/evidence/exhibits/legacy/Belege/E09a.json",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/legacy/Belege/E09a.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/legacy/Belege/E09a.json"
   },
   {
     "file": "packet/evidence/exhibits/legacy/Belege/E09b.json",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/legacy/Belege/E09b.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/legacy/Belege/E09b.json"
   },
   {
     "file": "packet/evidence/exhibits/legacy/Belege/E09c.json",
-    "url": "https://philipp-payments.pages.dev/evidence/exhibits/legacy/Belege/E09c.json"
-  },
-  {
-    "file": "packet/evidence/censorship-records/vegas-post-revision.json",
-    "url": "https://philipp-payments.pages.dev/evidence/censorship-records/vegas-post-revision.json"
-  },
-  {
-    "file": "packet/evidence/censorship-records/forum-thread-2026-10-19.json",
-    "url": "https://philipp-payments.pages.dev/evidence/censorship-records/forum-thread-2026-10-19.json"
+    "url": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/exhibits/legacy/Belege/E09c.json"
   }
 ]

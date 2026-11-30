@@ -9,7 +9,7 @@
 
 ## Immediate source(s)
 
-- https://philipp-payments.pages.dev/evidence/exhibits/current/registry_owner.json
+- Original packet URL redacted for privacy.
 
 ## Upstream original source(s)
 

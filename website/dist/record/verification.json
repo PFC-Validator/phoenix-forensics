@@ -1,7 +1,7 @@
 {
   "title": "Philipp public record — verification index",
   "generated_utc": "2026-10-26T09:01:35.885162+00:00",
-  "site": "https://philipp-payments.pages.dev",
+  "site": "https://phoenix-foundation-irregularities.pfc.zone/record/",
   "access": {
     "authentication": "none",
     "javascript_required": false,
@@ -11,45 +11,45 @@
   "pages": [
     {
       "title": "Overview",
-      "page": "https://philipp-payments.pages.dev/",
-      "text": "https://philipp-payments.pages.dev/readable/overview.txt",
+      "page": "https://phoenix-foundation-irregularities.pfc.zone/record/",
+      "text": "https://phoenix-foundation-irregularities.pfc.zone/record/readable/overview.txt",
       "text_sha256": "0da6c158c47599caaa4389f9092fe069fb1597b4515aa9f5f6360f80042493fd"
     },
     {
       "title": "Payments",
-      "page": "https://philipp-payments.pages.dev/payments/",
-      "text": "https://philipp-payments.pages.dev/readable/payments.txt",
+      "page": "https://phoenix-foundation-irregularities.pfc.zone/record/payments/",
+      "text": "https://phoenix-foundation-irregularities.pfc.zone/record/readable/payments.txt",
       "text_sha256": "61a87fa051b3f85b57310b16c9699b1016fb5a033c2179fe0f096e4c00baa373"
     },
     {
       "title": "Power consolidation",
-      "page": "https://philipp-payments.pages.dev/history/",
-      "text": "https://philipp-payments.pages.dev/readable/history.txt",
+      "page": "https://phoenix-foundation-irregularities.pfc.zone/record/history/",
+      "text": "https://phoenix-foundation-irregularities.pfc.zone/record/readable/history.txt",
       "text_sha256": "62ba135275bb965a63574d55d3ee9fcf24707438ae7cf6c6615dd739ad0fd4b1"
     },
     {
       "title": "Accountability",
-      "page": "https://philipp-payments.pages.dev/handover/",
-      "text": "https://philipp-payments.pages.dev/readable/handover.txt",
+      "page": "https://phoenix-foundation-irregularities.pfc.zone/record/handover/",
+      "text": "https://phoenix-foundation-irregularities.pfc.zone/record/readable/handover.txt",
       "text_sha256": "479ce34a8446f2b67441efff963c2eeb75e32c7f31ad652b685782d4646cf4f6"
     },
     {
       "title": "Supporting records",
-      "page": "https://philipp-payments.pages.dev/evidence/",
-      "text": "https://philipp-payments.pages.dev/readable/evidence.txt",
+      "page": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/",
+      "text": "https://phoenix-foundation-irregularities.pfc.zone/record/readable/evidence.txt",
       "text_sha256": "1ad462c555b93f4db549c60a1ea295a1df6f6352e5a29eea5e92c739b5184bf4"
     },
     {
       "title": "Sources",
-      "page": "https://philipp-payments.pages.dev/sources/",
-      "text": "https://philipp-payments.pages.dev/readable/sources.txt",
+      "page": "https://phoenix-foundation-irregularities.pfc.zone/record/sources/",
+      "text": "https://phoenix-foundation-irregularities.pfc.zone/record/readable/sources.txt",
       "text_sha256": "0d8c34b6d172f68b672e2482caf7b9f90f646a6506be9e4c96269884d3d69dcb"
     }
   ],
   "datasets": [
     {
       "title": "Source index and acquisition details",
-      "url": "https://philipp-payments.pages.dev/history/sources/source-index.json",
+      "url": "https://phoenix-foundation-irregularities.pfc.zone/record/history/sources/source-index.json",
       "bytes": 189873,
       "sha256": "959883b0105b78c4615a98c1c8ef461ddfb6696f6c55580622074c735f0d6214",
       "original_source_sha256": "facb12f813bcced913339032d0c3a4152ffdeffcf2eeba95636cd20a913721e0",
@@ -57,43 +57,43 @@
     },
     {
       "title": "Historical price evidence",
-      "url": "https://philipp-payments.pages.dev/history/sources/historical-prices.json",
+      "url": "https://phoenix-foundation-irregularities.pfc.zone/record/history/sources/historical-prices.json",
       "bytes": 325182,
       "sha256": "57c6f3243c65d7d24a01f3f7faba92c4f45031143b4b8d2dae330e402d295feb"
     },
     {
       "title": "Payment schedule and transaction records",
-      "url": "https://philipp-payments.pages.dev/data/payment-schedule.json",
+      "url": "https://phoenix-foundation-irregularities.pfc.zone/record/data/payment-schedule.json",
       "bytes": 18463,
       "sha256": "2ad50e70563f779413cb8d9932120dda90de7221dfee222c2122da8a89a69b16"
     },
     {
       "title": "Fee reconciliation",
-      "url": "https://philipp-payments.pages.dev/data/fee-reconciliation.json",
+      "url": "https://phoenix-foundation-irregularities.pfc.zone/record/data/fee-reconciliation.json",
       "bytes": 6189,
       "sha256": "1875583d4b8d21018a5f7a08082d8ef4239b387f1fd761231893f9662388e9de"
     },
     {
       "title": "Validator stake dependence",
-      "url": "https://philipp-payments.pages.dev/history/sources/stake-dependence.json",
+      "url": "https://phoenix-foundation-irregularities.pfc.zone/record/history/sources/stake-dependence.json",
       "bytes": 10417,
       "sha256": "804ff418e0f33d8cf61aa2aca5aad758339a708744b69b0789f541ea1f280e74"
     },
     {
       "title": "Native hub vote evidence",
-      "url": "https://philipp-payments.pages.dev/history/sources/hub-native-vote-use.json",
+      "url": "https://phoenix-foundation-irregularities.pfc.zone/record/history/sources/hub-native-vote-use.json",
       "bytes": 115548,
       "sha256": "275575f46a319b63aa430ff92ca0fcfca3416a1c2ec2eecacd0c1c6c2b3f0279"
     },
     {
       "title": "Forum author statements",
-      "url": "https://philipp-payments.pages.dev/history/sources/forum-statements.json",
+      "url": "https://phoenix-foundation-irregularities.pfc.zone/record/history/sources/forum-statements.json",
       "bytes": 36662,
       "sha256": "7ae5e6cdd141af59ba519d50c6c44516ebe8fa344e9e8d999ccffc9ba156016e"
     },
     {
       "title": "Historical USD table",
-      "url": "https://philipp-payments.pages.dev/history/historical-usd.csv",
+      "url": "https://phoenix-foundation-irregularities.pfc.zone/record/history/historical-usd.csv",
       "bytes": 311337,
       "sha256": "beac2e7d71ddc735e2216b46a7e00f4fcf17a278868dee3390a8452f422ee787"
     }
@@ -110,9 +110,9 @@
   "preservation": {
     "original_repository": "https://github.com/phoenix-directive/docs",
     "mirror": "https://github.com/terra2backup/Terra_Backup",
-    "history_manifest": "https://philipp-payments.pages.dev/history/manifest.json",
-    "history_checksums": "https://philipp-payments.pages.dev/history/SHA256SUMS.txt",
-    "forum_archives": "https://philipp-payments.pages.dev/evidence/#forum-records"
+    "history_manifest": "https://phoenix-foundation-irregularities.pfc.zone/record/history/manifest.json",
+    "history_checksums": "https://phoenix-foundation-irregularities.pfc.zone/record/history/SHA256SUMS.txt",
+    "forum_archives": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/#forum-records"
   },
-  "publication_note": "This publication omits personal-identification material and personal-allegation galleries. Curated source guides replace the original commentary; the older editorial chronology is omitted. Amounts and transaction references in retained financial datasets are unchanged."
+  "publication_note": "This publication omits personal-identification material and personal-allegation galleries. Curated source guides replace the original commentary; the older editorial chronology is omitted. This index links to retained copies in the published record library. Amounts and transaction references in retained financial datasets are unchanged."
 }

@@ -1,0 +1,90 @@
+{
+  "checked_utc_date": "2026-11-30",
+  "chain_id": "phoenix-1",
+  "contract": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+  "original_inputs": [
+    {
+      "input": "121-contract target and keeper exclusion roster",
+      "locator_as_cited_in_earlier_gist_revision": "eris-check/onchain/targets.json",
+      "public_copy_located": false
+    },
+    {
+      "input": "Cohort metrics and named wallet list",
+      "locator_as_cited_in_earlier_gist_revision": "onchain/data/usage/metrics.json",
+      "public_copy_located": false
+    },
+    {
+      "input": "Wallet-level totals and older associated flag",
+      "locator_as_cited_in_earlier_gist_revision": "wallet_totals.csv",
+      "public_copy_located": false
+    },
+    {
+      "input": "Funding classification joins",
+      "locator_as_cited_in_earlier_gist_revision": "onchain/data/analysis/top_wallets.db",
+      "public_copy_located": false
+    }
+  ],
+  "input_locator_revision": "https://gist.github.com/Cordtus/51473a22df5c22a2536559595f8bc651/e212eb9c6f631e5bd3d64e9c36aaaa83826b1494",
+  "provider_checks": {
+    "mintscan": {
+      "url": "https://apis.mintscan.io/v1/terra/accounts/terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk/transactions?take=20",
+      "unauthenticated_http_status": 401,
+      "documentation_url": "https://docs.mintscan.io/apis"
+    },
+    "terra_fcd": {
+      "url": "https://phoenix-fcd.terra.dev/v1/txs?limit=10",
+      "newest_global_transaction_timestamp_utc": "2025-01-07T06:29:58Z",
+      "newest_global_transaction_height": 13737879
+    },
+    "publicnode": {
+      "status_url": "https://terra-rpc.publicnode.com/status",
+      "earliest_block_on_checked_node": "22711258",
+      "earliest_block_timestamp_utc": "2026-09-06T06:14:04.143628121Z",
+      "earliest_hub_wasm_event_height_observed_across_probes": "21579035",
+      "probes": [
+        {
+          "url": "https://terra-rpc.publicnode.com/tx_search?query=%22wasm._contract_address%3D%27terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk%27%22&per_page=1&order_by=%22asc%22",
+          "total": "2460",
+          "rows": [
+            {
+              "height": "22712035",
+              "hash": "22984543BABA2E0668671F51DAD49A8E457E7B288D6598114EAC7FEF376C6D92"
+            }
+          ]
+        },
+        {
+          "url": "https://terra-rpc.publicnode.com/tx_search?query=%22execute._contract_address%3D%27terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk%27%22&per_page=1&order_by=%22asc%22",
+          "total": "2459",
+          "rows": [
+            {
+              "height": "22712035",
+              "hash": "22984543BABA2E0668671F51DAD49A8E457E7B288D6598114EAC7FEF376C6D92"
+            }
+          ]
+        },
+        {
+          "url": "https://terra-rpc.publicnode.com/tx_search?query=%22wasm._contract_address%3D%27terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk%27+AND+tx.height+%3E+13737879+AND+tx.height+%3C+21579035%22&per_page=1&order_by=%22asc%22",
+          "total": "0",
+          "rows": []
+        },
+        {
+          "url": "https://terra-rpc.publicnode.com/tx_search?query=%22execute._contract_address%3D%27terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk%27+AND+tx.height+%3E+13737879+AND+tx.height+%3C+21579035%22&per_page=1&order_by=%22asc%22",
+          "total": "0",
+          "rows": []
+        }
+      ]
+    },
+    "tdrsys_lcd": {
+      "url": "https://terra2.tdrsys.com/cosmos/tx/v1beta1/txs?query=wasm._contract_address%3D%27terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk%27&limit=1&page=1&order_by=ORDER_BY_ASC",
+      "total": "1121",
+      "rows": [
+        {
+          "height": "23507002",
+          "timestamp": "2026-10-29T12:04:59Z",
+          "txhash": "87A646FB091C95613A93BBFDF390E3135961DFAD59CFF890406402555C4301C4"
+        }
+      ]
+    }
+  },
+  "assessment": "The accessible queries leave a coverage gap after the Terra FCD freeze and return variable recent windows. Empty indexed results describe the provider response. Original case-level inclusion, association classifications and prices are unavailable from the cited material."
+}

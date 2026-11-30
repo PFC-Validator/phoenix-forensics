@@ -11,6 +11,10 @@ import unicodedata
 SURNAME = re.compile(r'\bmager\b', re.I)
 IDENTITY_REFERENCE = re.compile(r'public[-_]identity|public name and account records|author/account record', re.I)
 TEXT_EXTENSIONS = {'.html', '.json', '.csv', '.txt', '.js', '.css', '.svg', '.rs'}
+PACKET_HOST = 'philipp-payments.pages.dev'
+PACKET_ORIGIN = re.compile(r'https?://' + re.escape(PACKET_HOST) + r'(?=/|")/?', re.I)
+PACKET_LOCATOR = re.compile(r'''(?:https?://|//)?\b''' + re.escape(PACKET_HOST) + r'''(?:[/?#][^\s<>"'`\]\)]*)?''', re.I)
+PUBLIC_RECORD_URL = 'https://phoenix-foundation-irregularities.pfc.zone/record/'
 DROP = object()
 
 def first_name_only(text):
@@ -88,6 +92,16 @@ class Readable(HTMLParser):
         text = re.sub(r'[ \t]+', ' ', text)
         return re.sub(r'\n\s*\n(?:\s*\n)+', '\n\n', text).strip() + '\n'
 
+def packet_link_files(dist):
+    host = PACKET_HOST.encode()
+    return [path for path in dist.rglob('*') if path.is_file() and host in path.read_bytes().lower()]
+
+
+def record_path(value):
+    """Resolve both original packet paths and the published record URLs."""
+    return urlparse(value).path.removeprefix('/record/').lstrip('/')
+
+
 def apply_privacy(dist):
     dist = Path(dist)
     removed, modified = [], set()
@@ -96,6 +110,13 @@ def apply_privacy(dist):
         if re.search(r'public[-_]identity', path.name, re.I):
             path.unlink()
             removed.append(str(path.relative_to(dist)))
+            continue
+        if path.name.endswith('.source.md'):
+            original = path.read_text()
+            cleaned = PACKET_LOCATOR.sub('Original packet URL redacted for privacy.', original)
+            if cleaned != original:
+                path.write_text(cleaned)
+                modified.add(path)
             continue
         if path.suffix not in TEXT_EXTENSIONS: continue
         original = path.read_text()
@@ -119,7 +140,7 @@ def apply_privacy(dist):
         source = dist/'record'/route/'index.html'
         target = dist/'record/readable'/f'{name}.txt'
         if source.exists() and target.exists():
-            parser = Readable('https://phoenix-foundation-irregularities.pfc.zone/record/'+route)
+            parser = Readable(PUBLIC_RECORD_URL + route)
             parser.feed(source.read_text())
             target.write_text(parser.text())
             modified.add(target)
@@ -141,19 +162,20 @@ def apply_privacy(dist):
     manifest = dist/'record/verification.json'
     if manifest.exists():
         data = json.loads(manifest.read_text())
-        data['publication_note'] = 'This publication omits personal-identification material and personal-allegation galleries. Curated source guides replace the original commentary; the older editorial chronology is omitted. Amounts and transaction references in retained financial datasets are unchanged.'
+        data['publication_note'] = 'This publication omits personal-identification material and personal-allegation galleries. Curated source guides replace the original commentary; the older editorial chronology is omitted. This index links to retained copies in the published record library. Amounts and transaction references in retained financial datasets are unchanged.'
         for entry in data.get('pages', []):
-            target = dist/'record'/urlparse(entry.get('text', '')).path.lstrip('/')
+            target = dist/'record'/record_path(entry.get('text', ''))
             if target.is_file(): entry['text_sha256'] = hashlib.sha256(target.read_bytes()).hexdigest()
         for entry in data.get('datasets', []):
-            target = dist/'record'/urlparse(entry.get('url', '')).path.lstrip('/')
+            target = dist/'record'/record_path(entry.get('url', ''))
             if target.is_file() and 'sha256' in entry:
                 actual = hashlib.sha256(target.read_bytes()).hexdigest()
                 if actual != entry['sha256']:
                     entry.setdefault('original_source_sha256', entry['sha256'])
                     entry['sha256'] = actual
                     entry['handling'] = 'Published copy with privacy edits.'
-        manifest.write_text(json.dumps(data, ensure_ascii=False, indent=2))
+        published = json.dumps(data, ensure_ascii=False, indent=2)
+        manifest.write_text(PACKET_ORIGIN.sub(PUBLIC_RECORD_URL, published))
 
     for manifest in dist.rglob('manifest.json'):
         data = json.loads(manifest.read_text())
@@ -180,5 +202,6 @@ def apply_privacy(dist):
         if path.is_file() and path.suffix in TEXT_EXTENSIONS:
             text = unicodedata.normalize('NFKC', unescape(path.read_text()))
             if SURNAME.search(text) or IDENTITY_REFERENCE.search(text): failures.append(str(path.relative_to(dist)))
+    failures.extend(str(path.relative_to(dist)) for path in packet_link_files(dist))
     if failures: raise RuntimeError('Publication privacy check failed in: '+', '.join(failures))
     return {'removed_artifacts':removed, 'edited_files':len(modified), 'remaining_surname_or_disclosure_references':0}

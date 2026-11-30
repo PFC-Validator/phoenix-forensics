@@ -9,7 +9,7 @@
 
 ## Immediate source(s)
 
-- https://philipp-payments.pages.dev/evidence/exhibits/authority/tests/registry_role_changes.json
+- Original packet URL redacted for privacy.
 
 ## Upstream original source(s)
 

@@ -9,7 +9,7 @@
 
 ## Immediate source(s)
 
-- https://philipp-payments.pages.dev/evidence/exhibits/authority/sources/AUTH-S16_upgrade_wallet_admin_acquisitions_archive_001.json
+- Original packet URL redacted for privacy.
 
 ## Upstream original source(s)
 

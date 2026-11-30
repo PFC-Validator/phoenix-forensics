@@ -9,7 +9,7 @@
 
 ## Immediate source(s)
 
-- https://philipp-payments.pages.dev/evidence/exhibits/current/asset_staking__stable.json
+- Original packet URL redacted for privacy.
 
 ## Upstream original source(s)
 

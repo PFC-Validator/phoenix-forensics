@@ -8,7 +8,7 @@
 
 ## Immediate source(s)
 
-- https://philipp-payments.pages.dev/evidence/SHA256SUMS.txt
+- Original packet URL redacted for privacy.
 
 ## Upstream original source(s)
 

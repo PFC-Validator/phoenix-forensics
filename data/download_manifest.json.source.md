@@ -1,7 +1,7 @@
 # Source and provenance
 
 - **Artifact:** `data/download_manifest.json`
-- **SHA-256:** `62b37939c76c6ec8aa29dd8570afe5363d8a3edc67652214d31c55b692c92fb9`
+- **SHA-256:** `926428b54a5cf9dcf80fbb0ed7679e3164d14c22b995aa0888865e4c7770fd74`
 - **Artifact timestamp (UTC):** 2026-10-26T13:36:21.828721+00:00
 - **Classification:** Derived dataset
 - **Acquisition / transformation:** Local transformation using `analysis/make_download_manifest.py`.

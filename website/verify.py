@@ -3,6 +3,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import base64,re,json,hashlib
+from publication_privacy import packet_link_files
 
 ROOT=Path(__file__).parent
 DIST=ROOT/'dist'
@@ -18,6 +19,8 @@ class Links(HTMLParser):
             if not target.exists(): errors.append(f'{self.page.relative_to(ROOT)}: missing {value}')
 
 for page in DIST.rglob('*.html'): Links(page).feed(page.read_text())
+for path in packet_link_files(DIST):
+    errors.append(f'{path.relative_to(ROOT)}: redacted source host present')
 private=re.compile(r'/Users/[^/\s]+|/home/[^/\s]+|https?://[^/\s"<>]+\.[^./\s"<>]+\.chatgpt\.site|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----')
 for path in ROOT.rglob('*'):
     if not path.is_file() or path.suffix.lower() not in {'.py','.html','.js','.css','.json','.txt','.md','.svg','.csv','.rs'}: continue

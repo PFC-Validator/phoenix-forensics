@@ -9,7 +9,7 @@
 
 ## Immediate source(s)
 
-- https://philipp-payments.pages.dev/evidence/exhibits/authority/sources/AUTH-S11_incentive_blacklist_query.json
+- Original packet URL redacted for privacy.
 
 ## Upstream original source(s)
 

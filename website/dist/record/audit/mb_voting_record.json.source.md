@@ -8,7 +8,7 @@
 
 ## Immediate source(s)
 
-- https://philipp-payments.pages.dev/evidence/exhibits/voting_record/mb_voting_record.json
+- Original packet URL redacted for privacy.
 
 ## Upstream original source(s)
 

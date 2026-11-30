@@ -9,7 +9,7 @@
 
 ## Immediate source(s)
 
-- https://philipp-payments.pages.dev/evidence/exhibits/current/hub_config.json
+- Original packet URL redacted for privacy.
 
 ## Upstream original source(s)
 

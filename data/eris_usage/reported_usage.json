@@ -1,0 +1,342 @@
+{
+  "evidence_status": "source_reported_aggregates",
+  "source": {
+    "gist_revision": "5e9f1113369f667b82cf9ffd5b242502609cd155",
+    "revision_utc": "2026-11-30T14:17:22Z",
+    "usage_section_url": "https://gist.github.com/Cordtus/51473a22df5c22a2536559595f8bc651/5e9f1113369f667b82cf9ffd5b242502609cd155#file-03_usage_metrics-md",
+    "files": [
+      {
+        "file": "03_usage_metrics.md",
+        "raw_url": "https://gist.githubusercontent.com/Cordtus/51473a22df5c22a2536559595f8bc651/raw/db4af912529971a1f41a0d1aa0c6f5118c730af0/03_usage_metrics.md",
+        "sha256": "14e5cec32dfa31f3e8bb25cb01efeafdc4f1d6c11167c4e43b927e0e90f51bdc"
+      },
+      {
+        "file": "09_method_and_sources.md",
+        "raw_url": "https://gist.githubusercontent.com/Cordtus/51473a22df5c22a2536559595f8bc651/raw/297d66fce8c0d68936d3fd014cfbadccb7eb7f96/09_method_and_sources.md",
+        "sha256": "5de79775567f9b89e70b5b3667cc2034e14f142ff1d93956821252c7a6780af7"
+      },
+      {
+        "file": "10_associated_wallets.md",
+        "raw_url": "https://gist.githubusercontent.com/Cordtus/51473a22df5c22a2536559595f8bc651/raw/15ef1a2690b2e6902b18ab2ad0a42c34148a785e/10_associated_wallets.md",
+        "sha256": "195148006a05d2cd4f703c0008637dc7062d430befb46f3dfc3f4f0f614c5312"
+      }
+    ]
+  },
+  "scope": {
+    "chain_id": "phoenix-1",
+    "start_date": "2022-05-30",
+    "end_date": "2026-10-25",
+    "seed_creators_reported": 8,
+    "contracts_discovered": 222,
+    "contracts_tracked": 121,
+    "keeper_only_contracts_excluded": 9,
+    "keeper_exclusion_rows_reported": 377209,
+    "keeper_staker_sample_size": 165,
+    "sample_addresses_already_in_wallet_set": 164,
+    "unique_transactions_in_scope": 231300,
+    "unique_transactions_including_keeper_only_contracts": 238680,
+    "mintscan_slices": 860,
+    "mintscan_records_before_deduplication": 299490,
+    "addresses_classified_for_usage": 9275
+  },
+  "definitions": {
+    "new_wallet": "First observed in the tracked contract dataset. The reported population includes eligible message senders and transfer counterparties classified as base or vesting accounts, with protocol operators and keepers excluded. The source also describes eligibility in terms of signing, without publishing the precise selection logic.",
+    "named_address_set_size": 43,
+    "associated_address_set_size": 112,
+    "associated_set_rule": "Named set plus directly funded recipients and selected vesting or funding links. Pools are excluded as funding sources. The rule can include counterparties, payroll recipients, or swap outputs. A matching funding edge alone establishes a transfer relationship.",
+    "priced_value": "Estimated USD at month-of-transfer prices for included priced assets. Coverage excludes CW20 LP or vault shares and ampLUNA. Flows measure movement through tracked contracts and can include repeated capital movements.",
+    "partial_calendar_years": [
+      2022,
+      2026
+    ]
+  },
+  "annual_first_seen": [
+    {
+      "year": 2022,
+      "all": 505,
+      "excluding_associated": 494
+    },
+    {
+      "year": 2023,
+      "all": 1427,
+      "excluding_associated": 1424
+    },
+    {
+      "year": 2024,
+      "all": 1380,
+      "excluding_associated": 1350
+    },
+    {
+      "year": 2025,
+      "all": 250,
+      "excluding_associated": 234
+    },
+    {
+      "year": 2026,
+      "all": 166,
+      "excluding_associated": 151
+    }
+  ],
+  "reported_monthly_peak": {
+    "month": "2024-01",
+    "all": 624
+  },
+  "headline_metrics": {
+    "all": {
+      "unique_wallets": 3728,
+      "wallets_with_priced_inflow": 1693,
+      "priced_inflow_usd": 52974328,
+      "median_inflow_per_funded_wallet_usd": 266,
+      "top_1_inflow_share_percent": 38.4,
+      "top_10_inflow_share_percent": 70.6
+    },
+    "excluding_named": {
+      "unique_wallets": 3687,
+      "wallets_with_priced_inflow": 1661,
+      "priced_inflow_usd": 46494500,
+      "median_inflow_per_funded_wallet_usd": 243,
+      "top_1_inflow_share_percent": 43.7,
+      "top_10_inflow_share_percent": 72.3
+    },
+    "excluding_associated": {
+      "unique_wallets": 3653,
+      "wallets_with_priced_inflow": 1637,
+      "priced_inflow_usd": 22136943,
+      "median_inflow_per_funded_wallet_usd": 231,
+      "top_1_inflow_share_percent": 15.2,
+      "top_10_inflow_share_percent": 54.6
+    }
+  },
+  "annual_priced_flows": [
+    {
+      "year": 2022,
+      "priced_inflow_usd": 3512,
+      "priced_outflow_usd": 80307
+    },
+    {
+      "year": 2023,
+      "priced_inflow_usd": 1421336,
+      "priced_outflow_usd": 1070620
+    },
+    {
+      "year": 2024,
+      "priced_inflow_usd": 21179700,
+      "priced_outflow_usd": 21062314
+    },
+    {
+      "year": 2025,
+      "priced_inflow_usd": 23141173,
+      "priced_outflow_usd": 27310121
+    },
+    {
+      "year": 2026,
+      "priced_inflow_usd": 7228606,
+      "priced_outflow_usd": 7035959
+    }
+  ],
+  "reported_priced_flow_total": {
+    "priced_inflow_usd": 52974328,
+    "priced_outflow_usd": 56559321
+  },
+  "reported_priced_native_balance_usd": 751158,
+  "reported_priced_native_balance_contract_count": 14,
+  "top_wallets_by_priced_inflow": [
+    {
+      "rank": 1,
+      "address_as_published": "terra18engd…",
+      "kind": "base account",
+      "first_seen": "2024-11-23",
+      "reported_transactions": 509,
+      "priced_inflow_usd": 20332181,
+      "associated": true
+    },
+    {
+      "rank": 2,
+      "address_as_published": "terra1wlfagw…",
+      "kind": "vesting account",
+      "first_seen": "2022-06-01",
+      "reported_transactions": 1444,
+      "priced_inflow_usd": 3618645,
+      "associated": true
+    },
+    {
+      "rank": 3,
+      "address_as_published": "terra1k9dcz…",
+      "kind": "vesting account",
+      "first_seen": "2024-09-07",
+      "reported_transactions": 159,
+      "priced_inflow_usd": 3355132,
+      "associated": false
+    },
+    {
+      "rank": 4,
+      "address_as_published": "terra1mtre0…",
+      "kind": "base account",
+      "first_seen": "2024-12-08",
+      "reported_transactions": 71,
+      "priced_inflow_usd": 2528157,
+      "associated": false
+    },
+    {
+      "rank": 5,
+      "address_as_published": "terra1q82rv…",
+      "kind": "base account",
+      "first_seen": "2024-12-11",
+      "reported_transactions": 5186,
+      "priced_inflow_usd": 1964686,
+      "associated": false
+    },
+    {
+      "rank": 6,
+      "address_as_published": "terra1dugd0…",
+      "kind": "base account",
+      "first_seen": "2026-09-10",
+      "reported_transactions": 954,
+      "priced_inflow_usd": 1695191,
+      "associated": true
+    },
+    {
+      "rank": 7,
+      "address_as_published": "terra1alxk3…",
+      "kind": "vesting account",
+      "first_seen": "2022-05-30",
+      "reported_transactions": 1544,
+      "priced_inflow_usd": 1441772,
+      "associated": true
+    },
+    {
+      "rank": 8,
+      "address_as_published": "terra1yct7l…",
+      "kind": "vesting account",
+      "first_seen": "2022-10-13",
+      "reported_transactions": 741,
+      "priced_inflow_usd": 1067065,
+      "associated": true
+    },
+    {
+      "rank": 9,
+      "address_as_published": "terra1fu2dd…",
+      "kind": "vesting account",
+      "first_seen": "2023-11-05",
+      "reported_transactions": 4004,
+      "priced_inflow_usd": 725294,
+      "associated": false
+    },
+    {
+      "rank": 10,
+      "address_as_published": "terra1puk4q…",
+      "kind": "base account",
+      "first_seen": "2024-07-03",
+      "reported_transactions": 1390,
+      "priced_inflow_usd": 691390,
+      "associated": false
+    }
+  ],
+  "busiest_contracts": [
+    {
+      "address_as_published": "terra1qdjsxsv9…",
+      "label": "ve3-zapper",
+      "reported_transactions": 95729,
+      "reported_wallets": 741,
+      "priced_inflow_usd": 40834549
+    },
+    {
+      "address_as_published": "terra10788fkza…",
+      "label": "Eris Liquid Staking Hub",
+      "reported_transactions": 24654,
+      "reported_wallets": 1768,
+      "priced_inflow_usd": 1971027
+    },
+    {
+      "address_as_published": "terra1hfksrhch…",
+      "label": "ve3-asset-gauge",
+      "reported_transactions": 23688,
+      "reported_wallets": 279,
+      "priced_inflow_usd": 0
+    },
+    {
+      "address_as_published": "terra1r9gls56g…",
+      "label": "Eris Arbitrage Vault",
+      "reported_transactions": 19249,
+      "reported_wallets": 660,
+      "priced_inflow_usd": 1199785
+    },
+    {
+      "address_as_published": "terra1uqhj8agy…",
+      "label": "ve3-voting-escrow",
+      "reported_transactions": 13140,
+      "reported_wallets": 273,
+      "priced_inflow_usd": 87235
+    },
+    {
+      "address_as_published": "terra1m42utlz6…",
+      "label": "Eris Governance Proxy",
+      "reported_transactions": 11848,
+      "reported_wallets": 552,
+      "priced_inflow_usd": 0
+    },
+    {
+      "address_as_published": "terra1y6hfmr3l…",
+      "label": "creda_portfolio",
+      "reported_transactions": 11837,
+      "reported_wallets": 189,
+      "priced_inflow_usd": 1708230
+    },
+    {
+      "address_as_published": "terra1kgqwwdyg…",
+      "label": "Eris Amp Z",
+      "reported_transactions": 8765,
+      "reported_wallets": 139,
+      "priced_inflow_usd": 109358
+    },
+    {
+      "address_as_published": "terra1tuuwm8yr…",
+      "label": "ve3-bribe-manager",
+      "reported_transactions": 8690,
+      "reported_wallets": 196,
+      "priced_inflow_usd": 30957
+    },
+    {
+      "address_as_published": "terra19v058dyt…",
+      "label": "phoenix_axelar_recovery",
+      "reported_transactions": 3059,
+      "reported_wallets": 108,
+      "priced_inflow_usd": 1496429
+    }
+  ],
+  "association_sensitivity_2026_11_30": {
+    "population": "Top 100 ranked by priced inflow. Shares use total reported usage inflow as denominator.",
+    "prior_association_flag": {
+      "inflow_usd": 30572612,
+      "share_percent": 57.7
+    },
+    "any_classified_funding_graph_group": {
+      "inflow_usd": 36639066,
+      "share_percent": 69.2
+    },
+    "strict_seed_or_operational_funding_group": {
+      "inflow_usd": 6020952,
+      "share_percent": 11.4
+    },
+    "interpretation": "The graph definitions in section 10 differ from the earlier usage exclusion. No graph tier is used to reclassify the annual cohorts."
+  },
+  "arithmetic_checks": {
+    "annual_all_total": 3728,
+    "annual_excluding_associated_total": 3653,
+    "associated_addresses_observed": 75,
+    "named_addresses_observed": 41,
+    "two_largest_cohort_years": [
+      2023,
+      2024
+    ],
+    "two_largest_cohorts_share_percent": 75.3,
+    "associated_exclusion_inflow_difference_percent": 58.21,
+    "annual_priced_inflow_sum_usd": 52974327,
+    "reported_inflow_total_minus_annual_sum_usd": 1
+  },
+  "source_discrepancies": [
+    "Section 3.4 narrative identifies 2024 and 2025 as the largest cohorts. Its table ranks 2023 first and 2024 second by either count.",
+    "Section 3.5 reported total priced inflow is $1 greater than the sum of the displayed annual rows. The source does not explain the difference.",
+    "The reported keeper exclusion counter and the usage pipeline record counter have unclear processing scopes. No arithmetic reconciliation between those counters is assumed."
+  ]
+}

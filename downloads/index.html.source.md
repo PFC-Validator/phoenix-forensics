@@ -1,7 +1,7 @@
 # Source and provenance
 
 - **Artifact:** `downloads/index.html`
-- **SHA-256:** `dd67105edeba965a85a920ef598f94cb4c0d9c10ae623412f105ab11deeae436`
+- **SHA-256:** `d6fc6d0c9be7d3270ea68b2ac788b82bf8fdb044119e3b49ea6f193da19e64db`
 - **Timestamp basis:** No original acquisition timestamp established; file mtime is not used as acquisition evidence.
 - **Classification:** Derived dataset
 - **Acquisition / transformation:** Local transformation using `analysis/make_download_manifest.py`.

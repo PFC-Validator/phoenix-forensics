@@ -9,7 +9,7 @@
 
 ## Immediate source(s)
 
-- https://philipp-payments.pages.dev/evidence/exhibits/authority/sources/AUTH-S03_authority_event_ledger.json
+- Original packet URL redacted for privacy.
 
 ## Upstream original source(s)
 

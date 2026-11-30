@@ -6,6 +6,8 @@ Start with `REPORT.md`, then `PAYMENTS.md` for the ownership, validator-transfer
 
 `ERIS_YEAR_REVIEW.md` checks the ERIS 2025–2026 retrospective against Treasury funding, external funder reporting, current Creda metrics and security-response sources. Supporting calculations are in `data/leads/year_review_analysis.json`.
 
+[Eris usage and wallet cohorts](data/eris_usage/README.md) records the Cordtus usage figures and an independent reconstruction of direct Eris staking-hub cohorts through the frozen Terra FCD snapshot.
+
 ## Contents
 
 - `data/`: raw chain/forum records and CSV voting histories.

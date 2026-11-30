@@ -1,7 +1,9 @@
 import base64,datetime,hashlib,json,pathlib,re
+from urllib.parse import urlsplit
 from pipeline_utils import WALLET_CAPTURES, capture_status
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 PACKET='https://philipp-payments.pages.dev/evidence/'
+PACKET_HOST=urlsplit(PACKET).hostname
 LCD='https://terra-phoenix-api.highstakes.ch'
 ARCHIVE='https://terra2.tdrsys.com'
 FORUM='https://forum.phoenix.money'
@@ -58,6 +60,56 @@ def board_upstream():
 
 def for_path(rel):
     p=rel.as_posix()
+    if p.startswith('data/eris_usage/'):
+        prefix='data/eris_usage/'
+        name=rel.name
+        collector='analysis/rebuild_eris_hub_cohorts.py'
+        creation='data/leads/queries/hub_contract_current.json'
+        if name=='reported_usage.json':
+            record=json.loads((ROOT/p).read_text())
+            return info(
+                'Normalized source-reported aggregates',
+                [r['raw_url'] for r in record['source']['files']],
+                ['UPSTREAM_NOT_ESTABLISHED'],
+                'Transcribed pinned gist tables to JSON and reconciled displayed totals.',
+                notes='The pinned revision and document hashes are retained. The underlying wallet classifications and transaction data were unavailable.',
+            )
+        if name=='source_coverage.json':
+            record=json.loads((ROOT/p).read_text())
+            checks=record['provider_checks']
+            urls=[
+                record['input_locator_revision'], checks['mintscan']['url'],
+                checks['terra_fcd']['url'], checks['publicnode']['status_url'],
+                checks['tdrsys_lcd']['url'], *[r['url'] for r in checks['publicnode']['probes']],
+            ]
+            return info(
+                'Source discovery and coverage checks', urls, urls,
+                'Read-only GitHub and public chain API queries summarized to record observed coverage.',
+                notes='Checked on '+record['checked_utc_date']+'. Provider index coverage and availability can change.',
+            )
+        if name=='hub_fcd_capture.json':
+            capture=json.loads((ROOT/p).read_text())
+            return derived(
+                [capture['pages'][0]['url'],creation], collector,
+                'Each page request, response checksum and record count is retained. Completed '+capture['captured_utc']+'.',
+            )
+        if name=='hub_direct_transactions.jsonl':
+            return derived(
+                [prefix+'hub_fcd_capture.json',creation], collector,
+                'Successful transactions with direct hub execute messages from 20-byte Terra addresses. The capture manifest lists every public FCD page request.',
+            )
+        if name=='hub_direct_cohorts.json':
+            return derived(
+                [prefix+'hub_direct_transactions.jsonl',prefix+'hub_fcd_capture.json'], collector,
+                'UTC cohorts from each sender address’s earliest retained execution. Scope is the Eris staking hub through the frozen FCD cutoff.',
+            )
+        if name=='README.md':
+            return info(
+                'Interpretation and reproduction notes',
+                [prefix+n for n in ('reported_usage.json','source_coverage.json','hub_direct_cohorts.json')],
+                [prefix+'hub_fcd_capture.json'],
+                'Summarizes the reported figures and the reconstructed staking-hub cohort.',
+            )
     if p=='data/governance_4853/effects_review_20261027.json':
         review=json.loads((ROOT/p).read_text())
         return info('Derived governance-effects review', ['data/native_4853/proposal.json','data/phoenix/key_proposals.json','data/phoenix/director_profiles.json',review['bylaws_source_url']]+[r['url'] for r in review['attributed_discussion']], [review['bylaws_source_url']]+[r['url'] for r in review['attributed_discussion']], 'Read-only comparison of proposal text, current bylaws and attributed public discussion; conditional equal-seat threshold arithmetic.', notes='Fresh bylaws matched the retained PDF byte-for-byte. Forum statements are attributed, not independently verified claims about private relationships. Removal and concentration are conditional risks; no predetermined outcome or legal resolution of conflicting bylaw clauses is asserted.')
@@ -361,6 +413,11 @@ def write_sidecar(path):
         lines += [f'- {x}' for x in meta['upstream_sources']]
     if meta['notes']:lines += ['','## Scope, limits, and notes','',meta['notes']]
     lines += ['','This sidecar records provenance only. It does not independently validate every assertion in the artifact.']
+    if rel.parts[:2]==('website','dist'):
+        def redact_packet_url(match):
+            url=match.group()
+            return 'Original packet URL redacted for privacy.' if urlsplit(url).hostname==PACKET_HOST else url
+        lines=[URL_RE.sub(redact_packet_url,line) for line in lines]
     out.write_text('\n'.join(lines)+'\n')
 
 roots=[ROOT/'data',ROOT/'downloads',ROOT/'repos',ROOT/'website/source-records/original-pages',ROOT/'website/dist/record']

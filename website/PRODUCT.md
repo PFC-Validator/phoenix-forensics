@@ -20,7 +20,7 @@ Help holders assess governance independence across the Phoenix board, Think Tank
 
 ## Capabilities and Constraints
 
-Use the supplied https://philipp-payments.pages.dev/ packet as lead and source material, then verify original chain, forum and GitHub records where possible. Replace the earlier person-focused briefing with a stakeholder-wide review. Preserve figures, dates, caveats, supporting files and evidence links; do not adopt the original site’s narrative as an independent finding.
+Use the supplied evidence packet as lead material and verify original chain, forum and GitHub records where possible. Preserve figures, dates, caveats and supporting files. Refer readers to the retained record library and primary sources. Redact links to the packet’s original host from public materials.
 
 Use the public handle 0xPhilipp in authored page copy, diagrams and metadata (verified as @0xPhilipp on X). Do not introduce a profile link or personal-identification appendix. Retained raw financial records may preserve their original public labels; do not alter transaction data to relabel them. Omit surname references, identity-disclosure sections and links whose purpose is to establish his personal identity. Apply this to the adapted source pages, readable versions, downloads and indexes as well as the redesigned interface. Preserve relevant transaction and funding evidence, and disclose privacy edits rather than describing changed copies as byte-identical originals.
 

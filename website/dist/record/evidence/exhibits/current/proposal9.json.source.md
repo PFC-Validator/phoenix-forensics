@@ -9,7 +9,7 @@
 
 ## Immediate source(s)
 
-- https://philipp-payments.pages.dev/evidence/exhibits/current/proposal9.json
+- Original packet URL redacted for privacy.
 
 ## Upstream original source(s)
 

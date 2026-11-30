@@ -9,7 +9,7 @@
 
 ## Immediate source(s)
 
-- https://philipp-payments.pages.dev/evidence/exhibits/current/registry_addresses.json
+- Original packet URL redacted for privacy.
 
 ## Upstream original source(s)
 
