@@ -1,0 +1,184 @@
+{
+  "source_url": "http://15.204.43.42:1317/cosmos/auth/v1beta1/module_accounts",
+  "retrieved_at": "2026-11-17T18:21:23.743214+00:00",
+  "height": "23794862",
+  "response": {
+    "accounts": [
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra1srd5yxrg346qd7mne893gy3g43elh2swcmc0j3",
+          "pub_key": null,
+          "account_number": "608845",
+          "sequence": "0"
+        },
+        "name": "alliance",
+        "permissions": [
+          "burner",
+          "minter"
+        ]
+      },
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra14hayt9cet2rfqu6tj0n8d7rnn5d0ng97m38sn7",
+          "pub_key": null,
+          "account_number": "609178",
+          "sequence": "0"
+        },
+        "name": "alliance_rewards",
+        "permissions": []
+      },
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra1fl48vsnmsdzcv85q5d2q4z5ajdha8yu3nln0mh",
+          "pub_key": null,
+          "account_number": "487847",
+          "sequence": "0"
+        },
+        "name": "bonded_tokens_pool",
+        "permissions": [
+          "burner",
+          "staking"
+        ]
+      },
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8pm7utl",
+          "pub_key": null,
+          "account_number": "487845",
+          "sequence": "0"
+        },
+        "name": "distribution",
+        "permissions": []
+      },
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra17xpfvakm2amg962yls6f84z3kell8c5lkaeqfa",
+          "pub_key": null,
+          "account_number": "487846",
+          "sequence": "0"
+        },
+        "name": "fee_collector",
+        "permissions": []
+      },
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra176rcyfn5k9d0wcxel3kmwvxh0hy3xcwelgeryy",
+          "pub_key": null,
+          "account_number": "785675",
+          "sequence": "0"
+        },
+        "name": "feeibc",
+        "permissions": []
+      },
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+          "pub_key": null,
+          "account_number": "487849",
+          "sequence": "0"
+        },
+        "name": "gov",
+        "permissions": [
+          "burner"
+        ]
+      },
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra1vlthgax23ca9syk7xgaz347xmf4nunefpvvhws",
+          "pub_key": null,
+          "account_number": "785676",
+          "sequence": "0"
+        },
+        "name": "interchainaccounts",
+        "permissions": []
+      },
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra1lqnk7sldxed4u4pf90cqvk4mkt08dtp7ddh5qn",
+          "pub_key": null,
+          "account_number": "785677",
+          "sequence": "0"
+        },
+        "name": "interchainquery",
+        "permissions": []
+      },
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra1m3h30wlvsf8llruxtpukdvsy0km2kum8w4ac9q",
+          "pub_key": null,
+          "account_number": "487850",
+          "sequence": "0"
+        },
+        "name": "mint",
+        "permissions": [
+          "minter"
+        ]
+      },
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra1tygms3xhhs3yv487phx3dw4a95jn7t7l8l07dr",
+          "pub_key": null,
+          "account_number": "487848",
+          "sequence": "0"
+        },
+        "name": "not_bonded_tokens_pool",
+        "permissions": [
+          "burner",
+          "staking"
+        ]
+      },
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra19ejy8n9qsectrf4semdp9cpknflld0j6my8d0p",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        "name": "tokenfactory",
+        "permissions": [
+          "minter",
+          "burner"
+        ]
+      },
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra1yl6hdjhmkf37639730gffanpzndzdpmhgmvf4r",
+          "pub_key": null,
+          "account_number": "487851",
+          "sequence": "0"
+        },
+        "name": "transfer",
+        "permissions": [
+          "minter",
+          "burner"
+        ]
+      },
+      {
+        "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+        "base_account": {
+          "address": "terra1xds4f0m87ajl3a6az6s2enhxrd0wta48kzx23l",
+          "pub_key": null,
+          "account_number": "602944",
+          "sequence": "0"
+        },
+        "name": "wasm",
+        "permissions": [
+          "burner"
+        ]
+      }
+    ]
+  }
+}

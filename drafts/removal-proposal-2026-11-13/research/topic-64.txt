@@ -1,0 +1,89 @@
+
+POST 1 | terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8 | 2026-10-30T23:26:51.692Z | edited 2026-10-30T23:26:51.692Z
+    What I am asking of the Phoenix Foundation  
+  I am asking each steward to answer the numbered questions below within 14 days.  Please distinguish records you can provide now from changes you support or oppose. For each supported change, name who would carry it out and by when. A joint answer is fine where you agree; identify any differences between directors. 
+ I speak for my validator. These requests apply to all four directors, whatever happens with 4853. I support an independent review of A272’s security and conduct concerns, including the relevant actions of all four. Either outcome of 4853 leaves the payment, handover and oversight questions to answer. 
+    Payment approvals  
+ The records include beneficiaries supplying votes needed to approve their own payments. In  A249 , a director voted for a 16,900-USDC payment to that director’s address. 
+ For Estima, the other three directors approved the original 125,000-USDC grant in  A266 , without 0xPhilipp voting. He later proposed and voted for  A271 , enabling the 45,000-USDC kickoff release. The remaining 80,000 USDC was conditional and unclaimed in the reviewed record. 
+ 0xPhilipp says  other directors verify deliverables before release . Beneficiary participation alone does not establish that a payment breached existing rules, was excessive or paid for undelivered work. 
+  1. For A249 and A271, who approved the payment independently of its beneficiary, and what records show the work or payment entitlement they accepted?  Please link the approvals, acceptance evidence and relevant conflict disclosures, identifying any necessary redactions. 
+  2. Do you support a public conflict register and a rule preventing directors from approving their own awards or payment releases?  Each release should identify the work accepted, the unconflicted approvers and the payment transaction. Explain how the rule would handle existing obligations and any required technical signature. If you oppose it, explain your alternative. 
+    Contract handover  
+ The  August 2024 launch document  specified migration-admin transfer after one month and configuration ownership after three months. The 26 October 2026 queries still showed ERIS wallets holding Treasury migration administration and TLA registry migration administration and configuration ownership. 
+ 0xPhilipp  explained that ERIS continued operating the contracts and considered transfer to the current board inappropriate . 
+ There has been progress:  ERIS proposal 9’s execution on 25 October  transferred the ampLUNA hub and CW20-ICS20 migration admins to the board. It did not complete the Treasury/registry handover or transfer the hub’s separate stored ownership. 
+  3. Who currently holds each remaining contract power, and was a change to the published handover arrangement authorized?  If so, identify who approved it, the supporting record and how long that approval lasts. 
+  4. When will the remaining handover be completed, or what alternative will you seek approval for?  Name the capable recipients and the testing required. Any alternative should state its limits and expiry date. Security concerns can be examined confidentially by an independent reviewer, with a non-sensitive conclusion and review date published. 
+    Board rules and oversight  
+  A272  would have changed three-of-four approval to two-of-three through removal and a lower threshold. It failed: 50 YES, 25 NO, with one member not voting. 0xphilipp subsequently  offered an off-chain voting restriction , with an exception for appointing new directors; its enforcement needs assessing. 
+ I support expanding to five or seven directors through open applications and the required appointment process. Financial decisions should need at least three unconflicted approvals. 
+  5. What board size, approval threshold and recusal rules do you support, and how would decisions proceed when too few unconflicted directors remain?  Set out the lawful route before adopting the rules. If an off-chain voting commitment is part of your proposed safeguards, explain its exceptions and how it would be enforced. 
+ The four substantive proposals in the reviewed  Think Tank veto record  received no YES or NO ballots. Proposal 5 also lacked an executable message. The record does not establish deliberate obstruction. 
+  6. Were Think Tank members notified and able to exercise the veto, and why did proposal 5 lack an executable message?  Please provide the relevant records and explain any corrections needed. 
+  7. What work can the standing Supervisor cover, what additional independent review is needed, and who will publish milestone acceptance records and quarterly Treasury reports?  Please identify the Supervisor’s mandate. Any additional reviewer needs a published scope, selection process, conflicts, payer, budget and timetable. People whose decisions are examined should be able to answer factual findings. 
+    A funding-pause vote and the review can proceed alongside each other  
+ I support putting a temporary pause in further Alliance funding to a governance vote. That vote need not wait for the stewards’ 14-day response period or my assessment of their answers. As I said in the  suspension discussion , the following questions need answers before voting starts. The Treasury information is for the stewards to provide; the funding proposal’s authors and technical reviewers should also address questions 9 and 10. 
+  8. What liquid Treasury funds and existing obligations are there, and how would essential services be funded during a pause?  Provide a dated position and a costed plan. A future community-pool vote cannot be assumed to pass. 
+  9. What would the proposed parameter changes do to rewards, validator weights and governance voting power, and who has verified those effects?  Publish the technical verification before the vote. 
+  10. What specific conditions would justify restoring funding, who would assess them, and when would they report?  Identify the records or changes required, the contracts and period covered, and the evidence needed to satisfy each condition. 
+ The requests for records and reforms would proceed alongside the pause. Stopping further rewards would not itself freeze existing Treasury balances or transfer contract authority. Focus restoration conditions on independent payment approval, milestone acceptance and the remaining handover or an approved alternative. More directors alone would not satisfy them. Term limits and changes to chain voting rules should have separate decisions and timetables. 
+  11. Who can direct or override each contract’s votes, and what delegation policy will you publish?  Assess ordinary LUNA and Alliance virtual-token voting power separately. 
+ I propose public progress reports every 30 days during a pause. Meeting the agreed conditions should prompt a restoration proposal, not new informal demands. Restoration would require a separate governance vote after assessment against the published conditions. Board or constitutional changes must also follow their applicable procedures. 
+    How to respond  
+ Please use the question numbers. For each answer, link the supporting records; if information is unavailable, say what is missing. For a proposed change, state whether you support it, your alternative if you do not, and who would deliver it by what date. (it will make it easier for people to keep the context) 
+ The 14-day request is for records and an initial response, not completion of every reform. I will then publish what has been answered, corrected, completed or remains disputed. Missing answers will remain questions, not findings of misconduct. Corrections will change my assessment, including any funding condition that depended on an incorrect claim. That assessment will inform my votes; other validators make their own decisions. 
+
+
+POST 2 | MaxP | 2026-11-01T17:12:13.235Z | edited 2026-11-01T17:12:13.235Z
+ Sorry to break the format, but if you are open to additional suggestions: 
+ I believe smart contracts funded in whole or in part by the community pool or other quasi-public funds should have their admin assigned to a purpose-built DAO, delegated to the governance module, or left unset. 
+ I am not calling for protocol teams to be required to surrender access to or control over their platforms. I only wish to stress the importance of this issue and the significant risks projects may be exposed to if it is neglected. 
+ Consider a scenario in which a single entity controls the majority of protocols on the network, with a single EOA holding admin privileges or other hard-coded authority over each contract. This creates a significant single point of failure, with consequences ranging from individual protocol failures to potentially total and irrecoverable network-wide loss. 
+ These risks are real but avoidable through improved administrative controls. For example, admin privileges could be assigned to a dedicated DAO or multisig with defined approval thresholds, delegated to the governance module so that administrative actions are subject to an additional layer of authorization (essentially a form of “2FA” for contract administration), or permanently relinquished where ongoing upgradeability is not required. This would preserve the ability to maintain and upgrade contracts where necessary without leaving unilateral control in the hands of a single EOA. 
+
+
+POST 3 | terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8 | 2026-11-01T17:35:52.543Z | edited 2026-11-01T17:35:52.543Z
+ Thanks MaxP. I agree this belongs in the handover changes. 
+ A multisig needs more thought than choosing a signature threshold. The Bybit hack showed how several signers could be deceived through the same compromised interface. Independent checks of what is being signed matter too. 
+ I’d be open to sub-DAOs combining stewards with community members selected through an open process. That could bring more people into decisions and help resolve disagreements within the current board. Membership needs to be large enough to accommodate absences and conflicts, with people who can actually review the actions they approve. 
+ Each group would need a defined remit, published decisions and a clear appointment and removal process. We should also agree how unresolved decisions are escalated, without letting someone bypass the approval threshold by declaring a deadlock. 
+ As for the format, I’d include this under questions 3 and 4. The immediate request remains for the stewards to explain who holds the powers today and commit to a dated, accountable handover. The wider proposal also addresses payment approvals, conflicts and independent oversight; those changes should proceed while the detailed control arrangements are worked out. 
+
+
+POST 5 | vini | 2026-11-02T09:58:22.246Z | edited 2026-11-02T09:58:22.246Z
+ Thank you for submitting these questions, I am responding individually as a director, giving my own views and account of my actions. This is not an official statement on behalf of the Phoenix Foundation or an agreed position of its Board. Views are entirely my own. 
+    1. Payment approvals  
+  A249 (atrium-marketplace)  funded the Atrium audit. Atrium approached SCV and selected it as the auditor. SCV provided its quote to Atrium, which then submitted it to PF. SCV handled quotation and scheduling follow-ups directly with the client, not with PF. 
+ SCV’s involvement was known to the Board. My understanding from the internal written responses was that all directors supported funding the audit. At that stage, no objections were raised to the audit provider or quoted fee. 
+ I had expected Philipp to prepare the funding proposal, as he usually did. With no proposal in place and SCV resources booked against a planned audit window, I submitted A249 and voted Yes. Rose and MB also voted Yes. I do not dismiss the conflict of interest but explaining the context in which I acted. 
+ For  A271 , I did not vote on that release, my Estima approval vote was  A266 , the original award once the prediction market component were removed. 
+    2. Conflicts and beneficiary approval  
+ Yes. I support a public conflict register and preventing beneficiaries from approving their own awards or releases, including myself. The same rule should apply to every director. Each release should identify the accepted work or entitlement, unconflicted approvers and payment transaction. 
+    3. Remaining contract powers  
+ Administration of PF’s contracts and TLA should sit with the PF Stewardship multisig. PF should also hold the source code and maintenance documentation for those contracts in the Phoenix GitHub organisation, with clear licensing and access arrangements. 
+    4. Handover  
+ I support completing the published handover to the Stewardship multisig 
+    5. Board rules  
+ I favour five independent directors, with seven as the maximum. The Board should set priorities, oversee funding and ensure critical chain operations are maintained. Major PF decisions and changes should include public proposals and community input for transparency. 
+    6. Think Tank veto  
+ In my view, the current Think Tank arrangement is not providing effective oversight and needs redesign. Selection should prioritise independent judgment, competence and availability. Relationships should be disclosed, and notification and veto procedures should be tested. 
+    7. Supervisor and reporting  
+ Article 2.5.2 of the  published bylaws  gives the standing Supervisor enforcement, information and reporting powers, subject to the document’s limits. I support an independent review applying the same standards to all four directors, including myself. 
+    8. Treasury and essential services  
+ During any funding pause, essential operations, infrastructure and critical security & maintenance should be prioritised. 
+    9. Pause mechanics  
+ Not totally sure, we have to investigate to determine its impact to rewords or any inflation relation. 
+    10. Restoration  
+ If a pause is proposed for a vote, the restoration conditions should be fixed before voting: independent payment approvals, conflict records, milestone acceptance and completion of the handover or an approved alternative. 
+    11. Voting and delegation  
+ Foundation voting and delegations should follow a published policy and recorded approvals. It should identify who selects validators, who can cast or override votes where those powers exist, and who can change permissions or upgrade the contracts. Ordinary LUNA, Alliance virtual-token delegation and TLA incentive voting need separate treatment and conditions. 
+
+
+POST 6 | terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8 | 2026-11-02T17:43:39.793Z | edited 2026-11-02T18:07:15.146Z
+ Thanks Vini. You’ve stated support for a public conflict register, preventing beneficiaries from approving their own payments, completing the handover, and an independent review covering all four directors, including yourself. 
+  To the other three directors: do you support those changes too?  Please answer individually against the original question numbers. Where you disagree, explain which change you oppose and what alternative you propose. There’s no need to wait for a joint board statement. 
+ Vini, would you be willing to bring the changes you support to the board for a decision, with proposed implementation dates? Where another director or operator needs to act, please identify that dependency so the relevant person can respond. 
+ Your account of A249 adds useful context, thank you. 
+ I look forward to hearing from the other directors. 
+ For each change you support, say what you will do to advance it and by when. 

@@ -1,0 +1,151 @@
+{
+  "chain": "phoenix-1",
+  "description": "Selected public chain fields. Contract state queries specify historical block heights. Whole-token conversions use six decimal places.",
+  "backing": {
+    "txhash": "02DB9E07D57364D0599013194B0EC0F280EABA50EA873F47F697BD51A176FA5B",
+    "height": "23824989",
+    "code": 0,
+    "timestamp": "2026-11-19T18:54:54Z",
+    "source": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/02DB9E07D57364D0599013194B0EC0F280EABA50EA873F47F697BD51A176FA5B",
+    "block_source": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/23824989",
+    "transaction_bytes_sha256_matches": true,
+    "sender": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+    "cw20_send": {
+      "contract": "terra1tnxev6dhc3mj680gfllf9h4eqs748dt6cxtcfecsekqv4033nf0sg8tg4f",
+      "amount": "60000000",
+      "msg": "eyJiYWNrIjp7ImRpc3B1dGVfaWQiOjEsInNpZGUiOiJjb3VudGVyIn19"
+    },
+    "cw20_contract": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+    "decoded_hook": {
+      "back": {
+        "dispute_id": 1,
+        "side": "counter"
+      }
+    },
+    "token_info": {
+      "name": "Eris Amplified LUNA",
+      "symbol": "ampLUNA",
+      "decimals": 6
+    },
+    "token_info_source": "https://terra-rest.publicnode.com/cosmwasm/wasm/v1/contract/terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct/smart/eyJ0b2tlbl9pbmZvIjp7fX0=",
+    "wasm_events": [
+      {
+        "_contract_address": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+        "action": "send",
+        "from": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+        "to": "terra1tnxev6dhc3mj680gfllf9h4eqs748dt6cxtcfecsekqv4033nf0sg8tg4f",
+        "amount": "60000000"
+      },
+      {
+        "_contract_address": "terra1tnxev6dhc3mj680gfllf9h4eqs748dt6cxtcfecsekqv4033nf0sg8tg4f",
+        "action": "dispute-arena/back",
+        "asset": "amp",
+        "backer": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+        "burned": "57000000",
+        "dispute_id": "1",
+        "ends_at": "1795705216",
+        "fee": "3000000",
+        "side": "counter",
+        "value": "140783715"
+      },
+      {
+        "_contract_address": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+        "action": "transfer",
+        "amount": "57000000",
+        "from": "terra1tnxev6dhc3mj680gfllf9h4eqs748dt6cxtcfecsekqv4033nf0sg8tg4f",
+        "to": "terra1sk06e3dyexuq4shw77y3dsv480xv42mq73anxu"
+      },
+      {
+        "_contract_address": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+        "action": "transfer",
+        "amount": "3000000",
+        "from": "terra1tnxev6dhc3mj680gfllf9h4eqs748dt6cxtcfecsekqv4033nf0sg8tg4f",
+        "to": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa"
+      }
+    ]
+  },
+  "prior_vote": {
+    "hash": "7E35F29B3926A86E526952576522FE782E72AC5E412A430B1E421973FF4A65C4",
+    "time": "2026-11-19T18:52:59Z",
+    "url": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/7E35F29B3926A86E526952576522FE782E72AC5E412A430B1E421973FF4A65C4",
+    "elapsed_seconds_to_backing": 115
+  },
+  "arena_creation": {
+    "txhash": "D61172D726E1A5F87F0ACDDD43687473CACCA75BACCDB197C2D48F87A8A253AF",
+    "height": "23429874",
+    "code": 0,
+    "timestamp": "2026-10-24T08:34:22Z",
+    "source": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/D61172D726E1A5F87F0ACDDD43687473CACCA75BACCDB197C2D48F87A8A253AF",
+    "block_source": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/23429874",
+    "transaction_bytes_sha256_matches": true,
+    "sender": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+    "label": "crybabies.wtf dispute arena",
+    "contract_info_source": "https://terra-rest.publicnode.com/cosmwasm/wasm/v1/contract/terra1tnxev6dhc3mj680gfllf9h4eqs748dt6cxtcfecsekqv4033nf0sg8tg4f",
+    "arena_address": "terra1tnxev6dhc3mj680gfllf9h4eqs748dt6cxtcfecsekqv4033nf0sg8tg4f",
+    "frontend": "https://crybabies.wtf/",
+    "frontend_bundle_with_the_same_arena_address": "https://crybabies.wtf/assets/index-BhhCQETM.js"
+  },
+  "hub_config_at_creation": {
+    "url": "http://15.204.43.42:1317/cosmwasm/wasm/v1/contract/terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk/smart/eyJjb25maWciOnt9fQ==",
+    "request_header": {
+      "x-cosmos-block-height": "23429874"
+    },
+    "response_header": {
+      "Grpc-Metadata-X-Cosmos-Block-Height": "23429874"
+    },
+    "selected_data": {
+      "owner": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+      "fee_config": {
+        "protocol_fee_contract": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+        "protocol_reward_fee": "0.08"
+      }
+    }
+  },
+  "hub_config_at_backing": {
+    "url": "http://15.204.43.42:1317/cosmwasm/wasm/v1/contract/terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk/smart/eyJjb25maWciOnt9fQ==",
+    "request_header": {
+      "x-cosmos-block-height": "23824989"
+    },
+    "response_header": {
+      "Grpc-Metadata-X-Cosmos-Block-Height": "23824989"
+    },
+    "selected_data": {
+      "owner": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+      "fee_config": {
+        "protocol_fee_contract": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+        "protocol_reward_fee": "0.08"
+      }
+    }
+  },
+  "arena_config_at_backing": {
+    "url": "http://15.204.43.42:1317/cosmwasm/wasm/v1/contract/terra1tnxev6dhc3mj680gfllf9h4eqs748dt6cxtcfecsekqv4033nf0sg8tg4f/smart/eyJjb25maWciOnt9fQ==",
+    "request_header": {
+      "x-cosmos-block-height": "23824989"
+    },
+    "response_header": {
+      "Grpc-Metadata-X-Cosmos-Block-Height": "23824989"
+    },
+    "selected_data": {
+      "treasury": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+      "amp": {
+        "token": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+        "burn_address": "terra1sk06e3dyexuq4shw77y3dsv480xv42mq73anxu",
+        "hub": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk"
+      }
+    }
+  },
+  "dispute_at_backing": {
+    "url": "http://15.204.43.42:1317/cosmwasm/wasm/v1/contract/terra1tnxev6dhc3mj680gfllf9h4eqs748dt6cxtcfecsekqv4033nf0sg8tg4f/smart/eyJkaXNwdXRlIjp7ImlkIjoxfX0=",
+    "request_header": {
+      "x-cosmos-block-height": "23824989"
+    },
+    "response_header": {
+      "Grpc-Metadata-X-Cosmos-Block-Height": "23824989"
+    },
+    "dispute_id": 1,
+    "status": "live",
+    "summary": "The opener posted a short criticism of 0xPhilipp. The context field is null. The counter side opposes the opening claim.",
+    "settled_at": null,
+    "winner": null
+  }
+}

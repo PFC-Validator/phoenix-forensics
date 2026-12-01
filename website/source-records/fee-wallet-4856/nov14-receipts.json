@@ -1,0 +1,652 @@
+{
+  "network": "phoenix-1",
+  "method": "Transaction messages and selected events from Terra REST. Transaction bytes independently hashed and matched to the transaction at its block and height through CometBFT RPC. State reads used x-cosmos-block-height and checked the returned gRPC block-height header. Amounts are in millionths.",
+  "transactions": [
+    {
+      "step": "loan",
+      "height": "23743298",
+      "block_time": "2026-11-14T07:35:04.914866494Z",
+      "timestamp": "2026-11-14T07:35:04Z",
+      "txhash": "A4F5A42B5D878E351DCF1FC18D167E698EF9E3D1AB221192206F80E8821576D9",
+      "code": 0,
+      "messages": [
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+          "sender": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+          "contract": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+          "msg": {
+            "borrow": {
+              "asset": {
+                "info": {
+                  "native": "uluna"
+                },
+                "amount": "20000000000"
+              }
+            }
+          },
+          "funds": []
+        }
+      ],
+      "selected_events": [
+        {
+          "type": "wasm",
+          "attributes": {
+            "_contract_address": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+            "action": "creda-portfolio/borrow",
+            "portfolio": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+            "asset": "native:uluna:20000000000",
+            "value": "663.1866",
+            "vamount": "15907532817",
+            "borrow_apr": "0.17437003372890116",
+            "lthf": "1.673487446862088322",
+            "borrowed_value": "1297.59038006321709",
+            "collateral_value": "3015.97390584",
+            "supplied_value": "3015.97390584",
+            "lt_value": "2171.5012122048",
+            "ltv_value": "2111.181734088",
+            "msg_index": "0"
+          }
+        },
+        {
+          "type": "transfer",
+          "attributes": {
+            "recipient": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+            "sender": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+            "amount": "20000000000uluna",
+            "msg_index": "0"
+          }
+        }
+      ],
+      "source": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/A4F5A42B5D878E351DCF1FC18D167E698EF9E3D1AB221192206F80E8821576D9",
+      "rpc_source": "https://terra-rpc.publicnode.com/tx?hash=0xA4F5A42B5D878E351DCF1FC18D167E698EF9E3D1AB221192206F80E8821576D9",
+      "block_source": "https://terra-rpc.publicnode.com/block?height=23743298",
+      "sha256_raw_tx": "A4F5A42B5D878E351DCF1FC18D167E698EF9E3D1AB221192206F80E8821576D9"
+    },
+    {
+      "step": "bond",
+      "height": "23743300",
+      "block_time": "2026-11-14T07:35:16.651895739Z",
+      "timestamp": "2026-11-14T07:35:16Z",
+      "txhash": "C4F263083336CE91B35A72365ED66B6A15075C16A32BDECEC4CF4C67090D42C6",
+      "code": 0,
+      "messages": [
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+          "sender": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+          "contract": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+          "msg": {
+            "bond": {}
+          },
+          "funds": [
+            {
+              "denom": "uluna",
+              "amount": "21756188424"
+            }
+          ]
+        }
+      ],
+      "selected_events": [
+        {
+          "type": "transfer",
+          "attributes": {
+            "recipient": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+            "sender": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+            "amount": "21756188424uluna",
+            "msg_index": "0"
+          }
+        },
+        {
+          "type": "wasm",
+          "attributes": {
+            "_contract_address": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+            "action": "erishub/bond",
+            "msg_index": "0"
+          }
+        },
+        {
+          "type": "wasm-erishub/bonded",
+          "attributes": {
+            "_contract_address": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+            "receiver": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+            "uluna_bonded": "21756188424",
+            "ustake_minted": "8850642907",
+            "msg_index": "0"
+          }
+        },
+        {
+          "type": "transfer",
+          "attributes": {
+            "recipient": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+            "sender": "terra1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8pm7utl",
+            "amount": "514348396uluna",
+            "msg_index": "0"
+          }
+        },
+        {
+          "type": "wasm",
+          "attributes": {
+            "_contract_address": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+            "action": "mint",
+            "amount": "8850642907",
+            "to": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+            "msg_index": "0"
+          }
+        },
+        {
+          "type": "wasm",
+          "attributes": {
+            "_contract_address": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+            "action": "erishub/received",
+            "msg_index": "0"
+          }
+        },
+        {
+          "type": "wasm-erishub/received",
+          "attributes": {
+            "_contract_address": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+            "received_coin": "514348396uluna",
+            "msg_index": "0"
+          }
+        }
+      ],
+      "source": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/C4F263083336CE91B35A72365ED66B6A15075C16A32BDECEC4CF4C67090D42C6",
+      "rpc_source": "https://terra-rpc.publicnode.com/tx?hash=0xC4F263083336CE91B35A72365ED66B6A15075C16A32BDECEC4CF4C67090D42C6",
+      "block_source": "https://terra-rpc.publicnode.com/block?height=23743300",
+      "sha256_raw_tx": "C4F263083336CE91B35A72365ED66B6A15075C16A32BDECEC4CF4C67090D42C6"
+    },
+    {
+      "step": "top-up",
+      "height": "23743303",
+      "block_time": "2026-11-14T07:35:34.009102316Z",
+      "timestamp": "2026-11-14T07:35:34Z",
+      "txhash": "7BC736261584956322449F265A947CC9FCBEF8A70A73C496CFAE1D00E4DCC365",
+      "code": 0,
+      "messages": [
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+          "sender": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+          "contract": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+          "msg": {
+            "send": {
+              "contract": "terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz",
+              "amount": "9417938275",
+              "msg": "eyJleHRlbmRfbG9ja19hbW91bnQiOnsiZXh0ZW5kX3RvX21pbl9wZXJpb2RzIjp0cnVlfX0="
+            }
+          },
+          "funds": []
+        }
+      ],
+      "selected_events": [
+        {
+          "type": "wasm",
+          "attributes": {
+            "_contract_address": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+            "action": "send",
+            "from": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+            "to": "terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz",
+            "amount": "9417938275",
+            "msg_index": "0"
+          }
+        },
+        {
+          "type": "wasm",
+          "attributes": {
+            "_contract_address": "terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz",
+            "action": "veamp/deposit_for",
+            "fixed_power": "17282343497",
+            "lock_end": "313",
+            "voting_power": "154045503951",
+            "msg_index": "0"
+          }
+        },
+        {
+          "type": "wasm",
+          "attributes": {
+            "_contract_address": "terra1aumv9uyv2ltf8upsf88338ctf922q439a0v2tpss5s2j9g0j8zzsrtq9t2",
+            "action": "vamp/update_vote_changed",
+            "vAMP": "171327847448",
+            "msg_index": "0"
+          }
+        },
+        {
+          "type": "wasm",
+          "attributes": {
+            "_contract_address": "terra1z0cxlq62a9dsjhz7g7hhgpuplcl32c0qeckhm9jyggln0rxq6z8syesq8j",
+            "action": "prop/update_vote",
+            "msg_index": "0"
+          }
+        }
+      ],
+      "source": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/7BC736261584956322449F265A947CC9FCBEF8A70A73C496CFAE1D00E4DCC365",
+      "rpc_source": "https://terra-rpc.publicnode.com/tx?hash=0x7BC736261584956322449F265A947CC9FCBEF8A70A73C496CFAE1D00E4DCC365",
+      "block_source": "https://terra-rpc.publicnode.com/block?height=23743303",
+      "sha256_raw_tx": "7BC736261584956322449F265A947CC9FCBEF8A70A73C496CFAE1D00E4DCC365"
+    },
+    {
+      "step": "extension",
+      "height": "23743306",
+      "block_time": "2026-11-14T07:35:51.62269222Z",
+      "timestamp": "2026-11-14T07:35:51Z",
+      "txhash": "9DBA6D7BE858D571D87920557DF6B6A354431E4B809E5B52B4E0BC3B7B257A55",
+      "code": 0,
+      "messages": [
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+          "sender": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+          "contract": "terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz",
+          "msg": {
+            "extend_lock_time": {
+              "time": 604800
+            }
+          },
+          "funds": []
+        }
+      ],
+      "selected_events": [
+        {
+          "type": "wasm",
+          "attributes": {
+            "_contract_address": "terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz",
+            "action": "veamp/extend_lock_time",
+            "voting_power": "155541091472",
+            "fixed_power": "17282343497",
+            "lock_end": "314",
+            "msg_index": "0"
+          }
+        },
+        {
+          "type": "wasm",
+          "attributes": {
+            "_contract_address": "terra1aumv9uyv2ltf8upsf88338ctf922q439a0v2tpss5s2j9g0j8zzsrtq9t2",
+            "action": "vamp/update_vote_changed",
+            "vAMP": "172823434969",
+            "msg_index": "0"
+          }
+        },
+        {
+          "type": "wasm",
+          "attributes": {
+            "_contract_address": "terra1z0cxlq62a9dsjhz7g7hhgpuplcl32c0qeckhm9jyggln0rxq6z8syesq8j",
+            "action": "prop/update_vote",
+            "msg_index": "0"
+          }
+        }
+      ],
+      "source": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/9DBA6D7BE858D571D87920557DF6B6A354431E4B809E5B52B4E0BC3B7B257A55",
+      "rpc_source": "https://terra-rpc.publicnode.com/tx?hash=0x9DBA6D7BE858D571D87920557DF6B6A354431E4B809E5B52B4E0BC3B7B257A55",
+      "block_source": "https://terra-rpc.publicnode.com/block?height=23743306",
+      "sha256_raw_tx": "9DBA6D7BE858D571D87920557DF6B6A354431E4B809E5B52B4E0BC3B7B257A55"
+    }
+  ],
+  "state": [
+    {
+      "name": "LUNA",
+      "url": "https://terra-api.polkachu.com/cosmos/bank/v1beta1/balances/terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa/by_denom?denom=uluna",
+      "requested_height": 23743297,
+      "returned_height": 23743297,
+      "response": {
+        "balance": {
+          "denom": "uluna",
+          "amount": "1757191722"
+        }
+      }
+    },
+    {
+      "name": "ampLUNA",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct/smart/eyJiYWxhbmNlIjp7ImFkZHJlc3MiOiJ0ZXJyYTFyZ2dnc3NwcXVheGpwNGxtZWd4N2EzcTRsOWxnNDRobnU3cmp4YSJ9fQ==",
+      "requested_height": 23743297,
+      "returned_height": 23743297,
+      "response": {
+        "data": {
+          "balance": "567295368"
+        }
+      }
+    },
+    {
+      "name": "escrow",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz/smart/eyJsb2NrX2luZm8iOnsidXNlciI6InRlcnJhMXJnZ2dzc3BxdWF4anA0bG1lZ3g3YTNxNGw5bGc0NGhudTdyanhhIn19",
+      "requested_height": 23743297,
+      "returned_height": 23743297,
+      "response": {
+        "data": {
+          "amount": "7864405222",
+          "coefficient": "9",
+          "start": 17,
+          "end": 313,
+          "slope": "680573528",
+          "fixed_amount": "7864405222",
+          "voting_power": "70099073384"
+        }
+      }
+    },
+    {
+      "name": "LUNA",
+      "url": "https://terra-api.polkachu.com/cosmos/bank/v1beta1/balances/terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa/by_denom?denom=uluna",
+      "requested_height": 23743298,
+      "returned_height": 23743298,
+      "response": {
+        "balance": {
+          "denom": "uluna",
+          "amount": "21757188424"
+        }
+      }
+    },
+    {
+      "name": "ampLUNA",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct/smart/eyJiYWxhbmNlIjp7ImFkZHJlc3MiOiJ0ZXJyYTFyZ2dnc3NwcXVheGpwNGxtZWd4N2EzcTRsOWxnNDRobnU3cmp4YSJ9fQ==",
+      "requested_height": 23743298,
+      "returned_height": 23743298,
+      "response": {
+        "data": {
+          "balance": "567295368"
+        }
+      }
+    },
+    {
+      "name": "escrow",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz/smart/eyJsb2NrX2luZm8iOnsidXNlciI6InRlcnJhMXJnZ2dzc3BxdWF4anA0bG1lZ3g3YTNxNGw5bGc0NGhudTdyanhhIn19",
+      "requested_height": 23743298,
+      "returned_height": 23743298,
+      "response": {
+        "data": {
+          "amount": "7864405222",
+          "coefficient": "9",
+          "start": 17,
+          "end": 313,
+          "slope": "680573528",
+          "fixed_amount": "7864405222",
+          "voting_power": "70099073384"
+        }
+      }
+    },
+    {
+      "name": "LUNA",
+      "url": "https://terra-api.polkachu.com/cosmos/bank/v1beta1/balances/terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa/by_denom?denom=uluna",
+      "requested_height": 23743299,
+      "returned_height": 23743299,
+      "response": {
+        "balance": {
+          "denom": "uluna",
+          "amount": "21757188424"
+        }
+      }
+    },
+    {
+      "name": "ampLUNA",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct/smart/eyJiYWxhbmNlIjp7ImFkZHJlc3MiOiJ0ZXJyYTFyZ2dnc3NwcXVheGpwNGxtZWd4N2EzcTRsOWxnNDRobnU3cmp4YSJ9fQ==",
+      "requested_height": 23743299,
+      "returned_height": 23743299,
+      "response": {
+        "data": {
+          "balance": "567295368"
+        }
+      }
+    },
+    {
+      "name": "escrow",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz/smart/eyJsb2NrX2luZm8iOnsidXNlciI6InRlcnJhMXJnZ2dzc3BxdWF4anA0bG1lZ3g3YTNxNGw5bGc0NGhudTdyanhhIn19",
+      "requested_height": 23743299,
+      "returned_height": 23743299,
+      "response": {
+        "data": {
+          "amount": "7864405222",
+          "coefficient": "9",
+          "start": 17,
+          "end": 313,
+          "slope": "680573528",
+          "fixed_amount": "7864405222",
+          "voting_power": "70099073384"
+        }
+      }
+    },
+    {
+      "name": "LUNA",
+      "url": "https://terra-api.polkachu.com/cosmos/bank/v1beta1/balances/terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa/by_denom?denom=uluna",
+      "requested_height": 23743300,
+      "returned_height": 23743300,
+      "response": {
+        "balance": {
+          "denom": "uluna",
+          "amount": "989025"
+        }
+      }
+    },
+    {
+      "name": "ampLUNA",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct/smart/eyJiYWxhbmNlIjp7ImFkZHJlc3MiOiJ0ZXJyYTFyZ2dnc3NwcXVheGpwNGxtZWd4N2EzcTRsOWxnNDRobnU3cmp4YSJ9fQ==",
+      "requested_height": 23743300,
+      "returned_height": 23743300,
+      "response": {
+        "data": {
+          "balance": "9417938275"
+        }
+      }
+    },
+    {
+      "name": "escrow",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz/smart/eyJsb2NrX2luZm8iOnsidXNlciI6InRlcnJhMXJnZ2dzc3BxdWF4anA0bG1lZ3g3YTNxNGw5bGc0NGhudTdyanhhIn19",
+      "requested_height": 23743300,
+      "returned_height": 23743300,
+      "response": {
+        "data": {
+          "amount": "7864405222",
+          "coefficient": "9",
+          "start": 17,
+          "end": 313,
+          "slope": "680573528",
+          "fixed_amount": "7864405222",
+          "voting_power": "70099073384"
+        }
+      }
+    },
+    {
+      "name": "LUNA",
+      "url": "https://terra-api.polkachu.com/cosmos/bank/v1beta1/balances/terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa/by_denom?denom=uluna",
+      "requested_height": 23743302,
+      "returned_height": 23743302,
+      "response": {
+        "balance": {
+          "denom": "uluna",
+          "amount": "989025"
+        }
+      }
+    },
+    {
+      "name": "ampLUNA",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct/smart/eyJiYWxhbmNlIjp7ImFkZHJlc3MiOiJ0ZXJyYTFyZ2dnc3NwcXVheGpwNGxtZWd4N2EzcTRsOWxnNDRobnU3cmp4YSJ9fQ==",
+      "requested_height": 23743302,
+      "returned_height": 23743302,
+      "response": {
+        "data": {
+          "balance": "9417938275"
+        }
+      }
+    },
+    {
+      "name": "escrow",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz/smart/eyJsb2NrX2luZm8iOnsidXNlciI6InRlcnJhMXJnZ2dzc3BxdWF4anA0bG1lZ3g3YTNxNGw5bGc0NGhudTdyanhhIn19",
+      "requested_height": 23743302,
+      "returned_height": 23743302,
+      "response": {
+        "data": {
+          "amount": "7864405222",
+          "coefficient": "9",
+          "start": 17,
+          "end": 313,
+          "slope": "680573528",
+          "fixed_amount": "7864405222",
+          "voting_power": "70099073384"
+        }
+      }
+    },
+    {
+      "name": "LUNA",
+      "url": "https://terra-api.polkachu.com/cosmos/bank/v1beta1/balances/terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa/by_denom?denom=uluna",
+      "requested_height": 23743303,
+      "returned_height": 23743303,
+      "response": {
+        "balance": {
+          "denom": "uluna",
+          "amount": "983607"
+        }
+      }
+    },
+    {
+      "name": "ampLUNA",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct/smart/eyJiYWxhbmNlIjp7ImFkZHJlc3MiOiJ0ZXJyYTFyZ2dnc3NwcXVheGpwNGxtZWd4N2EzcTRsOWxnNDRobnU3cmp4YSJ9fQ==",
+      "requested_height": 23743303,
+      "returned_height": 23743303,
+      "response": {
+        "data": {
+          "balance": "0"
+        }
+      }
+    },
+    {
+      "name": "escrow",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz/smart/eyJsb2NrX2luZm8iOnsidXNlciI6InRlcnJhMXJnZ2dzc3BxdWF4anA0bG1lZ3g3YTNxNGw5bGc0NGhudTdyanhhIn19",
+      "requested_height": 23743303,
+      "returned_height": 23743303,
+      "response": {
+        "data": {
+          "amount": "17282343497",
+          "coefficient": "9",
+          "start": 17,
+          "end": 313,
+          "slope": "1495587417",
+          "fixed_amount": "17282343497",
+          "voting_power": "154045503951"
+        }
+      }
+    },
+    {
+      "name": "LUNA",
+      "url": "https://terra-api.polkachu.com/cosmos/bank/v1beta1/balances/terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa/by_denom?denom=uluna",
+      "requested_height": 23743306,
+      "returned_height": 23743306,
+      "response": {
+        "balance": {
+          "denom": "uluna",
+          "amount": "979259"
+        }
+      }
+    },
+    {
+      "name": "ampLUNA",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct/smart/eyJiYWxhbmNlIjp7ImFkZHJlc3MiOiJ0ZXJyYTFyZ2dnc3NwcXVheGpwNGxtZWd4N2EzcTRsOWxnNDRobnU3cmp4YSJ9fQ==",
+      "requested_height": 23743306,
+      "returned_height": 23743306,
+      "response": {
+        "data": {
+          "balance": "0"
+        }
+      }
+    },
+    {
+      "name": "escrow",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz/smart/eyJsb2NrX2luZm8iOnsidXNlciI6InRlcnJhMXJnZ2dzc3BxdWF4anA0bG1lZ3g3YTNxNGw5bGc0NGhudTdyanhhIn19",
+      "requested_height": 23743306,
+      "returned_height": 23743306,
+      "response": {
+        "data": {
+          "amount": "17282343497",
+          "coefficient": "9",
+          "start": 17,
+          "end": 314,
+          "slope": "1495587418",
+          "fixed_amount": "17282343497",
+          "voting_power": "155541091472"
+        }
+      }
+    },
+    {
+      "name": "hub_config",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk/smart/eyJjb25maWciOnt9fQ==",
+      "requested_height": 23743298,
+      "returned_height": 23743298,
+      "response": {
+        "data": {
+          "owner": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+          "new_owner": null,
+          "stake_token": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+          "epoch_period": 259200,
+          "unbond_period": 1814400,
+          "validators": [
+            "terravaloper15lsftv92eyssjwkh2393s0nhjc07kryqen2fqf",
+            "terravaloper17kh8ngu3s74epwympaxrp4ukahm5rvtf5zc8ma",
+            "terravaloper1f6wuq93320s6w7vvnkc0576g9mtqfmz9a8wqxk",
+            "terravaloper1lelhxdzwn9ddecv6sv0kcxj5tguurxnzcfs5wf",
+            "terravaloper1rr2g4z2ch4cqwl8s70yj94a5l2vakg0v36nmjh",
+            "terravaloper1wdymftapg5pcvf2aqw4pd0yuuh5w9m6yqdnukv",
+            "terravaloper1u8lglu36g5x6shp2xyd35hcs45x9cvmj6tmvd8",
+            "terravaloper1tm0xkark2ufecmdhgaaw7gqsycyt4qag6py8x6",
+            "terravaloper1ygwhuksjq3nymd9n8kmceaxd3vxv97u7ja33aj",
+            "terravaloper1jt8pcx4sesgztjkjsvjjqtvyfgcehqx09u4exq",
+            "terravaloper1t3zvwaz7v3epg3f33waxajv4nj95mt8ma9yc7g",
+            "terravaloper14rftkw37eltf74degzajq4s5phg23vjlu9h9as",
+            "terravaloper10mmhvx5nrnuye2x9zhe02jcg0hfzzzjlwc0sxw",
+            "terravaloper1l920a79akuc98hz4389axf9ctcymrf5ays578x",
+            "terravaloper1pgyelqv0hwjavgf6vhdm4e4pt766wfxxczu20l",
+            "terravaloper1wr0p7dzss74wfmzfqm8r65mk26efg5zhzpm77s",
+            "terravaloper1pet430t7ykswxuyhh56d4gk6rt7qgu9as6a5r0",
+            "terravaloper1yy5379nk24xffpq4egw7ue4ad3j7l79ma2enmz",
+            "terravaloper188e99yz54744uhr8xjfxmmplhnuw75xea55zfp",
+            "terravaloper1vcd42qfvlvnjwaw7hvl6y32wrzqxvas653yus9",
+            "terravaloper1htey4gcdcass29vn4dwjcuq58mrvv8ra5pjz4k",
+            "terravaloper1vm5azhvaxeanc7auxh02y8jmxrk8tj93f43e7j",
+            "terravaloper199fjq4rnfvz24cktl8cervx8h8e90rukmgdv5x"
+          ],
+          "fee_config": {
+            "protocol_fee_contract": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+            "protocol_reward_fee": "0.08"
+          },
+          "delegation_strategy": {
+            "gauges": {
+              "amp_gauges": "terra1aumv9uyv2ltf8upsf88338ctf922q439a0v2tpss5s2j9g0j8zzsrtq9t2",
+              "emp_gauges": null,
+              "amp_factor_bps": 10000,
+              "min_delegation_bps": 50,
+              "max_delegation_bps": 2500,
+              "validator_count": 30
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "creda_contract",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+      "requested_height": 23743298,
+      "returned_height": 23743298,
+      "response": {
+        "address": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+        "contract_info": {
+          "code_id": "3995",
+          "creator": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+          "admin": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "label": "creda_portfolio",
+          "created": {
+            "block_height": "18056511",
+            "tx_index": "0"
+          },
+          "ibc_port_id": "",
+          "extension": null
+        }
+      }
+    },
+    {
+      "name": "token_info",
+      "url": "https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct/smart/eyJ0b2tlbl9pbmZvIjp7fX0=",
+      "requested_height": 23743298,
+      "returned_height": 23743298,
+      "response": {
+        "data": {
+          "name": "Eris Amplified LUNA",
+          "symbol": "ampLUNA",
+          "decimals": 6,
+          "total_supply": "13881023006479"
+        }
+      }
+    }
+  ]
+}

@@ -13,37 +13,37 @@
       "title": "Overview",
       "page": "https://phoenix-foundation-irregularities.pfc.zone/record/",
       "text": "https://phoenix-foundation-irregularities.pfc.zone/record/readable/overview.txt",
-      "text_sha256": "0da6c158c47599caaa4389f9092fe069fb1597b4515aa9f5f6360f80042493fd"
+      "text_sha256": "883d5257904e71717765bc9317a61ade976a492f74287c8a91e58f8c43194ec9"
     },
     {
       "title": "Payments",
       "page": "https://phoenix-foundation-irregularities.pfc.zone/record/payments/",
       "text": "https://phoenix-foundation-irregularities.pfc.zone/record/readable/payments.txt",
-      "text_sha256": "61a87fa051b3f85b57310b16c9699b1016fb5a033c2179fe0f096e4c00baa373"
+      "text_sha256": "69835c193e69c0f8303bbdf791768a7eb4261aea9adb6742213e7975eb906071"
     },
     {
       "title": "Power consolidation",
       "page": "https://phoenix-foundation-irregularities.pfc.zone/record/history/",
       "text": "https://phoenix-foundation-irregularities.pfc.zone/record/readable/history.txt",
-      "text_sha256": "62ba135275bb965a63574d55d3ee9fcf24707438ae7cf6c6615dd739ad0fd4b1"
+      "text_sha256": "45f064de427c3fefba9b5226fddc0a6152cabbbeb4188630ac3768c3974c8782"
     },
     {
       "title": "Accountability",
       "page": "https://phoenix-foundation-irregularities.pfc.zone/record/handover/",
       "text": "https://phoenix-foundation-irregularities.pfc.zone/record/readable/handover.txt",
-      "text_sha256": "479ce34a8446f2b67441efff963c2eeb75e32c7f31ad652b685782d4646cf4f6"
+      "text_sha256": "a5987f39ffab033eeda77661c18f9e70058e39d6c1a4a554b8ffd7decb21376c"
     },
     {
       "title": "Supporting records",
       "page": "https://phoenix-foundation-irregularities.pfc.zone/record/evidence/",
       "text": "https://phoenix-foundation-irregularities.pfc.zone/record/readable/evidence.txt",
-      "text_sha256": "1ad462c555b93f4db549c60a1ea295a1df6f6352e5a29eea5e92c739b5184bf4"
+      "text_sha256": "799b91429c5b77cc37264bad05e49bd4d811d5cc55e4576643c6c94cb72a20d3"
     },
     {
       "title": "Sources",
       "page": "https://phoenix-foundation-irregularities.pfc.zone/record/sources/",
       "text": "https://phoenix-foundation-irregularities.pfc.zone/record/readable/sources.txt",
-      "text_sha256": "0d8c34b6d172f68b672e2482caf7b9f90f646a6506be9e4c96269884d3d69dcb"
+      "text_sha256": "8bacee2f7ca2905138dbf7c75e829df8a1a0765bb6105c976a84e8da4fa6832b"
     }
   ],
   "datasets": [

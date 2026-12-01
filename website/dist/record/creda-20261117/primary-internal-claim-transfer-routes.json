@@ -1,0 +1,1462 @@
+[
+  {
+    "from": "terra1alxk3fmhcl0ga80gl9yj9zp3ezjm4sdh8a9l9c",
+    "from_label": "ERIS multisig signer wallet",
+    "to": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+    "to_label": "Phoenix Think Tank member wallet",
+    "denom": "uluna",
+    "count": 2,
+    "oracle_usd_at_transfer": "0.711925644037",
+    "raw_amount": 3999998
+  },
+  {
+    "from": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+    "from_label": "Phoenix Think Tank member wallet",
+    "to": "terra1alxk3fmhcl0ga80gl9yj9zp3ezjm4sdh8a9l9c",
+    "to_label": "ERIS multisig signer wallet",
+    "denom": "uluna",
+    "count": 3,
+    "oracle_usd_at_transfer": "0.711925468649",
+    "raw_amount": 3999997
+  },
+  {
+    "from": "terra1tc4v9rnk9xhj50mmn2p7nu89zd4t8c3av7qv5s",
+    "from_label": "terra1tc4v9rnk9xhj50mmn2p7nu89zd4t8c3av7qv5s",
+    "to": "terra1dmalryd9chukg43hfph2h2g806dzqlpvr7x55e",
+    "to_label": "terra1dmalryd9chukg43hfph2h2g806dzqlpvr7x55e",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
+    "count": 2,
+    "oracle_usd_at_transfer": "6812.3478967079850964",
+    "raw_amount": 9116649998
+  },
+  {
+    "from": "terra1wgrzscvefvlme6zhgxsdj92tfsczflwjlzujjt",
+    "from_label": "terra1wgrzscvefvlme6zhgxsdj92tfsczflwjlzujjt",
+    "to": "terra1gygragtv7rhv86scnq4lkw0kw499939qer9ur5",
+    "to_label": "terra1gygragtv7rhv86scnq4lkw0kw499939qer9ur5",
+    "denom": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+    "count": 5,
+    "oracle_usd_at_transfer": "2913.6022463220214175",
+    "raw_amount": 18909687876
+  },
+  {
+    "from": "terra1gygragtv7rhv86scnq4lkw0kw499939qer9ur5",
+    "from_label": "terra1gygragtv7rhv86scnq4lkw0kw499939qer9ur5",
+    "to": "terra1wgrzscvefvlme6zhgxsdj92tfsczflwjlzujjt",
+    "to_label": "terra1wgrzscvefvlme6zhgxsdj92tfsczflwjlzujjt",
+    "denom": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+    "count": 1,
+    "oracle_usd_at_transfer": "15.352556631209622",
+    "raw_amount": 101000020
+  },
+  {
+    "from": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+    "from_label": "Creda reserve-controller wallet",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 7,
+    "oracle_usd_at_transfer": "41513.514840616389017579",
+    "raw_amount": 59894220
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+    "to_label": "Creda reserve-controller wallet",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 7,
+    "oracle_usd_at_transfer": "65896.973302669566003644",
+    "raw_amount": 89864287
+  },
+  {
+    "from": "terra1yct7ls8kw3x2ucm66rxg7mgtyvw7kr5v4t4xsx",
+    "from_label": "terra1yct7ls8kw3x2ucm66rxg7mgtyvw7kr5v4t4xsx",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "7386.283886414778585574",
+    "raw_amount": 10014079
+  },
+  {
+    "from": "terra1alxk3fmhcl0ga80gl9yj9zp3ezjm4sdh8a9l9c",
+    "from_label": "ERIS multisig signer wallet",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 9,
+    "oracle_usd_at_transfer": "50395.389855967922763500",
+    "raw_amount": 70801004
+  },
+  {
+    "from": "terra1wlfagw79h0tushlz7uhvg3kxg5qq6zeg6axazf",
+    "from_label": "terra1wlfagw79h0tushlz7uhvg3kxg5qq6zeg6axazf",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "27184.758592503541551053",
+    "raw_amount": 36050797
+  },
+  {
+    "from": "terra1ecv3d47zu39krzn784yy4lql76g6akfkz2k587",
+    "from_label": "terra1ecv3d47zu39krzn784yy4lql76g6akfkz2k587",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 67,
+    "oracle_usd_at_transfer": "85473.794769120523856398",
+    "raw_amount": 113154993
+  },
+  {
+    "from": "terra17gwkex7luqhfpkj9czqfwld8tvpes3x00njmjt",
+    "from_label": "terra17gwkex7luqhfpkj9czqfwld8tvpes3x00njmjt",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "509.27055497111316509",
+    "raw_amount": 686695
+  },
+  {
+    "from": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "from_label": "ve3 asset-compounding contract",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 112,
+    "oracle_usd_at_transfer": "242146.875605252024079168",
+    "raw_amount": 333857145
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg",
+    "to_label": "Phoenix Directive Stewardship",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1248,
+    "oracle_usd_at_transfer": "4526.659206055717378442",
+    "raw_amount": 6100306
+  },
+  {
+    "from": "terra1kghs7t46ysmjk0vcxpg8lt4u2yyfw5wav0xf9m",
+    "from_label": "terra1kghs7t46ysmjk0vcxpg8lt4u2yyfw5wav0xf9m",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 4,
+    "oracle_usd_at_transfer": "1.125663258480549278",
+    "raw_amount": 1516
+  },
+  {
+    "from": "terra1kghs7t46ysmjk0vcxpg8lt4u2yyfw5wav0xf9m",
+    "from_label": "terra1kghs7t46ysmjk0vcxpg8lt4u2yyfw5wav0xf9m",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "0.22611345146827494",
+    "raw_amount": 305
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1kghs7t46ysmjk0vcxpg8lt4u2yyfw5wav0xf9m",
+    "to_label": "terra1kghs7t46ysmjk0vcxpg8lt4u2yyfw5wav0xf9m",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "1.351028478166800194",
+    "raw_amount": 1815
+  },
+  {
+    "from": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+    "from_label": "Phoenix Board member wallet",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "74.594244288326717709",
+    "raw_amount": 99999
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1qdjsxsv96aagrdxz83gwtjk8qvf2mrg4y8y3dqjxg556lm79pg5qdgmaxl",
+    "to_label": "Creda / ve3 zapper",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 14,
+    "oracle_usd_at_transfer": "59058.713886272468433896",
+    "raw_amount": 84126880
+  },
+  {
+    "from": "terra1qdjsxsv96aagrdxz83gwtjk8qvf2mrg4y8y3dqjxg556lm79pg5qdgmaxl",
+    "from_label": "Creda / ve3 zapper",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 15,
+    "oracle_usd_at_transfer": "59061.985797888318999515",
+    "raw_amount": 84131119
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+    "to_label": "Phoenix Board member wallet",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "74.67574403417919602",
+    "raw_amount": 99995
+  },
+  {
+    "from": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
+    "from_label": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "214.972452572019539865",
+    "raw_amount": 271692
+  },
+  {
+    "from": "terra1625fll40qld9wvypc2jfc2rwrhe9732vdky9cx",
+    "from_label": "terra1625fll40qld9wvypc2jfc2rwrhe9732vdky9cx",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "8102.102684640263839176",
+    "raw_amount": 10883964
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1625fll40qld9wvypc2jfc2rwrhe9732vdky9cx",
+    "to_label": "terra1625fll40qld9wvypc2jfc2rwrhe9732vdky9cx",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "8102.096729381547702104",
+    "raw_amount": 10883956
+  },
+  {
+    "from": "terra1qdjsxsv96aagrdxz83gwtjk8qvf2mrg4y8y3dqjxg556lm79pg5qdgmaxl",
+    "from_label": "Creda / ve3 zapper",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 857,
+    "oracle_usd_at_transfer": "6551.862580462487755407",
+    "raw_amount": 8919198
+  },
+  {
+    "from": "terra17gwkex7luqhfpkj9czqfwld8tvpes3x00njmjt",
+    "from_label": "terra17gwkex7luqhfpkj9czqfwld8tvpes3x00njmjt",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 31,
+    "oracle_usd_at_transfer": "33732.689609328235653817",
+    "raw_amount": 45168127
+  },
+  {
+    "from": "terra1gpqalumaqz97h0nqyqtxf85cwte37l6hps03mt",
+    "from_label": "terra1gpqalumaqz97h0nqyqtxf85cwte37l6hps03mt",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 6,
+    "oracle_usd_at_transfer": "3871.163179222730935509",
+    "raw_amount": 5790137
+  },
+  {
+    "from": "terra1mnhs7vwpnpvg266h6c8vwqutn737yunmym882p",
+    "from_label": "terra1mnhs7vwpnpvg266h6c8vwqutn737yunmym882p",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 10,
+    "oracle_usd_at_transfer": "7591.573173279161893462",
+    "raw_amount": 9700607
+  },
+  {
+    "from": "terra1mnhs7vwpnpvg266h6c8vwqutn737yunmym882p",
+    "from_label": "terra1mnhs7vwpnpvg266h6c8vwqutn737yunmym882p",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 7,
+    "oracle_usd_at_transfer": "39992.058249742910475699",
+    "raw_amount": 52074130
+  },
+  {
+    "from": "terra1eqsaqme8y5x93sl3y03e7alakpdc5adt5zr74q",
+    "from_label": "terra1eqsaqme8y5x93sl3y03e7alakpdc5adt5zr74q",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 2,
+    "oracle_usd_at_transfer": "768.468311328598984312",
+    "raw_amount": 1014002
+  },
+  {
+    "from": "terra1x6vq4m8v2ft4vqn984jjafyjs59599wlpr75q8",
+    "from_label": "terra1x6vq4m8v2ft4vqn984jjafyjs59599wlpr75q8",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "35057.451949999637233152",
+    "raw_amount": 46110624
+  },
+  {
+    "from": "terra1zq4q8qsrwztenme2a3ehhknxadr9n5qwsur438",
+    "from_label": "terra1zq4q8qsrwztenme2a3ehhknxadr9n5qwsur438",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 4,
+    "oracle_usd_at_transfer": "8386.34975916389147808",
+    "raw_amount": 11081173
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1ecv3d47zu39krzn784yy4lql76g6akfkz2k587",
+    "to_label": "terra1ecv3d47zu39krzn784yy4lql76g6akfkz2k587",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 16,
+    "oracle_usd_at_transfer": "85884.399129327874077095",
+    "raw_amount": 112765476
+  },
+  {
+    "from": "terra1puk4q26j3nxkwxa3cvvnpdhl9wm3wpc7pj33px",
+    "from_label": "terra1puk4q26j3nxkwxa3cvvnpdhl9wm3wpc7pj33px",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "2725.961260027354643263",
+    "raw_amount": 3600109
+  },
+  {
+    "from": "terra1alxk3fmhcl0ga80gl9yj9zp3ezjm4sdh8a9l9c",
+    "from_label": "ERIS multisig signer wallet",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 2,
+    "oracle_usd_at_transfer": "995.225236201034001022",
+    "raw_amount": 1337981
+  },
+  {
+    "from": "terra1zq4q8qsrwztenme2a3ehhknxadr9n5qwsur438",
+    "from_label": "terra1zq4q8qsrwztenme2a3ehhknxadr9n5qwsur438",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 71,
+    "oracle_usd_at_transfer": "14350.940813015388302159",
+    "raw_amount": 18869761
+  },
+  {
+    "from": "terra1tt48s9jppy83xlkrdkcwpw5a26643z8saqs7qj",
+    "from_label": "terra1tt48s9jppy83xlkrdkcwpw5a26643z8saqs7qj",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "29984.870832557348722759",
+    "raw_amount": 38246339
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra17gwkex7luqhfpkj9czqfwld8tvpes3x00njmjt",
+    "to_label": "terra17gwkex7luqhfpkj9czqfwld8tvpes3x00njmjt",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 25,
+    "oracle_usd_at_transfer": "34516.997763839071735323",
+    "raw_amount": 45694372
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1yct7ls8kw3x2ucm66rxg7mgtyvw7kr5v4t4xsx",
+    "to_label": "terra1yct7ls8kw3x2ucm66rxg7mgtyvw7kr5v4t4xsx",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "7777.25745536025707194",
+    "raw_amount": 10002646
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1puk4q26j3nxkwxa3cvvnpdhl9wm3wpc7pj33px",
+    "to_label": "terra1puk4q26j3nxkwxa3cvvnpdhl9wm3wpc7pj33px",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 4,
+    "oracle_usd_at_transfer": "4195.611566895880143352",
+    "raw_amount": 5821018
+  },
+  {
+    "from": "terra1zstf4e0au48fy56kkztsfea2m4fl4nd040etn8",
+    "from_label": "terra1zstf4e0au48fy56kkztsfea2m4fl4nd040etn8",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "4692.764415954101151984",
+    "raw_amount": 6000412
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1zstf4e0au48fy56kkztsfea2m4fl4nd040etn8",
+    "to_label": "terra1zstf4e0au48fy56kkztsfea2m4fl4nd040etn8",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 4,
+    "oracle_usd_at_transfer": "18146.014465898746800272",
+    "raw_amount": 24281656
+  },
+  {
+    "from": "terra1zstf4e0au48fy56kkztsfea2m4fl4nd040etn8",
+    "from_label": "terra1zstf4e0au48fy56kkztsfea2m4fl4nd040etn8",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "12670.708080067938702296",
+    "raw_amount": 18062812
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1eqsaqme8y5x93sl3y03e7alakpdc5adt5zr74q",
+    "to_label": "terra1eqsaqme8y5x93sl3y03e7alakpdc5adt5zr74q",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "780.154686303861821284",
+    "raw_amount": 1011596
+  },
+  {
+    "from": "terra1pwpz0acvw0mc0clr4kknedt94efhwzj80y8shy",
+    "from_label": "terra1pwpz0acvw0mc0clr4kknedt94efhwzj80y8shy",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "151.790753111936852514",
+    "raw_amount": 199999
+  },
+  {
+    "from": "terra1w2vmuy5exxl7guxlypyz06cwm4cvpua2qall66",
+    "from_label": "terra1w2vmuy5exxl7guxlypyz06cwm4cvpua2qall66",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 33,
+    "oracle_usd_at_transfer": "133.336355199210903467",
+    "raw_amount": 181447
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1gpqalumaqz97h0nqyqtxf85cwte37l6hps03mt",
+    "to_label": "terra1gpqalumaqz97h0nqyqtxf85cwte37l6hps03mt",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "6919.548620446105901196",
+    "raw_amount": 9729285
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1mnhs7vwpnpvg266h6c8vwqutn737yunmym882p",
+    "to_label": "terra1mnhs7vwpnpvg266h6c8vwqutn737yunmym882p",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 5,
+    "oracle_usd_at_transfer": "48198.350918594592382400",
+    "raw_amount": 62091321
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1alxk3fmhcl0ga80gl9yj9zp3ezjm4sdh8a9l9c",
+    "to_label": "ERIS multisig signer wallet",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 9,
+    "oracle_usd_at_transfer": "55860.602384528334720758",
+    "raw_amount": 72207230
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1wlfagw79h0tushlz7uhvg3kxg5qq6zeg6axazf",
+    "to_label": "terra1wlfagw79h0tushlz7uhvg3kxg5qq6zeg6axazf",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 2,
+    "oracle_usd_at_transfer": "33294.917539402998254630",
+    "raw_amount": 44671050
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1zq4q8qsrwztenme2a3ehhknxadr9n5qwsur438",
+    "to_label": "terra1zq4q8qsrwztenme2a3ehhknxadr9n5qwsur438",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 8,
+    "oracle_usd_at_transfer": "21311.197022803137918078",
+    "raw_amount": 29697378
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1jd2tam4svukk7pg8fv0dkj7zgwes9yw5c2h3wm0gkjcwdth2mpfsxxw6zd",
+    "to_label": "BTC Backing Treasury",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 2,
+    "oracle_usd_at_transfer": "62679.515460459652512985",
+    "raw_amount": 78664129
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1pwpz0acvw0mc0clr4kknedt94efhwzj80y8shy",
+    "to_label": "terra1pwpz0acvw0mc0clr4kknedt94efhwzj80y8shy",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 4,
+    "oracle_usd_at_transfer": "3689.301605131601801703",
+    "raw_amount": 4684218
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1x6vq4m8v2ft4vqn984jjafyjs59599wlpr75q8",
+    "to_label": "terra1x6vq4m8v2ft4vqn984jjafyjs59599wlpr75q8",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "35090.038006724366910504",
+    "raw_amount": 45756516
+  },
+  {
+    "from": "terra1g655nxkfvgaayk0yw99zykgeezvyd2w5n4khyr",
+    "from_label": "terra1g655nxkfvgaayk0yw99zykgeezvyd2w5n4khyr",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "193.13152248927160998",
+    "raw_amount": 250364
+  },
+  {
+    "from": "terra1fu2ddncwngqhwmupq09pf4ed9czunc99fjky2k",
+    "from_label": "terra1fu2ddncwngqhwmupq09pf4ed9czunc99fjky2k",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 4,
+    "oracle_usd_at_transfer": "1737.365708841691561245",
+    "raw_amount": 2560758
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1fu2ddncwngqhwmupq09pf4ed9czunc99fjky2k",
+    "to_label": "terra1fu2ddncwngqhwmupq09pf4ed9czunc99fjky2k",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "10655.604536878732114096",
+    "raw_amount": 12941562
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1w2vmuy5exxl7guxlypyz06cwm4cvpua2qall66",
+    "to_label": "terra1w2vmuy5exxl7guxlypyz06cwm4cvpua2qall66",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 8,
+    "oracle_usd_at_transfer": "113.887987894302999878",
+    "raw_amount": 159157
+  },
+  {
+    "from": "terra1pwpz0acvw0mc0clr4kknedt94efhwzj80y8shy",
+    "from_label": "terra1pwpz0acvw0mc0clr4kknedt94efhwzj80y8shy",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 15,
+    "oracle_usd_at_transfer": "3373.898103304776240992",
+    "raw_amount": 4528542
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1g655nxkfvgaayk0yw99zykgeezvyd2w5n4khyr",
+    "to_label": "terra1g655nxkfvgaayk0yw99zykgeezvyd2w5n4khyr",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "158.898731205793725048",
+    "raw_amount": 251412
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
+    "to_label": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "66.622421444157554796",
+    "raw_amount": 103596
+  },
+  {
+    "from": "terra1u3x9k8s7w027gfsvttxz3xh8kg046jvchanpw6",
+    "from_label": "terra1u3x9k8s7w027gfsvttxz3xh8kg046jvchanpw6",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "28.653559946366246784",
+    "raw_amount": 43704
+  },
+  {
+    "from": "terra1yy7ea6pq3l27n9fytns7js89spen9jufq8n53a",
+    "from_label": "terra1yy7ea6pq3l27n9fytns7js89spen9jufq8n53a",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "917.646456096373935024",
+    "raw_amount": 1400019
+  },
+  {
+    "from": "terra1g655nxkfvgaayk0yw99zykgeezvyd2w5n4khyr",
+    "from_label": "terra1g655nxkfvgaayk0yw99zykgeezvyd2w5n4khyr",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "164.438639348023181802",
+    "raw_amount": 251411
+  },
+  {
+    "from": "terra1puk4q26j3nxkwxa3cvvnpdhl9wm3wpc7pj33px",
+    "from_label": "terra1puk4q26j3nxkwxa3cvvnpdhl9wm3wpc7pj33px",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "1443.675644628439808358",
+    "raw_amount": 2200057
+  },
+  {
+    "from": "terra1pumwd4cedmv4hh8stt9tsc059vv75nv3p294v7",
+    "from_label": "terra1pumwd4cedmv4hh8stt9tsc059vv75nv3p294v7",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "1000.226637661505822502",
+    "raw_amount": 1524633
+  },
+  {
+    "from": "terra1pumwd4cedmv4hh8stt9tsc059vv75nv3p294v7",
+    "from_label": "terra1pumwd4cedmv4hh8stt9tsc059vv75nv3p294v7",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "247.927247849101798228",
+    "raw_amount": 377662
+  },
+  {
+    "from": "terra1fjd6thl0dqh6e5wv9z7rdrqzmtp0xau7fdejpq",
+    "from_label": "terra1fjd6thl0dqh6e5wv9z7rdrqzmtp0xau7fdejpq",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 2,
+    "oracle_usd_at_transfer": "32.739900711667376061",
+    "raw_amount": 49431
+  },
+  {
+    "from": "terra1jd2tam4svukk7pg8fv0dkj7zgwes9yw5c2h3wm0gkjcwdth2mpfsxxw6zd",
+    "from_label": "BTC Backing Treasury",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "25390.104694456236408884",
+    "raw_amount": 38520428
+  },
+  {
+    "from": "terra1wlfagw79h0tushlz7uhvg3kxg5qq6zeg6axazf",
+    "from_label": "terra1wlfagw79h0tushlz7uhvg3kxg5qq6zeg6axazf",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "5646.584492873197160656",
+    "raw_amount": 8751992
+  },
+  {
+    "from": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+    "from_label": "Phoenix Think Tank member wallet",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "1468.438672985828813217",
+    "raw_amount": 2292537
+  },
+  {
+    "from": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+    "from_label": "Creda reserve-controller wallet",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "18429.840250430393993817",
+    "raw_amount": 28903303
+  },
+  {
+    "from": "terra12ja9n7fhcrqndv8y3a304ppk7facmcx7xr552s",
+    "from_label": "terra12ja9n7fhcrqndv8y3a304ppk7facmcx7xr552s",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 2,
+    "oracle_usd_at_transfer": "203.000830339974434542",
+    "raw_amount": 320466
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra12ja9n7fhcrqndv8y3a304ppk7facmcx7xr552s",
+    "to_label": "terra12ja9n7fhcrqndv8y3a304ppk7facmcx7xr552s",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 2,
+    "oracle_usd_at_transfer": "203.066563039332089107",
+    "raw_amount": 320461
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1fjd6thl0dqh6e5wv9z7rdrqzmtp0xau7fdejpq",
+    "to_label": "terra1fjd6thl0dqh6e5wv9z7rdrqzmtp0xau7fdejpq",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "30.703588626390493228",
+    "raw_amount": 49334
+  },
+  {
+    "from": "terra17ymux3nuuz5t0vjhc0kg2wkhqfg6qtf7hypwk2",
+    "from_label": "terra17ymux3nuuz5t0vjhc0kg2wkhqfg6qtf7hypwk2",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 10,
+    "oracle_usd_at_transfer": "2308.030454482375611045",
+    "raw_amount": 3449990
+  },
+  {
+    "from": "terra18jw4m5e52w8g02dgfm6h4cn9el6f2xyr6ny6zp",
+    "from_label": "terra18jw4m5e52w8g02dgfm6h4cn9el6f2xyr6ny6zp",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "300.549171155802186016",
+    "raw_amount": 499667
+  },
+  {
+    "from": "terra1eahaxenujjzzx3kx8zc6qw332j352axt4f7lun",
+    "from_label": "terra1eahaxenujjzzx3kx8zc6qw332j352axt4f7lun",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 4,
+    "oracle_usd_at_transfer": "636.232408308860806921",
+    "raw_amount": 830203
+  },
+  {
+    "from": "terra1qwr5gy6xxazm6ad3uerwuxsyyduy2c730qw4th",
+    "from_label": "terra1qwr5gy6xxazm6ad3uerwuxsyyduy2c730qw4th",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 2,
+    "oracle_usd_at_transfer": "242.554134593142939772",
+    "raw_amount": 403256
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1qwr5gy6xxazm6ad3uerwuxsyyduy2c730qw4th",
+    "to_label": "terra1qwr5gy6xxazm6ad3uerwuxsyyduy2c730qw4th",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "240.807499306327783207",
+    "raw_amount": 399317
+  },
+  {
+    "from": "terra1w2vmuy5exxl7guxlypyz06cwm4cvpua2qall66",
+    "from_label": "terra1w2vmuy5exxl7guxlypyz06cwm4cvpua2qall66",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "8.375018447037208349",
+    "raw_amount": 12183
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra17ymux3nuuz5t0vjhc0kg2wkhqfg6qtf7hypwk2",
+    "to_label": "terra17ymux3nuuz5t0vjhc0kg2wkhqfg6qtf7hypwk2",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 6,
+    "oracle_usd_at_transfer": "2448.065121798614168696",
+    "raw_amount": 3469929
+  },
+  {
+    "from": "terra1usghhperaltd00gfm4ypyqgmtr38ea8jww04hj",
+    "from_label": "terra1usghhperaltd00gfm4ypyqgmtr38ea8jww04hj",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "63.262784169818860131",
+    "raw_amount": 99999
+  },
+  {
+    "from": "terra1gedunjdcgnmz5uu8mdc0x0y8jlsajfmfrt9q6n",
+    "from_label": "terra1gedunjdcgnmz5uu8mdc0x0y8jlsajfmfrt9q6n",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "106.888050337034881484",
+    "raw_amount": 166194
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1gedunjdcgnmz5uu8mdc0x0y8jlsajfmfrt9q6n",
+    "to_label": "terra1gedunjdcgnmz5uu8mdc0x0y8jlsajfmfrt9q6n",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "111.188340499372925961",
+    "raw_amount": 174165
+  },
+  {
+    "from": "terra1gedunjdcgnmz5uu8mdc0x0y8jlsajfmfrt9q6n",
+    "from_label": "terra1gedunjdcgnmz5uu8mdc0x0y8jlsajfmfrt9q6n",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 2,
+    "oracle_usd_at_transfer": "5.004232500924451270",
+    "raw_amount": 7834
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1pumwd4cedmv4hh8stt9tsc059vv75nv3p294v7",
+    "to_label": "terra1pumwd4cedmv4hh8stt9tsc059vv75nv3p294v7",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 2,
+    "oracle_usd_at_transfer": "1217.224234974884702985",
+    "raw_amount": 1933053
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1u3x9k8s7w027gfsvttxz3xh8kg046jvchanpw6",
+    "to_label": "terra1u3x9k8s7w027gfsvttxz3xh8kg046jvchanpw6",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "28.20095299245737392",
+    "raw_amount": 44770
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1yy7ea6pq3l27n9fytns7js89spen9jufq8n53a",
+    "to_label": "terra1yy7ea6pq3l27n9fytns7js89spen9jufq8n53a",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "907.211588076805050297",
+    "raw_amount": 1434409
+  },
+  {
+    "from": "terra1gpqalumaqz97h0nqyqtxf85cwte37l6hps03mt",
+    "from_label": "terra1gpqalumaqz97h0nqyqtxf85cwte37l6hps03mt",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "2636.696154811396209444",
+    "raw_amount": 3856092
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra18jw4m5e52w8g02dgfm6h4cn9el6f2xyr6ny6zp",
+    "to_label": "terra18jw4m5e52w8g02dgfm6h4cn9el6f2xyr6ny6zp",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "384.197619444807524678",
+    "raw_amount": 491246
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+    "to_label": "Phoenix Think Tank member wallet",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "1841.128390045588500636",
+    "raw_amount": 2348788
+  },
+  {
+    "from": "terra1508znhdxrs07kcmexp6250lrsgsd2pfgfyhzt6",
+    "from_label": "terra1508znhdxrs07kcmexp6250lrsgsd2pfgfyhzt6",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "0.034986542870831796",
+    "raw_amount": 46
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1usghhperaltd00gfm4ypyqgmtr38ea8jww04hj",
+    "to_label": "terra1usghhperaltd00gfm4ypyqgmtr38ea8jww04hj",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "79.46308966639631787",
+    "raw_amount": 98682
+  },
+  {
+    "from": "terra1fu2ddncwngqhwmupq09pf4ed9czunc99fjky2k",
+    "from_label": "terra1fu2ddncwngqhwmupq09pf4ed9czunc99fjky2k",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "8897.952989822191378606",
+    "raw_amount": 10383358
+  },
+  {
+    "from": "terra1qkzqdx4l2r6gf0nmw3n0jmv2dust2kc4dvwrlc",
+    "from_label": "terra1qkzqdx4l2r6gf0nmw3n0jmv2dust2kc4dvwrlc",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 5,
+    "oracle_usd_at_transfer": "131.788953735972037654",
+    "raw_amount": 173880
+  },
+  {
+    "from": "terra1rkzmp06g3zga6v2av2e07n3076secxtftvnf9l",
+    "from_label": "terra1rkzmp06g3zga6v2av2e07n3076secxtftvnf9l",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "19648.27369340584761966",
+    "raw_amount": 22994065
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1eahaxenujjzzx3kx8zc6qw332j352axt4f7lun",
+    "to_label": "terra1eahaxenujjzzx3kx8zc6qw332j352axt4f7lun",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 2,
+    "oracle_usd_at_transfer": "464.751808195113940184",
+    "raw_amount": 548743
+  },
+  {
+    "from": "terra1fu2ddncwngqhwmupq09pf4ed9czunc99fjky2k",
+    "from_label": "terra1fu2ddncwngqhwmupq09pf4ed9czunc99fjky2k",
+    "to": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "to_label": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "denom": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+    "count": 3,
+    "oracle_usd_at_transfer": "4072.1026768435001208",
+    "raw_amount": 34323121887
+  },
+  {
+    "from": "terra1fu2ddncwngqhwmupq09pf4ed9czunc99fjky2k",
+    "from_label": "terra1fu2ddncwngqhwmupq09pf4ed9czunc99fjky2k",
+    "to": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "to_label": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
+    "count": 2,
+    "oracle_usd_at_transfer": "2696.4033296066660028",
+    "raw_amount": 8130615998
+  },
+  {
+    "from": "terra1fu2ddncwngqhwmupq09pf4ed9czunc99fjky2k",
+    "from_label": "terra1fu2ddncwngqhwmupq09pf4ed9czunc99fjky2k",
+    "to": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "to_label": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/66/single/amplp",
+    "count": 4,
+    "oracle_usd_at_transfer": "14933.7527797210049950",
+    "raw_amount": 7427261596
+  },
+  {
+    "from": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
+    "from_label": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "42.233455537632677257",
+    "raw_amount": 49999
+  },
+  {
+    "from": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "from_label": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "258.033477592023756879",
+    "raw_amount": 310553
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "to_label": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 4,
+    "oracle_usd_at_transfer": "378.092420842375375066",
+    "raw_amount": 455062
+  },
+  {
+    "from": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "from_label": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "120.078053438454491276",
+    "raw_amount": 144532
+  },
+  {
+    "from": "terra1ecv3d47zu39krzn784yy4lql76g6akfkz2k587",
+    "from_label": "terra1ecv3d47zu39krzn784yy4lql76g6akfkz2k587",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 3,
+    "oracle_usd_at_transfer": "11073.968871557187",
+    "raw_amount": 11078519706
+  },
+  {
+    "from": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "from_label": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 1,
+    "oracle_usd_at_transfer": "201.336520012285",
+    "raw_amount": 201399961
+  },
+  {
+    "from": "terra13ga45fyzla27782u76nl4tjktj9yhdv8hgfqv7",
+    "from_label": "terra13ga45fyzla27782u76nl4tjktj9yhdv8hgfqv7",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 1,
+    "oracle_usd_at_transfer": "24.773023346283",
+    "raw_amount": 24780631
+  },
+  {
+    "from": "terra1puk4q26j3nxkwxa3cvvnpdhl9wm3wpc7pj33px",
+    "from_label": "terra1puk4q26j3nxkwxa3cvvnpdhl9wm3wpc7pj33px",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 5,
+    "oracle_usd_at_transfer": "4998.745912948819",
+    "raw_amount": 5000000203
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg",
+    "to_label": "Phoenix Directive Stewardship",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 116,
+    "oracle_usd_at_transfer": "150.157772297186",
+    "raw_amount": 150224755
+  },
+  {
+    "from": "terra1rkzmp06g3zga6v2av2e07n3076secxtftvnf9l",
+    "from_label": "terra1rkzmp06g3zga6v2av2e07n3076secxtftvnf9l",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 2,
+    "oracle_usd_at_transfer": "9997.610584860185",
+    "raw_amount": 10000000585
+  },
+  {
+    "from": "terra1pwpz0acvw0mc0clr4kknedt94efhwzj80y8shy",
+    "from_label": "terra1pwpz0acvw0mc0clr4kknedt94efhwzj80y8shy",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 2,
+    "oracle_usd_at_transfer": "885.987027868122",
+    "raw_amount": 886258074
+  },
+  {
+    "from": "terra1mnhs7vwpnpvg266h6c8vwqutn737yunmym882p",
+    "from_label": "terra1mnhs7vwpnpvg266h6c8vwqutn737yunmym882p",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 2,
+    "oracle_usd_at_transfer": "19544.655583767116",
+    "raw_amount": 19546649342
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1puk4q26j3nxkwxa3cvvnpdhl9wm3wpc7pj33px",
+    "to_label": "terra1puk4q26j3nxkwxa3cvvnpdhl9wm3wpc7pj33px",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 1,
+    "oracle_usd_at_transfer": "4999.324426520685",
+    "raw_amount": 4999499409
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "to_label": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 1,
+    "oracle_usd_at_transfer": "201.272744908305",
+    "raw_amount": 201374439
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1qkzqdx4l2r6gf0nmw3n0jmv2dust2kc4dvwrlc",
+    "to_label": "terra1qkzqdx4l2r6gf0nmw3n0jmv2dust2kc4dvwrlc",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "14.571877770393766561",
+    "raw_amount": 17527
+  },
+  {
+    "from": "terra1zq4q8qsrwztenme2a3ehhknxadr9n5qwsur438",
+    "from_label": "terra1zq4q8qsrwztenme2a3ehhknxadr9n5qwsur438",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 4,
+    "oracle_usd_at_transfer": "4803.451212067270",
+    "raw_amount": 4806168694
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1ecv3d47zu39krzn784yy4lql76g6akfkz2k587",
+    "to_label": "terra1ecv3d47zu39krzn784yy4lql76g6akfkz2k587",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 2,
+    "oracle_usd_at_transfer": "11070.763848896628",
+    "raw_amount": 11076751668
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1qdjsxsv96aagrdxz83gwtjk8qvf2mrg4y8y3dqjxg556lm79pg5qdgmaxl",
+    "to_label": "Creda / ve3 zapper",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 1,
+    "oracle_usd_at_transfer": "24.757950248625",
+    "raw_amount": 24770955
+  },
+  {
+    "from": "terra1qdjsxsv96aagrdxz83gwtjk8qvf2mrg4y8y3dqjxg556lm79pg5qdgmaxl",
+    "from_label": "Creda / ve3 zapper",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 1,
+    "oracle_usd_at_transfer": "24.757950248625",
+    "raw_amount": 24770955
+  },
+  {
+    "from": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "from_label": "ve3 asset-compounding contract",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 7,
+    "oracle_usd_at_transfer": "1143.345955133208",
+    "raw_amount": 1143936818
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra13ga45fyzla27782u76nl4tjktj9yhdv8hgfqv7",
+    "to_label": "terra13ga45fyzla27782u76nl4tjktj9yhdv8hgfqv7",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 2,
+    "oracle_usd_at_transfer": "49.509662965426",
+    "raw_amount": 49540725
+  },
+  {
+    "from": "terra13ga45fyzla27782u76nl4tjktj9yhdv8hgfqv7",
+    "from_label": "terra13ga45fyzla27782u76nl4tjktj9yhdv8hgfqv7",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 1,
+    "oracle_usd_at_transfer": "24.754860750258",
+    "raw_amount": 24770367
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1rkzmp06g3zga6v2av2e07n3076secxtftvnf9l",
+    "to_label": "terra1rkzmp06g3zga6v2av2e07n3076secxtftvnf9l",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 2,
+    "oracle_usd_at_transfer": "7495.458263580",
+    "raw_amount": 9293995
+  },
+  {
+    "from": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
+    "from_label": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "230.2703882325",
+    "raw_amount": 284365
+  },
+  {
+    "from": "terra1w2vmuy5exxl7guxlypyz06cwm4cvpua2qall66",
+    "from_label": "terra1w2vmuy5exxl7guxlypyz06cwm4cvpua2qall66",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 2,
+    "oracle_usd_at_transfer": "15.214996113600",
+    "raw_amount": 15218758
+  },
+  {
+    "from": "terra1qkzqdx4l2r6gf0nmw3n0jmv2dust2kc4dvwrlc",
+    "from_label": "terra1qkzqdx4l2r6gf0nmw3n0jmv2dust2kc4dvwrlc",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 1,
+    "oracle_usd_at_transfer": "196.585640994654",
+    "raw_amount": 196640307
+  },
+  {
+    "from": "terra1qwr5gy6xxazm6ad3uerwuxsyyduy2c730qw4th",
+    "from_label": "terra1qwr5gy6xxazm6ad3uerwuxsyyduy2c730qw4th",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 2,
+    "oracle_usd_at_transfer": "31.585334959682",
+    "raw_amount": 31607848
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1mnhs7vwpnpvg266h6c8vwqutn737yunmym882p",
+    "to_label": "terra1mnhs7vwpnpvg266h6c8vwqutn737yunmym882p",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 2,
+    "oracle_usd_at_transfer": "10478.588395797600",
+    "raw_amount": 10482550800
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1qwr5gy6xxazm6ad3uerwuxsyyduy2c730qw4th",
+    "to_label": "terra1qwr5gy6xxazm6ad3uerwuxsyyduy2c730qw4th",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 1,
+    "oracle_usd_at_transfer": "31.56867976097",
+    "raw_amount": 31583998
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
+    "to_label": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "40.12482285",
+    "raw_amount": 50481
+  },
+  {
+    "from": "terra1k6424kpxl2ax6c58lutrz2sdkllyuq9dafq8f8",
+    "from_label": "terra1k6424kpxl2ax6c58lutrz2sdkllyuq9dafq8f8",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "12184.2816742815",
+    "raw_amount": 15283509
+  },
+  {
+    "from": "terra1k6424kpxl2ax6c58lutrz2sdkllyuq9dafq8f8",
+    "from_label": "terra1k6424kpxl2ax6c58lutrz2sdkllyuq9dafq8f8",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 2,
+    "oracle_usd_at_transfer": "1203.478361695789",
+    "raw_amount": 1203843402
+  },
+  {
+    "from": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "from_label": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "to": "terra1ly68gz0a8wsgk3hw5fxw4827mg8gsunx5wvf76",
+    "to_label": "terra1ly68gz0a8wsgk3hw5fxw4827mg8gsunx5wvf76",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/66/single/amplp",
+    "count": 3,
+    "oracle_usd_at_transfer": "15583.5213240444573857",
+    "raw_amount": 7552999997
+  },
+  {
+    "from": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "from_label": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "to": "terra1ly68gz0a8wsgk3hw5fxw4827mg8gsunx5wvf76",
+    "to_label": "terra1ly68gz0a8wsgk3hw5fxw4827mg8gsunx5wvf76",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
+    "count": 1,
+    "oracle_usd_at_transfer": "1757.1455662791671004",
+    "raw_amount": 6916999999
+  },
+  {
+    "from": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "from_label": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+    "to": "terra1ly68gz0a8wsgk3hw5fxw4827mg8gsunx5wvf76",
+    "to_label": "terra1ly68gz0a8wsgk3hw5fxw4827mg8gsunx5wvf76",
+    "denom": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+    "count": 2,
+    "oracle_usd_at_transfer": "4656.018628669614976",
+    "raw_amount": 50763016864
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1pwpz0acvw0mc0clr4kknedt94efhwzj80y8shy",
+    "to_label": "terra1pwpz0acvw0mc0clr4kknedt94efhwzj80y8shy",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 4,
+    "oracle_usd_at_transfer": "883.892182742328",
+    "raw_amount": 884135836
+  },
+  {
+    "from": "terra1rdpt4zz38j8c4pgmkhgrce3efjz3cqmzh8cevu",
+    "from_label": "terra1rdpt4zz38j8c4pgmkhgrce3efjz3cqmzh8cevu",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 3,
+    "oracle_usd_at_transfer": "1605.8123491725",
+    "raw_amount": 2022598
+  },
+  {
+    "from": "terra1rdpt4zz38j8c4pgmkhgrce3efjz3cqmzh8cevu",
+    "from_label": "terra1rdpt4zz38j8c4pgmkhgrce3efjz3cqmzh8cevu",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 2,
+    "oracle_usd_at_transfer": "1087.812163074421",
+    "raw_amount": 1088086597
+  },
+  {
+    "from": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
+    "from_label": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 2,
+    "oracle_usd_at_transfer": "79.135142023827",
+    "raw_amount": 79176732
+  },
+  {
+    "from": "terra16h72wwyu6xzummfdj03c0kshydhyy70s275zgl",
+    "from_label": "terra16h72wwyu6xzummfdj03c0kshydhyy70s275zgl",
+    "to": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "to_label": "TLA single pool",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "1332.0192419625",
+    "raw_amount": 1704521
+  },
+  {
+    "from": "terra1puk4q26j3nxkwxa3cvvnpdhl9wm3wpc7pj33px",
+    "from_label": "terra1puk4q26j3nxkwxa3cvvnpdhl9wm3wpc7pj33px",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 1,
+    "oracle_usd_at_transfer": "999.483005996898",
+    "raw_amount": 1000000006
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1zq4q8qsrwztenme2a3ehhknxadr9n5qwsur438",
+    "to_label": "terra1zq4q8qsrwztenme2a3ehhknxadr9n5qwsur438",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 4,
+    "oracle_usd_at_transfer": "4791.711647542938",
+    "raw_amount": 4794127888
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
+    "to_label": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 1,
+    "oracle_usd_at_transfer": "79.065080115685",
+    "raw_amount": 79104395
+  },
+  {
+    "from": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+    "from_label": "TLA single pool",
+    "to": "terra1w2vmuy5exxl7guxlypyz06cwm4cvpua2qall66",
+    "to_label": "terra1w2vmuy5exxl7guxlypyz06cwm4cvpua2qall66",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "count": 1,
+    "oracle_usd_at_transfer": "15.17321098719",
+    "raw_amount": 15180285
+  },
+  {
+    "from": "terra1ly68gz0a8wsgk3hw5fxw4827mg8gsunx5wvf76",
+    "from_label": "terra1ly68gz0a8wsgk3hw5fxw4827mg8gsunx5wvf76",
+    "to": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+    "to_label": "ve3 asset-compounding contract",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "count": 1,
+    "oracle_usd_at_transfer": "480.890520726",
+    "raw_amount": 696596
+  }
+]

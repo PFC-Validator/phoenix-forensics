@@ -1,0 +1,3811 @@
+
+3845.wasm:	file format wasm 0x1
+
+Section Details:
+
+Type[30]:
+ - type[0] (i32, i32) -> nil
+ - type[1] (i32, i32) -> i32
+ - type[2] (i32, i32, i32) -> nil
+ - type[3] (i32, i32, i32) -> i32
+ - type[4] (i32) -> nil
+ - type[5] (i32, i32, i32, i32) -> nil
+ - type[6] (i32, i32, i32, i32, i32) -> nil
+ - type[7] (i32, i32, i32, i32, i32, i32) -> nil
+ - type[8] (i32) -> i32
+ - type[9] (i32, i32, i32, i32, i32, i32, i32) -> nil
+ - type[10] () -> nil
+ - type[11] (i32, i64, i64, i64) -> nil
+ - type[12] (i32, i64, i64, i64, i64) -> nil
+ - type[13] (i32, i64, i64) -> nil
+ - type[14] (i32, i32, i32, i32, i32, i32, i32, i32) -> nil
+ - type[15] (i32, i32, i32, i32, i32) -> i32
+ - type[16] (i32, i32) -> i64
+ - type[17] (i32, i32, i32, i32, i32, i32, i32) -> i32
+ - type[18] (i32, i32, i32) -> i64
+ - type[19] (i32, i32, i32, i32, i32, i32, i64, i64, i64, i32) -> nil
+ - type[20] (i32, i32, i32, i32) -> i32
+ - type[21] (i32, i32, i32, i64, i64, i32) -> nil
+ - type[22] (i32, i32, i64, i64) -> nil
+ - type[23] (i32, i64) -> nil
+ - type[24] (i32, i32, i64) -> nil
+ - type[25] (i64, i32, i32) -> nil
+ - type[26] (i32, i32, i32, i32, i32, i32, i32, i32, i32, i32, i32) -> i32
+ - type[27] (i32, i32, i32, i32, i32, i32, i32, i32, i32, i32, i32, i32, i32, i32, i32) -> i32
+ - type[28] (i64, i32) -> i32
+ - type[29] (i32, i64, i32) -> nil
+Import[15]:
+ - func[0] sig=4 <env.abort> <- env.abort
+ - func[1] sig=8 <env.db_read> <- env.db_read
+ - func[2] sig=0 <env.db_write> <- env.db_write
+ - func[3] sig=4 <env.db_remove> <- env.db_remove
+ - func[4] sig=3 <env.db_scan> <- env.db_scan
+ - func[5] sig=8 <env.db_next> <- env.db_next
+ - func[6] sig=8 <env.addr_validate> <- env.addr_validate
+ - func[7] sig=1 <env.addr_canonicalize> <- env.addr_canonicalize
+ - func[8] sig=1 <env.addr_humanize> <- env.addr_humanize
+ - func[9] sig=3 <env.secp256k1_verify> <- env.secp256k1_verify
+ - func[10] sig=18 <env.secp256k1_recover_pubkey> <- env.secp256k1_recover_pubkey
+ - func[11] sig=3 <env.ed25519_verify> <- env.ed25519_verify
+ - func[12] sig=3 <env.ed25519_batch_verify> <- env.ed25519_batch_verify
+ - func[13] sig=4 <env.debug> <- env.debug
+ - func[14] sig=8 <env.query_chain> <- env.query_chain
+Function[646]:
+ - func[15] sig=2
+ - func[16] sig=4
+ - func[17] sig=0
+ - func[18] sig=2
+ - func[19] sig=2
+ - func[20] sig=4
+ - func[21] sig=4
+ - func[22] sig=4
+ - func[23] sig=4
+ - func[24] sig=0
+ - func[25] sig=0
+ - func[26] sig=0
+ - func[27] sig=0
+ - func[28] sig=0
+ - func[29] sig=0
+ - func[30] sig=0
+ - func[31] sig=0
+ - func[32] sig=0
+ - func[33] sig=0
+ - func[34] sig=0
+ - func[35] sig=0
+ - func[36] sig=0
+ - func[37] sig=0
+ - func[38] sig=0
+ - func[39] sig=0
+ - func[40] sig=0
+ - func[41] sig=0
+ - func[42] sig=0
+ - func[43] sig=0
+ - func[44] sig=0
+ - func[45] sig=0
+ - func[46] sig=0
+ - func[47] sig=0
+ - func[48] sig=0
+ - func[49] sig=0
+ - func[50] sig=0
+ - func[51] sig=0
+ - func[52] sig=0
+ - func[53] sig=0
+ - func[54] sig=0
+ - func[55] sig=0
+ - func[56] sig=0
+ - func[57] sig=0
+ - func[58] sig=0
+ - func[59] sig=0
+ - func[60] sig=0
+ - func[61] sig=0
+ - func[62] sig=0
+ - func[63] sig=0
+ - func[64] sig=0
+ - func[65] sig=0
+ - func[66] sig=0
+ - func[67] sig=0
+ - func[68] sig=0
+ - func[69] sig=0
+ - func[70] sig=0
+ - func[71] sig=0
+ - func[72] sig=0
+ - func[73] sig=0
+ - func[74] sig=0
+ - func[75] sig=0
+ - func[76] sig=0
+ - func[77] sig=0
+ - func[78] sig=0
+ - func[79] sig=0
+ - func[80] sig=0
+ - func[81] sig=0
+ - func[82] sig=0
+ - func[83] sig=0
+ - func[84] sig=0
+ - func[85] sig=0
+ - func[86] sig=0
+ - func[87] sig=0
+ - func[88] sig=0
+ - func[89] sig=0
+ - func[90] sig=0
+ - func[91] sig=0
+ - func[92] sig=0
+ - func[93] sig=0
+ - func[94] sig=0
+ - func[95] sig=0
+ - func[96] sig=0
+ - func[97] sig=0
+ - func[98] sig=4
+ - func[99] sig=0
+ - func[100] sig=0
+ - func[101] sig=0
+ - func[102] sig=4
+ - func[103] sig=4
+ - func[104] sig=4
+ - func[105] sig=4
+ - func[106] sig=4
+ - func[107] sig=4
+ - func[108] sig=4
+ - func[109] sig=4
+ - func[110] sig=0
+ - func[111] sig=0
+ - func[112] sig=0
+ - func[113] sig=0
+ - func[114] sig=0
+ - func[115] sig=0
+ - func[116] sig=0
+ - func[117] sig=0
+ - func[118] sig=0
+ - func[119] sig=0
+ - func[120] sig=0
+ - func[121] sig=0
+ - func[122] sig=4
+ - func[123] sig=4
+ - func[124] sig=4
+ - func[125] sig=4
+ - func[126] sig=1
+ - func[127] sig=1
+ - func[128] sig=3
+ - func[129] sig=0
+ - func[130] sig=1
+ - func[131] sig=19
+ - func[132] sig=7
+ - func[133] sig=6
+ - func[134] sig=5
+ - func[135] sig=0
+ - func[136] sig=0
+ - func[137] sig=0
+ - func[138] sig=0
+ - func[139] sig=0
+ - func[140] sig=0
+ - func[141] sig=0
+ - func[142] sig=0
+ - func[143] sig=2
+ - func[144] sig=2
+ - func[145] sig=2
+ - func[146] sig=2
+ - func[147] sig=6
+ - func[148] sig=6
+ - func[149] sig=2
+ - func[150] sig=2
+ - func[151] sig=6
+ - func[152] sig=6
+ - func[153] sig=6
+ - func[154] sig=2
+ - func[155] sig=5
+ - func[156] sig=2
+ - func[157] sig=2
+ - func[158] sig=6
+ - func[159] sig=2
+ - func[160] sig=2
+ - func[161] sig=2
+ - func[162] sig=5
+ - func[163] sig=2
+ - func[164] sig=2
+ - func[165] sig=2
+ - func[166] sig=2
+ - func[167] sig=2
+ - func[168] sig=2
+ - func[169] sig=2
+ - func[170] sig=2
+ - func[171] sig=2
+ - func[172] sig=2
+ - func[173] sig=2
+ - func[174] sig=2
+ - func[175] sig=2
+ - func[176] sig=2
+ - func[177] sig=2
+ - func[178] sig=2
+ - func[179] sig=2
+ - func[180] sig=2
+ - func[181] sig=0
+ - func[182] sig=16
+ - func[183] sig=2
+ - func[184] sig=16
+ - func[185] sig=1
+ - func[186] sig=4
+ - func[187] sig=4
+ - func[188] sig=4
+ - func[189] sig=4
+ - func[190] sig=5
+ - func[191] sig=2
+ - func[192] sig=12
+ - func[193] sig=4
+ - func[194] sig=2
+ - func[195] sig=2
+ - func[196] sig=6
+ - func[197] sig=6
+ - func[198] sig=4
+ - func[199] sig=0
+ - func[200] sig=1
+ - func[201] sig=1
+ - func[202] sig=1
+ - func[203] sig=1 <query>
+ - func[204] sig=0
+ - func[205] sig=0
+ - func[206] sig=0
+ - func[207] sig=0
+ - func[208] sig=0
+ - func[209] sig=0
+ - func[210] sig=4
+ - func[211] sig=9
+ - func[212] sig=9
+ - func[213] sig=5
+ - func[214] sig=5
+ - func[215] sig=7
+ - func[216] sig=7
+ - func[217] sig=2
+ - func[218] sig=7
+ - func[219] sig=7
+ - func[220] sig=7
+ - func[221] sig=6
+ - func[222] sig=1
+ - func[223] sig=1
+ - func[224] sig=4
+ - func[225] sig=4
+ - func[226] sig=4
+ - func[227] sig=1
+ - func[228] sig=1
+ - func[229] sig=1
+ - func[230] sig=2
+ - func[231] sig=2
+ - func[232] sig=2
+ - func[233] sig=2
+ - func[234] sig=1
+ - func[235] sig=2
+ - func[236] sig=1
+ - func[237] sig=1
+ - func[238] sig=7
+ - func[239] sig=7
+ - func[240] sig=3 <execute>
+ - func[241] sig=5
+ - func[242] sig=5
+ - func[243] sig=4
+ - func[244] sig=6
+ - func[245] sig=1
+ - func[246] sig=1
+ - func[247] sig=6
+ - func[248] sig=1
+ - func[249] sig=1
+ - func[250] sig=1
+ - func[251] sig=1
+ - func[252] sig=1
+ - func[253] sig=1
+ - func[254] sig=1
+ - func[255] sig=1
+ - func[256] sig=1
+ - func[257] sig=1
+ - func[258] sig=1
+ - func[259] sig=1
+ - func[260] sig=4
+ - func[261] sig=1
+ - func[262] sig=0
+ - func[263] sig=2
+ - func[264] sig=0
+ - func[265] sig=6
+ - func[266] sig=2
+ - func[267] sig=2
+ - func[268] sig=6
+ - func[269] sig=2
+ - func[270] sig=1
+ - func[271] sig=2
+ - func[272] sig=2
+ - func[273] sig=1
+ - func[274] sig=7
+ - func[275] sig=6
+ - func[276] sig=6
+ - func[277] sig=3 <instantiate>
+ - func[278] sig=0
+ - func[279] sig=6
+ - func[280] sig=6
+ - func[281] sig=0
+ - func[282] sig=0
+ - func[283] sig=2
+ - func[284] sig=2
+ - func[285] sig=2
+ - func[286] sig=2
+ - func[287] sig=2
+ - func[288] sig=6
+ - func[289] sig=7
+ - func[290] sig=1
+ - func[291] sig=6
+ - func[292] sig=4
+ - func[293] sig=4
+ - func[294] sig=2
+ - func[295] sig=2
+ - func[296] sig=5
+ - func[297] sig=1 <migrate>
+ - func[298] sig=1
+ - func[299] sig=4
+ - func[300] sig=2
+ - func[301] sig=2
+ - func[302] sig=0
+ - func[303] sig=6
+ - func[304] sig=2
+ - func[305] sig=2
+ - func[306] sig=2
+ - func[307] sig=0
+ - func[308] sig=1
+ - func[309] sig=1
+ - func[310] sig=1
+ - func[311] sig=2
+ - func[312] sig=2
+ - func[313] sig=1
+ - func[314] sig=4
+ - func[315] sig=2
+ - func[316] sig=0
+ - func[317] sig=1
+ - func[318] sig=1
+ - func[319] sig=1
+ - func[320] sig=1
+ - func[321] sig=0
+ - func[322] sig=5
+ - func[323] sig=1
+ - func[324] sig=2
+ - func[325] sig=20
+ - func[326] sig=8
+ - func[327] sig=6
+ - func[328] sig=7
+ - func[329] sig=2
+ - func[330] sig=2
+ - func[331] sig=2
+ - func[332] sig=2
+ - func[333] sig=2
+ - func[334] sig=5
+ - func[335] sig=2
+ - func[336] sig=7
+ - func[337] sig=5
+ - func[338] sig=7
+ - func[339] sig=5
+ - func[340] sig=2
+ - func[341] sig=2
+ - func[342] sig=6
+ - func[343] sig=6
+ - func[344] sig=2
+ - func[345] sig=6
+ - func[346] sig=5
+ - func[347] sig=5
+ - func[348] sig=6
+ - func[349] sig=2
+ - func[350] sig=2
+ - func[351] sig=2
+ - func[352] sig=6
+ - func[353] sig=6
+ - func[354] sig=2
+ - func[355] sig=2
+ - func[356] sig=0
+ - func[357] sig=5
+ - func[358] sig=2
+ - func[359] sig=0
+ - func[360] sig=0
+ - func[361] sig=2
+ - func[362] sig=2
+ - func[363] sig=0
+ - func[364] sig=5
+ - func[365] sig=5
+ - func[366] sig=0
+ - func[367] sig=0
+ - func[368] sig=2
+ - func[369] sig=2
+ - func[370] sig=4
+ - func[371] sig=4
+ - func[372] sig=0
+ - func[373] sig=6
+ - func[374] sig=0
+ - func[375] sig=4
+ - func[376] sig=1
+ - func[377] sig=1
+ - func[378] sig=1
+ - func[379] sig=1
+ - func[380] sig=4
+ - func[381] sig=4
+ - func[382] sig=4
+ - func[383] sig=4
+ - func[384] sig=4
+ - func[385] sig=4
+ - func[386] sig=4
+ - func[387] sig=4
+ - func[388] sig=4
+ - func[389] sig=4
+ - func[390] sig=2
+ - func[391] sig=1
+ - func[392] sig=1
+ - func[393] sig=0
+ - func[394] sig=2
+ - func[395] sig=6
+ - func[396] sig=0
+ - func[397] sig=0
+ - func[398] sig=0
+ - func[399] sig=0
+ - func[400] sig=0
+ - func[401] sig=0
+ - func[402] sig=5
+ - func[403] sig=5
+ - func[404] sig=2
+ - func[405] sig=7
+ - func[406] sig=2
+ - func[407] sig=21
+ - func[408] sig=22
+ - func[409] sig=2
+ - func[410] sig=0
+ - func[411] sig=2
+ - func[412] sig=1
+ - func[413] sig=5
+ - func[414] sig=0
+ - func[415] sig=1
+ - func[416] sig=1
+ - func[417] sig=1
+ - func[418] sig=5
+ - func[419] sig=0
+ - func[420] sig=2
+ - func[421] sig=1
+ - func[422] sig=1
+ - func[423] sig=1
+ - func[424] sig=3
+ - func[425] sig=1
+ - func[426] sig=1
+ - func[427] sig=0
+ - func[428] sig=2
+ - func[429] sig=0
+ - func[430] sig=2
+ - func[431] sig=2
+ - func[432] sig=0
+ - func[433] sig=0
+ - func[434] sig=4
+ - func[435] sig=1
+ - func[436] sig=2
+ - func[437] sig=5
+ - func[438] sig=5
+ - func[439] sig=7
+ - func[440] sig=0
+ - func[441] sig=0
+ - func[442] sig=1
+ - func[443] sig=1
+ - func[444] sig=2
+ - func[445] sig=1
+ - func[446] sig=1
+ - func[447] sig=2
+ - func[448] sig=5
+ - func[449] sig=2
+ - func[450] sig=0
+ - func[451] sig=1
+ - func[452] sig=13
+ - func[453] sig=23
+ - func[454] sig=2
+ - func[455] sig=2
+ - func[456] sig=2
+ - func[457] sig=0
+ - func[458] sig=1
+ - func[459] sig=1
+ - func[460] sig=1
+ - func[461] sig=1
+ - func[462] sig=2
+ - func[463] sig=1
+ - func[464] sig=1
+ - func[465] sig=2
+ - func[466] sig=2
+ - func[467] sig=0
+ - func[468] sig=1
+ - func[469] sig=0
+ - func[470] sig=1
+ - func[471] sig=1
+ - func[472] sig=1
+ - func[473] sig=1
+ - func[474] sig=1
+ - func[475] sig=1
+ - func[476] sig=1
+ - func[477] sig=0
+ - func[478] sig=2
+ - func[479] sig=13
+ - func[480] sig=1
+ - func[481] sig=1
+ - func[482] sig=1
+ - func[483] sig=1
+ - func[484] sig=1
+ - func[485] sig=13
+ - func[486] sig=12
+ - func[487] sig=12
+ - func[488] sig=0
+ - func[489] sig=2
+ - func[490] sig=0
+ - func[491] sig=2
+ - func[492] sig=6
+ - func[493] sig=0
+ - func[494] sig=0
+ - func[495] sig=0
+ - func[496] sig=0
+ - func[497] sig=0
+ - func[498] sig=0
+ - func[499] sig=0
+ - func[500] sig=0
+ - func[501] sig=0
+ - func[502] sig=0
+ - func[503] sig=0
+ - func[504] sig=0
+ - func[505] sig=2
+ - func[506] sig=0
+ - func[507] sig=2
+ - func[508] sig=1
+ - func[509] sig=1
+ - func[510] sig=1
+ - func[511] sig=5
+ - func[512] sig=1
+ - func[513] sig=1
+ - func[514] sig=0
+ - func[515] sig=0
+ - func[516] sig=1
+ - func[517] sig=0
+ - func[518] sig=2
+ - func[519] sig=0
+ - func[520] sig=1
+ - func[521] sig=10 <requires_cosmwasm_1_1>
+ - func[522] sig=8 <allocate>
+ - func[523] sig=4 <deallocate>
+ - func[524] sig=5
+ - func[525] sig=6
+ - func[526] sig=2
+ - func[527] sig=9
+ - func[528] sig=5
+ - func[529] sig=5
+ - func[530] sig=2
+ - func[531] sig=14
+ - func[532] sig=9
+ - func[533] sig=14
+ - func[534] sig=14
+ - func[535] sig=2
+ - func[536] sig=5
+ - func[537] sig=8
+ - func[538] sig=0
+ - func[539] sig=1
+ - func[540] sig=1
+ - func[541] sig=1
+ - func[542] sig=4
+ - func[543] sig=0
+ - func[544] sig=0
+ - func[545] sig=0
+ - func[546] sig=5
+ - func[547] sig=0
+ - func[548] sig=0
+ - func[549] sig=0
+ - func[550] sig=0
+ - func[551] sig=2
+ - func[552] sig=2
+ - func[553] sig=2
+ - func[554] sig=1
+ - func[555] sig=4
+ - func[556] sig=2
+ - func[557] sig=2
+ - func[558] sig=24
+ - func[559] sig=5
+ - func[560] sig=0
+ - func[561] sig=5
+ - func[562] sig=2
+ - func[563] sig=0
+ - func[564] sig=5
+ - func[565] sig=1
+ - func[566] sig=1
+ - func[567] sig=0
+ - func[568] sig=1
+ - func[569] sig=0
+ - func[570] sig=0
+ - func[571] sig=0
+ - func[572] sig=0
+ - func[573] sig=1
+ - func[574] sig=4
+ - func[575] sig=0
+ - func[576] sig=0
+ - func[577] sig=0
+ - func[578] sig=4
+ - func[579] sig=8
+ - func[580] sig=1
+ - func[581] sig=0
+ - func[582] sig=10
+ - func[583] sig=0
+ - func[584] sig=0
+ - func[585] sig=0
+ - func[586] sig=0
+ - func[587] sig=7
+ - func[588] sig=10
+ - func[589] sig=4
+ - func[590] sig=1
+ - func[591] sig=1
+ - func[592] sig=10
+ - func[593] sig=0
+ - func[594] sig=2
+ - func[595] sig=0
+ - func[596] sig=1
+ - func[597] sig=0
+ - func[598] sig=1
+ - func[599] sig=2
+ - func[600] sig=1
+ - func[601] sig=0
+ - func[602] sig=2
+ - func[603] sig=2
+ - func[604] sig=2
+ - func[605] sig=3
+ - func[606] sig=2
+ - func[607] sig=1
+ - func[608] sig=1
+ - func[609] sig=1
+ - func[610] sig=3
+ - func[611] sig=1
+ - func[612] sig=2
+ - func[613] sig=2
+ - func[614] sig=2
+ - func[615] sig=15
+ - func[616] sig=1
+ - func[617] sig=6
+ - func[618] sig=4
+ - func[619] sig=2
+ - func[620] sig=1
+ - func[621] sig=1
+ - func[622] sig=3
+ - func[623] sig=1
+ - func[624] sig=2
+ - func[625] sig=8
+ - func[626] sig=25
+ - func[627] sig=1
+ - func[628] sig=15
+ - func[629] sig=1
+ - func[630] sig=1
+ - func[631] sig=15
+ - func[632] sig=3
+ - func[633] sig=17
+ - func[634] sig=26
+ - func[635] sig=27
+ - func[636] sig=0
+ - func[637] sig=8
+ - func[638] sig=3
+ - func[639] sig=6
+ - func[640] sig=3
+ - func[641] sig=1
+ - func[642] sig=5
+ - func[643] sig=0
+ - func[644] sig=1
+ - func[645] sig=17
+ - func[646] sig=2
+ - func[647] sig=2
+ - func[648] sig=28
+ - func[649] sig=1
+ - func[650] sig=1
+ - func[651] sig=1
+ - func[652] sig=11
+ - func[653] sig=11
+ - func[654] sig=11
+ - func[655] sig=29
+ - func[656] sig=3
+ - func[657] sig=2
+ - func[658] sig=3
+ - func[659] sig=11
+ - func[660] sig=3
+Table[1]:
+ - table[0] type=funcref initial=263 max=263
+Memory[1]:
+ - memory[0] pages: initial=17
+Global[3]:
+ - global[0] i32 mutable=1 - init i32=1048576
+ - global[1] i32 mutable=0 <__data_end> - init i32=1083648
+ - global[2] i32 mutable=0 <__heap_base> - init i32=1083648
+Export[13]:
+ - memory[0] -> "memory"
+ - func[203] <query> -> "query"
+ - func[240] <execute> -> "execute"
+ - func[277] <instantiate> -> "instantiate"
+ - func[297] <migrate> -> "migrate"
+ - func[521] <requires_cosmwasm_1_1> -> "interface_version_8"
+ - func[522] <allocate> -> "allocate"
+ - func[523] <deallocate> -> "deallocate"
+ - func[521] <requires_cosmwasm_1_1> -> "requires_stargate"
+ - func[521] <requires_cosmwasm_1_1> -> "requires_iterator"
+ - func[521] <requires_cosmwasm_1_1> -> "requires_cosmwasm_1_1"
+ - global[1] -> "__data_end"
+ - global[2] -> "__heap_base"
+Elem[1]:
+ - segment[0] flags=0 table=0 count=262 - init i32=1
+  - elem[1] = ref.func:20
+  - elem[2] = ref.func:236
+  - elem[3] = ref.func:123
+  - elem[4] = ref.func:128
+  - elem[5] = ref.func:127
+  - elem[6] = ref.func:319
+  - elem[7] = ref.func:20
+  - elem[8] = ref.func:126
+  - elem[9] = ref.func:123
+  - elem[10] = ref.func:128
+  - elem[11] = ref.func:127
+  - elem[12] = ref.func:20
+  - elem[13] = ref.func:185
+  - elem[14] = ref.func:198
+  - elem[15] = ref.func:201
+  - elem[16] = ref.func:20
+  - elem[17] = ref.func:250
+  - elem[18] = ref.func:20
+  - elem[19] = ref.func:202
+  - elem[20] = ref.func:123
+  - elem[21] = ref.func:200
+  - elem[22] = ref.func:317
+  - elem[23] = ref.func:20
+  - elem[24] = ref.func:197
+  - elem[25] = ref.func:196
+  - elem[26] = ref.func:196
+  - elem[27] = ref.func:245
+  - elem[28] = ref.func:246
+  - elem[29] = ref.func:225
+  - elem[30] = ref.func:205
+  - elem[31] = ref.func:207
+  - elem[32] = ref.func:228
+  - elem[33] = ref.func:231
+  - elem[34] = ref.func:206
+  - elem[35] = ref.func:229
+  - elem[36] = ref.func:230
+  - elem[37] = ref.func:226
+  - elem[38] = ref.func:204
+  - elem[39] = ref.func:208
+  - elem[40] = ref.func:227
+  - elem[41] = ref.func:232
+  - elem[42] = ref.func:20
+  - elem[43] = ref.func:253
+  - elem[44] = ref.func:20
+  - elem[45] = ref.func:239
+  - elem[46] = ref.func:238
+  - elem[47] = ref.func:238
+  - elem[48] = ref.func:566
+  - elem[49] = ref.func:258
+  - elem[50] = ref.func:608
+  - elem[51] = ref.func:607
+  - elem[52] = ref.func:216
+  - elem[53] = ref.func:220
+  - elem[54] = ref.func:215
+  - elem[55] = ref.func:218
+  - elem[56] = ref.func:260
+  - elem[57] = ref.func:270
+  - elem[58] = ref.func:20
+  - elem[59] = ref.func:524
+  - elem[60] = ref.func:527
+  - elem[61] = ref.func:211
+  - elem[62] = ref.func:212
+  - elem[63] = ref.func:525
+  - elem[64] = ref.func:526
+  - elem[65] = ref.func:528
+  - elem[66] = ref.func:529
+  - elem[67] = ref.func:530
+  - elem[68] = ref.func:531
+  - elem[69] = ref.func:532
+  - elem[70] = ref.func:533
+  - elem[71] = ref.func:534
+  - elem[72] = ref.func:535
+  - elem[73] = ref.func:536
+  - elem[74] = ref.func:123
+  - elem[75] = ref.func:128
+  - elem[76] = ref.func:127
+  - elem[77] = ref.func:261
+  - elem[78] = ref.func:20
+  - elem[79] = ref.func:222
+  - elem[80] = ref.func:308
+  - elem[81] = ref.func:20
+  - elem[82] = ref.func:259
+  - elem[83] = ref.func:248
+  - elem[84] = ref.func:200
+  - elem[85] = ref.func:249
+  - elem[86] = ref.func:251
+  - elem[87] = ref.func:254
+  - elem[88] = ref.func:20
+  - elem[89] = ref.func:273
+  - elem[90] = ref.func:252
+  - elem[91] = ref.func:20
+  - elem[92] = ref.func:291
+  - elem[93] = ref.func:291
+  - elem[94] = ref.func:291
+  - elem[95] = ref.func:123
+  - elem[96] = ref.func:128
+  - elem[97] = ref.func:127
+  - elem[98] = ref.func:20
+  - elem[99] = ref.func:309
+  - elem[100] = ref.func:20
+  - elem[101] = ref.func:481
+  - elem[102] = ref.func:461
+  - elem[103] = ref.func:310
+  - elem[104] = ref.func:257
+  - elem[105] = ref.func:223
+  - elem[106] = ref.func:255
+  - elem[107] = ref.func:237
+  - elem[108] = ref.func:298
+  - elem[109] = ref.func:256
+  - elem[110] = ref.func:318
+  - elem[111] = ref.func:290
+  - elem[112] = ref.func:219
+  - elem[113] = ref.func:644
+  - elem[114] = ref.func:484
+  - elem[115] = ref.func:123
+  - elem[116] = ref.func:128
+  - elem[117] = ref.func:127
+  - elem[118] = ref.func:20
+  - elem[119] = ref.func:320
+  - elem[120] = ref.func:310
+  - elem[121] = ref.func:246
+  - elem[122] = ref.func:258
+  - elem[123] = ref.func:446
+  - elem[124] = ref.func:415
+  - elem[125] = ref.func:257
+  - elem[126] = ref.func:298
+  - elem[127] = ref.func:377
+  - elem[128] = ref.func:378
+  - elem[129] = ref.func:318
+  - elem[130] = ref.func:123
+  - elem[131] = ref.func:128
+  - elem[132] = ref.func:392
+  - elem[133] = ref.func:379
+  - elem[134] = ref.func:20
+  - elem[135] = ref.func:391
+  - elem[136] = ref.func:376
+  - elem[137] = ref.func:257
+  - elem[138] = ref.func:417
+  - elem[139] = ref.func:416
+  - elem[140] = ref.func:257
+  - elem[141] = ref.func:377
+  - elem[142] = ref.func:412
+  - elem[143] = ref.func:123
+  - elem[144] = ref.func:424
+  - elem[145] = ref.func:423
+  - elem[146] = ref.func:425
+  - elem[147] = ref.func:20
+  - elem[148] = ref.func:422
+  - elem[149] = ref.func:123
+  - elem[150] = ref.func:424
+  - elem[151] = ref.func:426
+  - elem[152] = ref.func:421
+  - elem[153] = ref.func:246
+  - elem[154] = ref.func:20
+  - elem[155] = ref.func:250
+  - elem[156] = ref.func:434
+  - elem[157] = ref.func:432
+  - elem[158] = ref.func:433
+  - elem[159] = ref.func:435
+  - elem[160] = ref.func:436
+  - elem[161] = ref.func:20
+  - elem[162] = ref.func:250
+  - elem[163] = ref.func:123
+  - elem[164] = ref.func:460
+  - elem[165] = ref.func:20
+  - elem[166] = ref.func:508
+  - elem[167] = ref.func:123
+  - elem[168] = ref.func:443
+  - elem[169] = ref.func:417
+  - elem[170] = ref.func:123
+  - elem[171] = ref.func:128
+  - elem[172] = ref.func:127
+  - elem[173] = ref.func:475
+  - elem[174] = ref.func:20
+  - elem[175] = ref.func:445
+  - elem[176] = ref.func:198
+  - elem[177] = ref.func:459
+  - elem[178] = ref.func:20
+  - elem[179] = ref.func:458
+  - elem[180] = ref.func:200
+  - elem[181] = ref.func:20
+  - elem[182] = ref.func:471
+  - elem[183] = ref.func:310
+  - elem[184] = ref.func:463
+  - elem[185] = ref.func:470
+  - elem[186] = ref.func:472
+  - elem[187] = ref.func:509
+  - elem[188] = ref.func:510
+  - elem[189] = ref.func:474
+  - elem[190] = ref.func:473
+  - elem[191] = ref.func:123
+  - elem[192] = ref.func:128
+  - elem[193] = ref.func:127
+  - elem[194] = ref.func:20
+  - elem[195] = ref.func:476
+  - elem[196] = ref.func:123
+  - elem[197] = ref.func:128
+  - elem[198] = ref.func:127
+  - elem[199] = ref.func:20
+  - elem[200] = ref.func:483
+  - elem[201] = ref.func:246
+  - elem[202] = ref.func:464
+  - elem[203] = ref.func:20
+  - elem[204] = ref.func:512
+  - elem[205] = ref.func:442
+  - elem[206] = ref.func:451
+  - elem[207] = ref.func:310
+  - elem[208] = ref.func:123
+  - elem[209] = ref.func:128
+  - elem[210] = ref.func:127
+  - elem[211] = ref.func:20
+  - elem[212] = ref.func:520
+  - elem[213] = ref.func:20
+  - elem[214] = ref.func:539
+  - elem[215] = ref.func:514
+  - elem[216] = ref.func:515
+  - elem[217] = ref.func:517
+  - elem[218] = ref.func:519
+  - elem[219] = ref.func:516
+  - elem[220] = ref.func:518
+  - elem[221] = ref.func:246
+  - elem[222] = ref.func:540
+  - elem[223] = ref.func:616
+  - elem[224] = ref.func:246
+  - elem[225] = ref.func:568
+  - elem[226] = ref.func:246
+  - elem[227] = ref.func:20
+  - elem[228] = ref.func:570
+  - elem[229] = ref.func:569
+  - elem[230] = ref.func:567
+  - elem[231] = ref.func:581
+  - elem[232] = ref.func:123
+  - elem[233] = ref.func:128
+  - elem[234] = ref.func:392
+  - elem[235] = ref.func:573
+  - elem[236] = ref.func:572
+  - elem[237] = ref.func:20
+  - elem[238] = ref.func:567
+  - elem[239] = ref.func:585
+  - elem[240] = ref.func:586
+  - elem[241] = ref.func:574
+  - elem[242] = ref.func:583
+  - elem[243] = ref.func:584
+  - elem[244] = ref.func:20
+  - elem[245] = ref.func:571
+  - elem[246] = ref.func:123
+  - elem[247] = ref.func:424
+  - elem[248] = ref.func:598
+  - elem[249] = ref.func:590
+  - elem[250] = ref.func:20
+  - elem[251] = ref.func:591
+  - elem[252] = ref.func:600
+  - elem[253] = ref.func:258
+  - elem[254] = ref.func:620
+  - elem[255] = ref.func:611
+  - elem[256] = ref.func:641
+  - elem[257] = ref.func:20
+  - elem[258] = ref.func:571
+  - elem[259] = ref.func:20
+  - elem[260] = ref.func:622
+  - elem[261] = ref.func:623
+  - elem[262] = ref.func:629
+Code[646]:
+ - func[15] size=3117
+ - func[16] size=921
+ - func[17] size=868
+ - func[18] size=2753
+ - func[19] size=1844
+ - func[20] size=3
+ - func[21] size=673
+ - func[22] size=218
+ - func[23] size=183
+ - func[24] size=265
+ - func[25] size=347
+ - func[26] size=2472
+ - func[27] size=347
+ - func[28] size=3400
+ - func[29] size=194
+ - func[30] size=261
+ - func[31] size=348
+ - func[32] size=349
+ - func[33] size=459
+ - func[34] size=194
+ - func[35] size=899
+ - func[36] size=347
+ - func[37] size=1355
+ - func[38] size=463
+ - func[39] size=467
+ - func[40] size=194
+ - func[41] size=194
+ - func[42] size=3556
+ - func[43] size=194
+ - func[44] size=211
+ - func[45] size=194
+ - func[46] size=965
+ - func[47] size=463
+ - func[48] size=194
+ - func[49] size=899
+ - func[50] size=194
+ - func[51] size=465
+ - func[52] size=1221
+ - func[53] size=465
+ - func[54] size=349
+ - func[55] size=194
+ - func[56] size=194
+ - func[57] size=194
+ - func[58] size=1177
+ - func[59] size=965
+ - func[60] size=1064
+ - func[61] size=211
+ - func[62] size=294
+ - func[63] size=329
+ - func[64] size=457
+ - func[65] size=437
+ - func[66] size=194
+ - func[67] size=3478
+ - func[68] size=194
+ - func[69] size=461
+ - func[70] size=194
+ - func[71] size=347
+ - func[72] size=194
+ - func[73] size=194
+ - func[74] size=1330
+ - func[75] size=347
+ - func[76] size=437
+ - func[77] size=194
+ - func[78] size=194
+ - func[79] size=459
+ - func[80] size=459
+ - func[81] size=270
+ - func[82] size=404
+ - func[83] size=347
+ - func[84] size=404
+ - func[85] size=454
+ - func[86] size=347
+ - func[87] size=454
+ - func[88] size=270
+ - func[89] size=270
+ - func[90] size=194
+ - func[91] size=347
+ - func[92] size=1550
+ - func[93] size=1950
+ - func[94] size=1878
+ - func[95] size=259
+ - func[96] size=1493
+ - func[97] size=580
+ - func[98] size=884
+ - func[99] size=812
+ - func[100] size=409
+ - func[101] size=390
+ - func[102] size=1075
+ - func[103] size=68
+ - func[104] size=68
+ - func[105] size=180
+ - func[106] size=124
+ - func[107] size=189
+ - func[108] size=233
+ - func[109] size=68
+ - func[110] size=414
+ - func[111] size=9245
+ - func[112] size=1290
+ - func[113] size=619
+ - func[114] size=347
+ - func[115] size=2833
+ - func[116] size=318
+ - func[117] size=319
+ - func[118] size=3438
+ - func[119] size=318
+ - func[120] size=3763
+ - func[121] size=160
+ - func[122] size=864
+ - func[123] size=26
+ - func[124] size=255
+ - func[125] size=220
+ - func[126] size=14
+ - func[127] size=326
+ - func[128] size=67
+ - func[129] size=180
+ - func[130] size=36
+ - func[131] size=16758
+ - func[132] size=12745
+ - func[133] size=72244
+ - func[134] size=155
+ - func[135] size=177
+ - func[136] size=190
+ - func[137] size=190
+ - func[138] size=202
+ - func[139] size=190
+ - func[140] size=201
+ - func[141] size=201
+ - func[142] size=192
+ - func[143] size=203
+ - func[144] size=203
+ - func[145] size=192
+ - func[146] size=190
+ - func[147] size=360
+ - func[148] size=395
+ - func[149] size=1919
+ - func[150] size=1443
+ - func[151] size=713
+ - func[152] size=396
+ - func[153] size=365
+ - func[154] size=526
+ - func[155] size=360
+ - func[156] size=387
+ - func[157] size=643
+ - func[158] size=357
+ - func[159] size=507
+ - func[160] size=1136
+ - func[161] size=994
+ - func[162] size=713
+ - func[163] size=202
+ - func[164] size=241
+ - func[165] size=318
+ - func[166] size=432
+ - func[167] size=194
+ - func[168] size=243
+ - func[169] size=241
+ - func[170] size=241
+ - func[171] size=246
+ - func[172] size=204
+ - func[173] size=244
+ - func[174] size=208
+ - func[175] size=245
+ - func[176] size=207
+ - func[177] size=210
+ - func[178] size=207
+ - func[179] size=209
+ - func[180] size=716
+ - func[181] size=715
+ - func[182] size=467
+ - func[183] size=595
+ - func[184] size=523
+ - func[185] size=14
+ - func[186] size=907
+ - func[187] size=108
+ - func[188] size=164
+ - func[189] size=225
+ - func[190] size=10380
+ - func[191] size=1701
+ - func[192] size=286
+ - func[193] size=286
+ - func[194] size=240
+ - func[195] size=284
+ - func[196] size=269
+ - func[197] size=269
+ - func[198] size=48
+ - func[199] size=714
+ - func[200] size=17
+ - func[201] size=94
+ - func[202] size=26
+ - func[203] size=11608 <query>
+ - func[204] size=227
+ - func[205] size=120
+ - func[206] size=172
+ - func[207] size=20
+ - func[208] size=20
+ - func[209] size=528
+ - func[210] size=313
+ - func[211] size=115
+ - func[212] size=115
+ - func[213] size=2865
+ - func[214] size=365
+ - func[215] size=509
+ - func[216] size=484
+ - func[217] size=1404
+ - func[218] size=495
+ - func[219] size=1307
+ - func[220] size=470
+ - func[221] size=826
+ - func[222] size=193
+ - func[223] size=231
+ - func[224] size=312
+ - func[225] size=46
+ - func[226] size=68
+ - func[227] size=245
+ - func[228] size=134
+ - func[229] size=147
+ - func[230] size=297
+ - func[231] size=232
+ - func[232] size=451
+ - func[233] size=536
+ - func[234] size=284
+ - func[235] size=4031
+ - func[236] size=14
+ - func[237] size=1120
+ - func[238] size=249
+ - func[239] size=249
+ - func[240] size=43218 <execute>
+ - func[241] size=315
+ - func[242] size=315
+ - func[243] size=291
+ - func[244] size=376
+ - func[245] size=105
+ - func[246] size=17
+ - func[247] size=629
+ - func[248] size=57
+ - func[249] size=99
+ - func[250] size=330
+ - func[251] size=63
+ - func[252] size=17
+ - func[253] size=57
+ - func[254] size=99
+ - func[255] size=108
+ - func[256] size=12
+ - func[257] size=12
+ - func[258] size=20
+ - func[259] size=50
+ - func[260] size=100
+ - func[261] size=14
+ - func[262] size=68
+ - func[263] size=95
+ - func[264] size=231
+ - func[265] size=181
+ - func[266] size=125
+ - func[267] size=95
+ - func[268] size=181
+ - func[269] size=582
+ - func[270] size=671
+ - func[271] size=232
+ - func[272] size=252
+ - func[273] size=26
+ - func[274] size=2778
+ - func[275] size=812
+ - func[276] size=651
+ - func[277] size=7332 <instantiate>
+ - func[278] size=2838
+ - func[279] size=365
+ - func[280] size=396
+ - func[281] size=2256
+ - func[282] size=5253
+ - func[283] size=8463
+ - func[284] size=330
+ - func[285] size=337
+ - func[286] size=220
+ - func[287] size=416
+ - func[288] size=273
+ - func[289] size=321
+ - func[290] size=12
+ - func[291] size=4960
+ - func[292] size=183
+ - func[293] size=306
+ - func[294] size=398
+ - func[295] size=457
+ - func[296] size=689
+ - func[297] size=3072 <migrate>
+ - func[298] size=1030
+ - func[299] size=219
+ - func[300] size=2273
+ - func[301] size=1826
+ - func[302] size=246
+ - func[303] size=477
+ - func[304] size=760
+ - func[305] size=666
+ - func[306] size=827
+ - func[307] size=367
+ - func[308] size=139
+ - func[309] size=14
+ - func[310] size=17
+ - func[311] size=2231
+ - func[312] size=2929
+ - func[313] size=883
+ - func[314] size=823
+ - func[315] size=487
+ - func[316] size=1148
+ - func[317] size=28
+ - func[318] size=22
+ - func[319] size=14
+ - func[320] size=14
+ - func[321] size=182
+ - func[322] size=1559
+ - func[323] size=27
+ - func[324] size=98
+ - func[325] size=871
+ - func[326] size=43
+ - func[327] size=396
+ - func[328] size=366
+ - func[329] size=385
+ - func[330] size=539
+ - func[331] size=543
+ - func[332] size=1324
+ - func[333] size=423
+ - func[334] size=349
+ - func[335] size=425
+ - func[336] size=353
+ - func[337] size=406
+ - func[338] size=366
+ - func[339] size=349
+ - func[340] size=423
+ - func[341] size=521
+ - func[342] size=403
+ - func[343] size=364
+ - func[344] size=337
+ - func[345] size=540
+ - func[346] size=387
+ - func[347] size=460
+ - func[348] size=364
+ - func[349] size=399
+ - func[350] size=385
+ - func[351] size=521
+ - func[352] size=512
+ - func[353] size=402
+ - func[354] size=1664
+ - func[355] size=1501
+ - func[356] size=3941
+ - func[357] size=317
+ - func[358] size=650
+ - func[359] size=1032
+ - func[360] size=1858
+ - func[361] size=2093
+ - func[362] size=515
+ - func[363] size=4987
+ - func[364] size=315
+ - func[365] size=4484
+ - func[366] size=1977
+ - func[367] size=444
+ - func[368] size=96
+ - func[369] size=96
+ - func[370] size=128
+ - func[371] size=159
+ - func[372] size=321
+ - func[373] size=183
+ - func[374] size=373
+ - func[375] size=408
+ - func[376] size=14
+ - func[377] size=170
+ - func[378] size=43
+ - func[379] size=14
+ - func[380] size=240
+ - func[381] size=346
+ - func[382] size=196
+ - func[383] size=1847
+ - func[384] size=185
+ - func[385] size=224
+ - func[386] size=1430
+ - func[387] size=185
+ - func[388] size=847
+ - func[389] size=136
+ - func[390] size=502
+ - func[391] size=14
+ - func[392] size=334
+ - func[393] size=231
+ - func[394] size=126
+ - func[395] size=130
+ - func[396] size=1812
+ - func[397] size=540
+ - func[398] size=456
+ - func[399] size=484
+ - func[400] size=2904
+ - func[401] size=480
+ - func[402] size=1471
+ - func[403] size=7697
+ - func[404] size=9048
+ - func[405] size=3310
+ - func[406] size=8073
+ - func[407] size=2198
+ - func[408] size=143
+ - func[409] size=11037
+ - func[410] size=441
+ - func[411] size=117
+ - func[412] size=199
+ - func[413] size=262
+ - func[414] size=570
+ - func[415] size=112
+ - func[416] size=12
+ - func[417] size=28
+ - func[418] size=174
+ - func[419] size=177
+ - func[420] size=190
+ - func[421] size=105
+ - func[422] size=14
+ - func[423] size=336
+ - func[424] size=67
+ - func[425] size=14
+ - func[426] size=326
+ - func[427] size=443
+ - func[428] size=96
+ - func[429] size=231
+ - func[430] size=133
+ - func[431] size=96
+ - func[432] size=323
+ - func[433] size=20
+ - func[434] size=68
+ - func[435] size=283
+ - func[436] size=296
+ - func[437] size=631
+ - func[438] size=689
+ - func[439] size=1060
+ - func[440] size=72
+ - func[441] size=72
+ - func[442] size=578
+ - func[443] size=77
+ - func[444] size=5957
+ - func[445] size=14
+ - func[446] size=101
+ - func[447] size=336
+ - func[448] size=2472
+ - func[449] size=738
+ - func[450] size=1298
+ - func[451] size=1411
+ - func[452] size=33
+ - func[453] size=36
+ - func[454] size=301
+ - func[455] size=341
+ - func[456] size=583
+ - func[457] size=402
+ - func[458] size=26
+ - func[459] size=94
+ - func[460] size=105
+ - func[461] size=644
+ - func[462] size=318
+ - func[463] size=12
+ - func[464] size=12
+ - func[465] size=2166
+ - func[466] size=6026
+ - func[467] size=748
+ - func[468] size=1795
+ - func[469] size=438
+ - func[470] size=29
+ - func[471] size=22
+ - func[472] size=104
+ - func[473] size=108
+ - func[474] size=170
+ - func[475] size=14
+ - func[476] size=14
+ - func[477] size=9
+ - func[478] size=329
+ - func[479] size=178
+ - func[480] size=9
+ - func[481] size=1142
+ - func[482] size=841
+ - func[483] size=14
+ - func[484] size=9
+ - func[485] size=66
+ - func[486] size=119
+ - func[487] size=115
+ - func[488] size=267
+ - func[489] size=96
+ - func[490] size=231
+ - func[491] size=96
+ - func[492] size=183
+ - func[493] size=406
+ - func[494] size=211
+ - func[495] size=1552
+ - func[496] size=268
+ - func[497] size=410
+ - func[498] size=268
+ - func[499] size=270
+ - func[500] size=461
+ - func[501] size=461
+ - func[502] size=194
+ - func[503] size=2497
+ - func[504] size=12
+ - func[505] size=389
+ - func[506] size=349
+ - func[507] size=484
+ - func[508] size=82
+ - func[509] size=236
+ - func[510] size=182
+ - func[511] size=3603
+ - func[512] size=50
+ - func[513] size=1772
+ - func[514] size=9
+ - func[515] size=581
+ - func[516] size=111
+ - func[517] size=385
+ - func[518] size=128
+ - func[519] size=9
+ - func[520] size=14
+ - func[521] size=3 <requires_cosmwasm_1_1>
+ - func[522] size=121 <allocate>
+ - func[523] size=165 <deallocate>
+ - func[524] size=211
+ - func[525] size=204
+ - func[526] size=66
+ - func[527] size=223
+ - func[528] size=541
+ - func[529] size=614
+ - func[530] size=478
+ - func[531] size=366
+ - func[532] size=466
+ - func[533] size=405
+ - func[534] size=546
+ - func[535] size=66
+ - func[536] size=16328
+ - func[537] size=78
+ - func[538] size=171
+ - func[539] size=60
+ - func[540] size=31
+ - func[541] size=531
+ - func[542] size=41
+ - func[543] size=120
+ - func[544] size=338
+ - func[545] size=205
+ - func[546] size=127
+ - func[547] size=184
+ - func[548] size=2182
+ - func[549] size=114
+ - func[550] size=51
+ - func[551] size=69
+ - func[552] size=69
+ - func[553] size=122
+ - func[554] size=154
+ - func[555] size=58
+ - func[556] size=169
+ - func[557] size=407
+ - func[558] size=233
+ - func[559] size=1752
+ - func[560] size=77
+ - func[561] size=13
+ - func[562] size=83
+ - func[563] size=85
+ - func[564] size=292
+ - func[565] size=319
+ - func[566] size=552
+ - func[567] size=32
+ - func[568] size=22
+ - func[569] size=29
+ - func[570] size=95
+ - func[571] size=32
+ - func[572] size=34
+ - func[573] size=14
+ - func[574] size=40
+ - func[575] size=369
+ - func[576] size=507
+ - func[577] size=324
+ - func[578] size=767
+ - func[579] size=4651
+ - func[580] size=362
+ - func[581] size=101
+ - func[582] size=207
+ - func[583] size=249
+ - func[584] size=144
+ - func[585] size=79
+ - func[586] size=19
+ - func[587] size=260
+ - func[588] size=61
+ - func[589] size=10
+ - func[590] size=14
+ - func[591] size=14
+ - func[592] size=61
+ - func[593] size=26
+ - func[594] size=589
+ - func[595] size=381
+ - func[596] size=205
+ - func[597] size=110
+ - func[598] size=334
+ - func[599] size=106
+ - func[600] size=14
+ - func[601] size=306
+ - func[602] size=106
+ - func[603] size=106
+ - func[604] size=106
+ - func[605] size=789
+ - func[606] size=69
+ - func[607] size=37
+ - func[608] size=12
+ - func[609] size=329
+ - func[610] size=640
+ - func[611] size=59
+ - func[612] size=106
+ - func[613] size=1488
+ - func[614] size=726
+ - func[615] size=384
+ - func[616] size=12
+ - func[617] size=125
+ - func[618] size=15
+ - func[619] size=96
+ - func[620] size=17
+ - func[621] size=151
+ - func[622] size=529
+ - func[623] size=79
+ - func[624] size=318
+ - func[625] size=47
+ - func[626] size=777
+ - func[627] size=516
+ - func[628] size=694
+ - func[629] size=14
+ - func[630] size=838
+ - func[631] size=57
+ - func[632] size=22
+ - func[633] size=181
+ - func[634] size=192
+ - func[635] size=203
+ - func[636] size=50
+ - func[637] size=20
+ - func[638] size=848
+ - func[639] size=1140
+ - func[640] size=11
+ - func[641] size=310
+ - func[642] size=317
+ - func[643] size=525
+ - func[644] size=12
+ - func[645] size=350
+ - func[646] size=286
+ - func[647] size=394
+ - func[648] size=327
+ - func[649] size=150
+ - func[650] size=158
+ - func[651] size=157
+ - func[652] size=104
+ - func[653] size=711
+ - func[654] size=58
+ - func[655] size=86
+ - func[656] size=67
+ - func[657] size=656
+ - func[658] size=175
+ - func[659] size=58
+ - func[660] size=312
+Data[41]:
+ - segment[0] memory=0 size=529 - init i32=1048576
+  - 0100000: 6d69 6e74 6572 6361 7062 616c 616e 6365  mintercapbalance
+  - 0100010: 6465 6e6f 6d61 6d6f 756e 7462 6c6f 636b  denomamountblock
+  - 0100020: 7472 616e 7361 6374 696f 6e63 6f6e 7472  transactioncontr
+  - 0100030: 6163 7400 0100 0000 0000 0000 0100 0000  act.............
+  - 0100040: 0200 0000 6865 6967 6874 7469 6d65 6368  ....heighttimech
+  - 0100050: 6169 6e5f 6964 7365 6e64 6572 6675 6e64  ain_idsenderfund
+  - 0100060: 7361 6464 7265 7373 6672 6f6d 746f 7374  saddressfromtost
+  - 0100070: 6167 655f 7479 7065 676c 6f62 616c 5f63  age_typeglobal_c
+  - 0100080: 6f6e 6669 675f 6164 6472 6365 6e74 6572  onfig_addrcenter
+  - 0100090: 5f61 7373 6574 5f69 6e66 6f73 696e 6465  _asset_infosinde
+  - 01000a0: 7872 6f75 7465 7369 6e66 6f62 6f74 6861  xroutesinfobotha
+  - 01000b0: 7373 6574 5f69 6e66 6f73 636f 6e74 7261  sset_infoscontra
+  - 01000c0: 6374 5f61 6464 726c 6971 7569 6469 7479  ct_addrliquidity
+  - 01000d0: 5f74 6f6b 656e 7061 6972 5f74 7970 6563  _tokenpair_typec
+  - 01000e0: 6c65 6172 7374 6172 745f 6166 7465 726c  learstart_afterl
+  - 01000f0: 696d 6974 7061 6972 696e 7365 7274 5f72  imitpairinsert_r
+  - 0100100: 6f75 7465 7364 656c 6574 655f 726f 7574  outesdelete_rout
+  - 0100110: 6573 7570 6461 7465 5f63 656e 7465 7273  esupdate_centers
+  - 0100120: 7265 6769 7374 6572 5f73 696e 676c 655f  register_single_
+  - 0100130: 6469 7265 6374 696f 6e73 7461 6765 6d69  directionstagemi
+  - 0100140: 6e5f 7265 6365 6976 6564 706f 7374 5f61  n_receivedpost_a
+  - 0100150: 6374 696f 6e69 6e74 6f61 7373 6574 7372  ctionintoassetsr
+  - 0100160: 6563 6569 7665 7274 6f6b 656e 6d73 6761  eceivertokenmsga
+  - 0100170: 7373 6574 636f 6d70 6f75 6e64 6572 6761  ssetcompounderga
+  - 0100180: 7567 6570 6169 725f 696e 666f 746f 6b65  ugepair_infotoke
+  - 0100190: 6e73 6173 7365 745f 7374 616b 696e 672f  nsasset_staking/
+  - 01001a0: 7573 722f 6c6f 6361 6c2f 6361 7267 6f2f  usr/local/cargo/
+  - 01001b0: 7265 6769 7374 7279 2f73 7263 2f69 6e64  registry/src/ind
+  - 01001c0: 6578 2e63 7261 7465 732e 696f 2d36 6631  ex.crates.io-6f1
+  - 01001d0: 3764 3232 6262 6131 3530 3031 662f 7365  7d22bba15001f/se
+  - 01001e0: 7264 652d 6a73 6f6e 2d77 6173 6d2d 302e  rde-json-wasm-0.
+  - 01001f0: 352e 322f 7372 632f 6465 2f6d 6f64 2e72  5.2/src/de/mod.r
+  - 0100200: 7300 0000 9f01 1000 6200 0000 5c02 0000  s.......b...\...
+  - 0100210: 0d                                       .
+ - segment[1] memory=0 size=33 - init i32=1049120
+  - 0100220: 6174 7465 6d70 7420 746f 2073 7562 7472  attempt to subtr
+  - 0100230: 6163 7420 7769 7468 206f 7665 7266 6c6f  act with overflo
+  - 0100240: 77                                       w
+ - segment[2] memory=0 size=305 - init i32=1049168
+  - 0100250: 6174 7465 6d70 7420 746f 2061 6464 2077  attempt to add w
+  - 0100260: 6974 6820 6f76 6572 666c 6f77 9f01 1000  ith overflow....
+  - 0100270: 6200 0000 3402 0000 1100 0000 7275 6561  b...4.......ruea
+  - 0100280: 6c73 6500 9f01 1000 6200 0000 8402 0000  lse.....b.......
+  - 0100290: 1100 0000 756c 6c73 7461 6765 7300 0000  ....ullstages...
+  - 01002a0: 6174 7465 6d70 7420 746f 2061 6464 2077  attempt to add w
+  - 01002b0: 6974 6820 6f76 6572 666c 6f77 2f72 7573  ith overflow/rus
+  - 01002c0: 7463 2f39 6230 3039 3536 6535 3630 3039  tc/9b00956e56009
+  - 01002d0: 6261 6232 6161 3135 6437 6266 6631 3039  bab2aa15d7bff109
+  - 01002e0: 3136 3539 3965 3364 3664 362f 6c69 6272  16599e3d6d6/libr
+  - 01002f0: 6172 792f 636f 7265 2f73 7263 2f69 7465  ary/core/src/ite
+  - 0100300: 722f 7472 6169 7473 2f61 6363 756d 2e72  r/traits/accum.r
+  - 0100310: 7300 0000 bc02 1000 5500 0000 9500 0000  s.......U.......
+  - 0100320: 0100 0000 2f72 7573 7463 2f39 6230 3039  ..../rustc/9b009
+  - 0100330: 3536 6535 3630 3039 6261 6232 6161 3135  56e56009bab2aa15
+  - 0100340: 6437 6266 6631 3039 3136 3539 3965 3364  d7bff10916599e3d
+  - 0100350: 3664 362f 6c69 6272 6172 792f 636f 7265  6d6/library/core
+  - 0100360: 2f73 7263 2f73 7472 2f70 6174 7465 726e  /src/str/pattern
+  - 0100370: 2e72 7300 2403 1000 4f00 0000 bf01 0000  .rs.$...O.......
+  - 0100380: 37                                       7
+ - segment[3] memory=0 size=293 - init i32=1049488
+  - 0100390: 6174 7465 6d70 7420 746f 2061 6464 2077  attempt to add w
+  - 01003a0: 6974 6820 6f76 6572 666c 6f77 0300 0000  ith overflow....
+  - 01003b0: 0c00 0000 0400 0000 0400 0000 0500 0000  ................
+  - 01003c0: 0600 0000 6120 4469 7370 6c61 7920 696d  ....a Display im
+  - 01003d0: 706c 656d 656e 7461 7469 6f6e 2072 6574  plementation ret
+  - 01003e0: 7572 6e65 6420 616e 2065 7272 6f72 2075  urned an error u
+  - 01003f0: 6e65 7870 6563 7465 646c 7900 0700 0000  nexpectedly.....
+  - 0100400: 0000 0000 0100 0000 0800 0000 2f72 7573  ............/rus
+  - 0100410: 7463 2f39 6230 3039 3536 6535 3630 3039  tc/9b00956e56009
+  - 0100420: 6261 6232 6161 3135 6437 6266 6631 3039  bab2aa15d7bff109
+  - 0100430: 3136 3539 3965 3364 3664 362f 6c69 6272  16599e3d6d6/libr
+  - 0100440: 6172 792f 616c 6c6f 632f 7372 632f 7374  ary/alloc/src/st
+  - 0100450: 7269 6e67 2e72 7300 0c04 1000 4b00 0000  ring.rs.....K...
+  - 0100460: fa09 0000 0e00 0000 4572 726f 7263 6f6e  ........Errorcon
+  - 0100470: 7472 6163 7473 2f7a 6170 7065 722f 7372  tracts/zapper/sr
+  - 0100480: 632f 636f 6e74 7261 6374 2e72 7374 6f6b  c/contract.rstok
+  - 0100490: 656e 5f63 6f6e 6669 6700 0000 8d04 1000  en_config.......
+  - 01004a0: 0c00 0000 6d04 1000 2000 0000 6201 0000  ....m... ...b...
+  - 01004b0: 4a00 0000 05                             J....
+ - segment[4] memory=0 size=11 - init i32=1049816
+  - 01004d8: ffff ffff ffff ffff d804 10              ...........
+ - segment[5] memory=0 size=2921 - init i32=1049840
+  - 01004f0: 636f 6e66 6967 0000 f004 1000 0600 0000  config..........
+  - 0100500: 2c72 6f75 7465 7361 6374 696f 6e7a 6170  ,routesactionzap
+  - 0100510: 7065 722f 6361 6c6c 6261 636b 5f73 656e  per/callback_sen
+  - 0100520: 645f 7265 7375 6c74 616d 6f75 6e74 7a61  d_resultamountza
+  - 0100530: 7070 6572 2f63 616c 6c62 6163 6b5f 6578  pper/callback_ex
+  - 0100540: 6563 7574 655f 7265 7375 6c74 7a61 7070  ecute_resultzapp
+  - 0100550: 6572 2f63 616c 6c62 6163 6b5f 7365 6e64  er/callback_send
+  - 0100560: 5f72 6573 756c 7473 7a61 7070 6572 2f63  _resultszapper/c
+  - 0100570: 616c 6c62 6163 6b5f 7374 616b 655f 7265  allback_stake_re
+  - 0100580: 7375 6c74 7a61 7070 6572 2f63 616c 6c62  sultzapper/callb
+  - 0100590: 6163 6b5f 6c69 7175 6964 5f73 7461 6b65  ack_liquid_stake
+  - 01005a0: 5f72 6573 756c 747a 6170 7065 722f 6173  _resultzapper/as
+  - 01005b0: 7365 7274 5f72 6563 6569 7665 647a 6170  sert_receivedzap
+  - 01005c0: 7065 722f 7072 6f76 6964 655f 6c69 7175  per/provide_liqu
+  - 01005d0: 6964 6974 7900 0000 6d04 1000 2000 0000  idity...m... ...
+  - 01005e0: e902 0000 2500 0000 7a61 7070 6572 2f65  ....%...zapper/e
+  - 01005f0: 7865 6375 7465 5f73 7761 705f 6e6f 6f70  xecute_swap_noop
+  - 0100600: 6173 7365 747a 6170 7065 722f 6578 6563  assetzapper/exec
+  - 0100610: 7574 655f 7377 6170 6475 706c 6963 6174  ute_swapduplicat
+  - 0100620: 6564 2061 7373 6574 7665 332d 7a61 7070  ed assetve3-zapp
+  - 0100630: 6572 312e 392e 387a 6170 7065 722f 6372  er1.9.8zapper/cr
+  - 0100640: 6561 7465 5f6c 706e 6f20 6c70 2062 616c  eate_lpno lp bal
+  - 0100650: 616e 6365 7a61 7070 6572 2f77 6974 6864  ancezapper/withd
+  - 0100660: 7261 775f 6c70 7a61 7070 6572 2f73 7761  raw_lpzapper/swa
+  - 0100670: 707a 6170 7065 722f 7a61 7000 6d04 1000  pzapper/zap.m...
+  - 0100680: 2000 0000 b600 0000 2800 0000 6d04 1000   .......(...m...
+  - 0100690: 2000 0000 b900 0000 2000 0000 0000 0000   ....... .......
+  - 01006a0: 6174 7465 6d70 7420 746f 2073 7562 7472  attempt to subtr
+  - 01006b0: 6163 7420 7769 7468 206f 7665 7266 6c6f  act with overflo
+  - 01006c0: 777a 6170 7065 722f 7570 6461 7465 5f63  wzapper/update_c
+  - 01006d0: 6f6e 6669 6753 7461 6765 6672 6f6d 746f  onfigStagefromto
+  - 01006e0: 7374 6167 655f 7479 7065 0000 da06 1000  stage_type......
+  - 01006f0: 0400 0000 de06 1000 0200 0000 e006 1000  ................
+  - 0100700: 0a00 0000 436f 6e66 6967 676c 6f62 616c  ....Configglobal
+  - 0100710: 5f63 6f6e 6669 675f 6164 6472 6365 6e74  _config_addrcent
+  - 0100720: 6572 5f61 7373 6574 5f69 6e66 6f73 0000  er_asset_infos..
+  - 0100730: 0a07 1000 1200 0000 1c07 1000 1200 0000  ................
+  - 0100740: 636f 6e66 6967 6765 745f 726f 7574 6573  configget_routes
+  - 0100750: 6765 745f 726f 7574 6573 7570 706f 7274  get_routesupport
+  - 0100760: 735f 7377 6170 0000 4007 1000 0600 0000  s_swap..@.......
+  - 0100770: 4607 1000 0a00 0000 5007 1000 0900 0000  F.......P.......
+  - 0100780: 5907 1000 0d00 0000 5374 6167 6554 7970  Y.......StageTyp
+  - 0100790: 6577 6869 7465 5f77 6861 6c65 7061 6972  ewhite_whalepair
+  - 01007a0: 6173 7472 6f70 6f72 7452 6f75 7465 496e  astroportRouteIn
+  - 01007b0: 6974 726f 7574 6573 b207 1000 0600 0000  itroutes........
+  - 01007c0: 9107 1000 0b00 0000 a007 1000 0900 0000  ................
+  - 01007d0: 4578 6563 7574 654d 7367 6372 6561 7465  ExecuteMsgcreate
+  - 01007e0: 5f6c 7077 6974 6864 7261 775f 6c70 7377  _lpwithdraw_lpsw
+  - 01007f0: 6170 7a61 7075 7064 6174 655f 636f 6e66  apzapupdate_conf
+  - 0100800: 6967 6361 6c6c 6261 636b 0000 da07 1000  igcallback......
+  - 0100810: 0900 0000 e307 1000 0b00 0000 ee07 1000  ................
+  - 0100820: 0400 0000 f207 1000 0300 0000 f507 1000  ................
+  - 0100830: 0d00 0000 0208 1000 0800 0000 4361 6c6c  ............Call
+  - 0100840: 6261 636b 4d73 676f 7074 696d 616c 5f73  backMsgoptimal_s
+  - 0100850: 7761 7073 7761 705f 7374 6167 6570 726f  wapswap_stagepro
+  - 0100860: 7669 6465 5f6c 6971 7569 6469 7479 6173  vide_liquidityas
+  - 0100870: 7365 7274 5f72 6563 6569 7665 6473 7461  sert_receivedsta
+  - 0100880: 6b65 6c69 7175 6964 5f73 7461 6b65 7365  keliquid_stakese
+  - 0100890: 6e64 5f72 6573 756c 7473 656e 645f 7265  nd_resultsend_re
+  - 01008a0: 7375 6c74 7365 7865 6375 7465 5f72 6573  sultsexecute_res
+  - 01008b0: 756c 7400 4708 1000 0c00 0000 5308 1000  ult.G.......S...
+  - 01008c0: 0a00 0000 5d08 1000 1100 0000 6e08 1000  ....].......n...
+  - 01008d0: 0f00 0000 7d08 1000 0500 0000 8208 1000  ....}...........
+  - 01008e0: 0c00 0000 8e08 1000 0b00 0000 9908 1000  ................
+  - 01008f0: 0c00 0000 a508 1000 0e00 0000 526f 7574  ............Rout
+  - 0100900: 6544 656c 6574 6562 6f74 6800 da06 1000  eDeleteboth.....
+  - 0100910: 0400 0000 de06 1000 0200 0000 0709 1000  ................
+  - 0100920: 0400 0000 506f 7374 4163 7469 6f6e 4372  ....PostActionCr
+  - 0100930: 6561 7465 7d08 1000 0500 0000 8208 1000  eate}...........
+  - 0100940: 0c00 0000 8e08 1000 0b00 0000 a508 1000  ................
+  - 0100950: 0e00 0000 526f 7574 6552 6573 706f 6e73  ....RouteRespons
+  - 0100960: 6549 7465 6d6b 6579 7374 6167 6573 506f  eItemkeystagesPo
+  - 0100970: 7374 4163 7469 6f6e 5769 7468 6472 6177  stActionWithdraw
+  - 0100980: 7377 6170 5f74 6f00 8009 1000 0700 0000  swap_to.........
+  - 0100990: 5375 7070 6f72 7473 5377 6170 5265 7370  SupportsSwapResp
+  - 01009a0: 6f6e 7365 7374 6172 745f 6166 7465 726c  onsestart_afterl
+  - 01009b0: 696d 6974 a409 1000 0b00 0000 af09 1000  imit............
+  - 01009c0: 0500 0000 da06 1000 0400 0000 de06 1000  ................
+  - 01009d0: 0200 0000 9c07 1000 0400 0000 7374 6167  ............stag
+  - 01009e0: 6561 7373 6574 736d 696e 5f72 6563 6569  eassetsmin_recei
+  - 01009f0: 7665 6470 6f73 745f 6163 7469 6f6e 0000  vedpost_action..
+  - 0100a00: dc09 1000 0500 0000 e109 1000 0600 0000  ................
+  - 0100a10: e709 1000 0c00 0000 f309 1000 0b00 0000  ................
+  - 0100a20: dc09 1000 0500 0000 e709 1000 0c00 0000  ................
+  - 0100a30: f309 1000 0b00 0000 696e 746f 7265 6365  ........intorece
+  - 0100a40: 6976 6572 380a 1000 0400 0000 e109 1000  iver8...........
+  - 0100a50: 0600 0000 e709 1000 0c00 0000 3c0a 1000  ............<...
+  - 0100a60: 0800 0000 380a 1000 0400 0000 e109 1000  ....8...........
+  - 0100a70: 0600 0000 e709 1000 0c00 0000 f309 1000  ................
+  - 0100a80: 0b00 0000 696e 7365 7274 5f72 6f75 7465  ....insert_route
+  - 0100a90: 7364 656c 6574 655f 726f 7574 6573 7570  sdelete_routesup
+  - 0100aa0: 6461 7465 5f63 656e 7465 7273 7265 6769  date_centersregi
+  - 0100ab0: 7374 6572 5f73 696e 676c 655f 6469 7265  ster_single_dire
+  - 0100ac0: 6374 696f 6e00 0000 840a 1000 0d00 0000  ction...........
+  - 0100ad0: 910a 1000 0d00 0000 9e0a 1000 0e00 0000  ................
+  - 0100ae0: ac0a 1000 1900 0000 7061 6972 5f69 6e66  ........pair_inf
+  - 0100af0: 6f00 0000 e80a 1000 0900 0000 dc09 1000  o...............
+  - 0100b00: 0500 0000 e80a 1000 0900 0000 3c0a 1000  ............<...
+  - 0100b10: 0800 0000 6173 7365 7400 0000 140b 1000  ....asset.......
+  - 0100b20: 0500 0000 746f 6b65 6e61 7373 6574 5f73  ....tokenasset_s
+  - 0100b30: 7461 6b69 6e67 0000 240b 1000 0500 0000  taking..$.......
+  - 0100b40: 290b 1000 0d00 0000 3c0a 1000 0800 0000  ).......<.......
+  - 0100b50: 636f 6d70 6f75 6e64 6572 6761 7567 6500  compoundergauge.
+  - 0100b60: 240b 1000 0500 0000 500b 1000 0a00 0000  $.......P.......
+  - 0100b70: 5a0b 1000 0500 0000 3c0a 1000 0800 0000  Z.......<.......
+  - 0100b80: 240b 1000 0500 0000 3c0a 1000 0800 0000  $.......<.......
+  - 0100b90: 746f 6b65 6e73 0000 900b 1000 0600 0000  tokens..........
+  - 0100ba0: 3c0a 1000 0800 0000 e709 1000 0c00 0000  <...............
+  - 0100bb0: 636f 6e74 7261 6374 6d73 6700 240b 1000  contractmsg.$...
+  - 0100bc0: 0500 0000 b00b 1000 0800 0000 b80b 1000  ................
+  - 0100bd0: 0300 0000 290b 1000 0d00 0000 3c0a 1000  ....).......<...
+  - 0100be0: 0800 0000 500b 1000 0a00 0000 5a0b 1000  ....P.......Z...
+  - 0100bf0: 0500 0000 3c0a 1000 0800 0000 3c0a 1000  ....<.......<...
+  - 0100c00: 0800 0000 b00b 1000 0800 0000 b80b 1000  ................
+  - 0100c10: 0300 0000 140b 1000 0500 0000 e709 1000  ................
+  - 0100c20: 0c00 0000 3c0a 1000 0800 0000 4377 3230  ....<.......Cw20
+  - 0100c30: 4578 6563 7574 654d 7367 7472 616e 7366  ExecuteMsgtransf
+  - 0100c40: 6572 7265 6369 7069 656e 7461 6d6f 756e  errecipientamoun
+  - 0100c50: 7462 7572 6e73 656e 6469 6e63 7265 6173  tburnsendincreas
+  - 0100c60: 655f 616c 6c6f 7761 6e63 6573 7065 6e64  e_allowancespend
+  - 0100c70: 6572 6578 7069 7265 7364 6563 7265 6173  erexpiresdecreas
+  - 0100c80: 655f 616c 6c6f 7761 6e63 6574 7261 6e73  e_allowancetrans
+  - 0100c90: 6665 725f 6672 6f6d 6f77 6e65 7273 656e  fer_fromownersen
+  - 0100ca0: 645f 6672 6f6d 6275 726e 5f66 726f 6d6d  d_fromburn_fromm
+  - 0100cb0: 696e 7475 7064 6174 655f 6d69 6e74 6572  intupdate_minter
+  - 0100cc0: 6e65 775f 6d69 6e74 6572 7570 6461 7465  new_minterupdate
+  - 0100cd0: 5f6d 6172 6b65 7469 6e67 7072 6f6a 6563  _marketingprojec
+  - 0100ce0: 7464 6573 6372 6970 7469 6f6e 6d61 726b  tdescriptionmark
+  - 0100cf0: 6574 696e 6775 706c 6f61 645f 6c6f 676f  etingupload_logo
+  - 0100d00: 436f 736d 6f73 4d73 6762 616e 6b63 7573  CosmosMsgbankcus
+  - 0100d10: 746f 6d73 7461 7267 6174 6574 7970 655f  tomstargatetype_
+  - 0100d20: 7572 6c76 616c 7565 6962 6377 6173 6d67  urlvalueibcwasmg
+  - 0100d30: 6f76 476f 764d 7367 766f 7465 7072 6f70  ovGovMsgvoteprop
+  - 0100d40: 6f73 616c 5f69 6442 616e 6b4d 7367 7365  osal_idBankMsgse
+  - 0100d50: 6e64 746f 5f61 6464 7265 7373 616d 6f75  ndto_addressamou
+  - 0100d60: 6e74 6275 726e 5761 736d 4d73 6765 7865  ntburnWasmMsgexe
+  - 0100d70: 6375 7465 636f 6e74 7261 6374 5f61 6464  cutecontract_add
+  - 0100d80: 726d 7367 6675 6e64 7369 6e73 7461 6e74  rmsgfundsinstant
+  - 0100d90: 6961 7465 6164 6d69 6e63 6f64 655f 6964  iateadmincode_id
+  - 0100da0: 6c61 6265 6c6d 6967 7261 7465 6e65 775f  labelmigratenew_
+  - 0100db0: 636f 6465 5f69 6475 7064 6174 655f 6164  code_idupdate_ad
+  - 0100dc0: 6d69 6e63 6c65 6172 5f61 646d 696e 566f  minclear_adminVo
+  - 0100dd0: 7465 4f70 7469 6f6e 7965 736e 6f61 6273  teOptionyesnoabs
+  - 0100de0: 7461 696e 6e6f 5f77 6974 685f 7665 746f  tainno_with_veto
+  - 0100df0: 0900 0000 0c00 0000 0400 0000 0a00 0000  ................
+  - 0100e00: 0b00 0000 0600 0000 6120 4469 7370 6c61  ........a Displa
+  - 0100e10: 7920 696d 706c 656d 656e 7461 7469 6f6e  y implementation
+  - 0100e20: 2072 6574 7572 6e65 6420 616e 2065 7272   returned an err
+  - 0100e30: 6f72 2075 6e65 7870 6563 7465 646c 7900  or unexpectedly.
+  - 0100e40: 0c00 0000 0000 0000 0100 0000 0d00 0000  ................
+  - 0100e50: 2f72 7573 7463 2f39 6230 3039 3536 6535  /rustc/9b00956e5
+  - 0100e60: 3630 3039 6261 6232 6161 3135 6437 6266  6009bab2aa15d7bf
+  - 0100e70: 6631 3039 3136 3539 3965 3364 3664 362f  f10916599e3d6d6/
+  - 0100e80: 6c69 6272 6172 792f 616c 6c6f 632f 7372  library/alloc/sr
+  - 0100e90: 632f 7374 7269 6e67 2e72 7300 500e 1000  c/string.rs.P...
+  - 0100ea0: 4b00 0000 fa09 0000 0e00 0000 4572 726f  K...........Erro
+  - 0100eb0: 7272 6f75 7465 7300 b10e 1000 0600 0000  rroutes.........
+  - 0100ec0: 636f 6e66 6967 0000 c00e 1000 0600 0000  config..........
+  - 0100ed0: 4d69 6772 6174 654d 7367 636c 6561 7200  MigrateMsgclear.
+  - 0100ee0: da0e 1000 0500 0000 6173 7365 745f 696e  ........asset_in
+  - 0100ef0: 666f 7363 6f6e 7472 6163 745f 6164 6472  foscontract_addr
+  - 0100f00: 6c69 7175 6964 6974 795f 746f 6b65 6e70  liquidity_tokenp
+  - 0100f10: 6169 725f 7479 7065 e80e 1000 0b00 0000  air_type........
+  - 0100f20: f30e 1000 0d00 0000 000f 1000 0f00 0000  ................
+  - 0100f30: 0f0f 1000 0900 0000 7879 6b73 7461 626c  ........xykstabl
+  - 0100f40: 6563 7573 746f 6d73 7461 626c 655f 7768  ecustomstable_wh
+  - 0100f50: 6974 655f 7768 616c 6578 796b 5f77 6869  ite_whalexyk_whi
+  - 0100f60: 7465 5f77 6861 6c65 380f 1000 0300 0000  te_whale8.......
+  - 0100f70: 3b0f 1000 0600 0000 410f 1000 0600 0000  ;.......A.......
+  - 0100f80: 470f 1000 1200 0000 590f 1000 0f00 0000  G.......Y.......
+  - 0100f90: 4465 6e6f 6d69 6e61 746f 7220 6d75 7374  Denominator must
+  - 0100fa0: 206e 6f74 2062 6520 7a65 726f 900f 1000   not be zero....
+  - 0100fb0: 1c00 0000 2f75 7372 2f6c 6f63 616c 2f63  ..../usr/local/c
+  - 0100fc0: 6172 676f 2f72 6567 6973 7472 792f 7372  argo/registry/sr
+  - 0100fd0: 632f 696e 6465 782e 6372 6174 6573 2e69  c/index.crates.i
+  - 0100fe0: 6f2d 3666 3137 6432 3262 6261 3135 3030  o-6f17d22bba1500
+  - 0100ff0: 3166 2f63 6f73 6d77 6173 6d2d 7374 642d  1f/cosmwasm-std-
+  - 0101000: 312e 352e 372f 7372 632f 6d61 7468 2f64  1.5.7/src/math/d
+  - 0101010: 6563 696d 616c 3235 362e 7273 b40f 1000  ecimal256.rs....
+  - 0101020: 6800 0000 bc00 0000 1100 0000 4d75 6c74  h...........Mult
+  - 0101030: 6970 6c69 6361 7469 6f6e 206f 7665 7266  iplication overf
+  - 0101040: 6c6f 7700 2c10 1000 1700 0000 b40f 1000  low.,...........
+  - 0101050: 6800 0000 be00 0000 35                   h.......5
+ - segment[6] memory=0 size=6 - init i32=1052770
+  - 0101062: 64a7 b3b6 e00d                           d.....
+ - segment[7] memory=0 size=675 - init i32=1052800
+  - 0101080: 2f75 7372 2f6c 6f63 616c 2f63 6172 676f  /usr/local/cargo
+  - 0101090: 2f72 6567 6973 7472 792f 7372 632f 696e  /registry/src/in
+  - 01010a0: 6465 782e 6372 6174 6573 2e69 6f2d 3666  dex.crates.io-6f
+  - 01010b0: 3137 6432 3262 6261 3135 3030 3166 2f63  17d22bba15001f/c
+  - 01010c0: 6f73 6d77 6173 6d2d 7374 642d 312e 352e  osmwasm-std-1.5.
+  - 01010d0: 372f 7372 632f 6d61 7468 2f75 696e 7432  7/src/math/uint2
+  - 01010e0: 3536 2e72 7363 616c 6c65 6420 6052 6573  56.rscalled `Res
+  - 01010f0: 756c 743a 3a75 6e77 7261 7028 2960 206f  ult::unwrap()` o
+  - 0101100: 6e20 616e 2060 4572 7260 2076 616c 7565  n an `Err` value
+  - 0101110: 0e00 0000 1c00 0000 0400 0000 0f00 0000  ................
+  - 0101120: 8010 1000 6500 0000 e800 0000 0e00 0000  ....e...........
+  - 0101130: 4962 6351 7565 7279 706f 7274 5f69 646c  IbcQueryport_idl
+  - 0101140: 6973 745f 6368 616e 6e65 6c73 6368 616e  ist_channelschan
+  - 0101150: 6e65 6c63 6861 6e6e 656c 5f69 6400 0000  nelchannel_id...
+  - 0101160: 1000 0000 0400 0000 0400 0000 1100 0000  ................
+  - 0101170: 4f76 6572 666c 6f77 4572 726f 726f 7065  OverflowErrorope
+  - 0101180: 7261 7469 6f6e 0000 1200 0000 0100 0000  ration..........
+  - 0101190: 0100 0000 1300 0000 6f70 6572 616e 6431  ........operand1
+  - 01011a0: 1400 0000 0c00 0000 0400 0000 1500 0000  ................
+  - 01011b0: 6f70 6572 616e 6432 1000 0000 0400 0000  operand2........
+  - 01011c0: 0400 0000 1600 0000 4164 6453 7562 4d75  ........AddSubMu
+  - 01011d0: 6c50 6f77 5368 7253 686c 0000 1700 0000  lPowShrShl......
+  - 01011e0: 0000 0000 0100 0000 1800 0000 1900 0000  ................
+  - 01011f0: 1a00 0000 526f 7574 6543 6f6e 6669 6773  ....RouteConfigs
+  - 0101200: 7461 6765 7300 0000 ff11 1000 0600 0000  tages...........
+  - 0101210: 546f 6b65 6e43 6f6e 6669 6774 6172 6765  TokenConfigtarge
+  - 0101220: 745f 7377 6170 7461 7267 6574 5f70 6169  t_swaptarget_pai
+  - 0101230: 7200 0000 1b12 1000 0b00 0000 2612 1000  r...........&...
+  - 0101240: 0b00 0000 c811 1000 cb11 1000 ce11 1000  ................
+  - 0101250: d111 1000 d411 1000 d711 1000 4261 6e6b  ............Bank
+  - 0101260: 5175 6572 7973 7570 706c 7964 656e 6f6d  Querysupplydenom
+  - 0101270: 6261 6c61 6e63 6561 6464 7265 7373 616c  balanceaddressal
+  - 0101280: 6c5f 6261 6c61 6e63 6573 4261 6c61 6e63  l_balancesBalanc
+  - 0101290: 6552 6573 706f 6e73 6561 6d6f 756e 7400  eResponseamount.
+  - 01012a0: 9912 1000 0600 0000 5761 736d 5175 6572  ........WasmQuer
+  - 01012b0: 7973 6d61 7274 636f 6e74 7261 6374 5f61  ysmartcontract_a
+  - 01012c0: 6464 726d 7367 7261 776b 6579 636f 6e74  ddrmsgrawkeycont
+  - 01012d0: 7261 6374 5f69 6e66 6f00 0000 1d00 0000  ract_info.......
+  - 01012e0: 0800 0000 0400 0000 1e00 0000 1f00 0000  ................
+  - 01012f0: 2000 0000 2100 0000 1d00 0000 0800 0000   ...!...........
+  - 0101300: 0400 0000 2200 0000 1f00 0000 2300 0000  ....".......#...
+  - 0101310: 2400 0000 4164 6472 ffff ffff ffff ffff  $...Addr........
+  - 0101320: 1813 10                                  ...
+ - segment[8] memory=0 size=113 - init i32=1053488
+  - 0101330: 2f75 7372 2f6c 6f63 616c 2f63 6172 676f  /usr/local/cargo
+  - 0101340: 2f72 6567 6973 7472 792f 7372 632f 696e  /registry/src/in
+  - 0101350: 6465 782e 6372 6174 6573 2e69 6f2d 3666  dex.crates.io-6f
+  - 0101360: 3137 6432 3262 6261 3135 3030 3166 2f63  17d22bba15001f/c
+  - 0101370: 772d 7374 6f72 6167 652d 706c 7573 2d31  w-storage-plus-1
+  - 0101380: 2e32 2e30 2f73 7263 2f70 7265 6669 782e  .2.0/src/prefix.
+  - 0101390: 7273 0000 3013 1000 6200 0000 b000 0000  rs..0...b.......
+  - 01013a0: 0d                                       .
+ - segment[9] memory=0 size=833 - init i32=1053616
+  - 01013b0: 6174 7465 6d70 7420 746f 2073 7562 7472  attempt to subtr
+  - 01013c0: 6163 7420 7769 7468 206f 7665 7266 6c6f  act with overflo
+  - 01013d0: 7700 0000 2500 0000 2000 0000 0400 0000  w...%... .......
+  - 01013e0: 2600 0000 2700 0000 2800 0000 2900 0000  &...'...(...)...
+  - 01013f0: 696e 666f f013 1000 0400 0000 9912 1000  info............
+  - 0101400: 0600 0000 436f 6e74 7261 6374 5665 7273  ....ContractVers
+  - 0101410: 696f 6e63 6f6e 7472 6163 7476 6572 7369  ioncontractversi
+  - 0101420: 6f6e 4173 7365 7442 6173 6542 6174 6368  onAssetBaseBatch
+  - 0101430: 4572 7247 656e 6572 6963 4572 7249 6e76  ErrGenericErrInv
+  - 0101440: 616c 6964 4861 7368 466f 726d 6174 496e  alidHashFormatIn
+  - 0101450: 7661 6c69 6453 6967 6e61 7475 7265 466f  validSignatureFo
+  - 0101460: 726d 6174 496e 7661 6c69 6450 7562 6b65  rmatInvalidPubke
+  - 0101470: 7946 6f72 6d61 7449 6e76 616c 6964 5265  yFormatInvalidRe
+  - 0101480: 636f 7665 7279 5061 7261 6d55 6e6b 6e6f  coveryParamUnkno
+  - 0101490: 776e 4572 7265 7272 6f72 5f63 6f64 6500  wnErrerror_code.
+  - 01014a0: 2a00 0000 0400 0000 0400 0000 2b00 0000  *...........+...
+  - 01014b0: 5175 6572 7952 6571 7565 7374 6261 6e6b  QueryRequestbank
+  - 01014c0: 6375 7374 6f6d 7374 6172 6761 7465 7061  customstargatepa
+  - 01014d0: 7468 6461 7461 6962 6377 6173 6d62 6c6f  thdataibcwasmblo
+  - 01014e0: 636b 7472 616e 7361 6374 696f 6e63 6f6e  cktransactioncon
+  - 01014f0: 7472 6163 7468 6569 6768 7474 696d 6563  tractheighttimec
+  - 0101500: 6861 696e 5f69 6473 656e 6465 7266 756e  hain_idsenderfun
+  - 0101510: 6473 6164 6472 6573 7369 6e64 6578 6120  dsaddressindexa 
+  - 0101520: 7475 706c 6520 6f66 2073 697a 6520 3200  tuple of size 2.
+  - 0101530: 2c00 0000 0000 0000 0100 0000 2d00 0000  ,...........-...
+  - 0101540: 2e00 0000 2f00 0000 6361 6c6c 6564 2060  ..../...called `
+  - 0101550: 5265 7375 6c74 3a3a 756e 7772 6170 2829  Result::unwrap()
+  - 0101560: 6020 6f6e 2061 6e20 6045 7272 6020 7661  ` on an `Err` va
+  - 0101570: 6c75 6500 3800 0000 2000 0000 0800 0000  lue.8... .......
+  - 0101580: 3900 0000 2f75 7372 2f6c 6f63 616c 2f63  9.../usr/local/c
+  - 0101590: 6172 676f 2f72 6567 6973 7472 792f 7372  argo/registry/sr
+  - 01015a0: 632f 696e 6465 782e 6372 6174 6573 2e69  c/index.crates.i
+  - 01015b0: 6f2d 3666 3137 6432 3262 6261 3135 3030  o-6f17d22bba1500
+  - 01015c0: 3166 2f63 6f73 6d77 6173 6d2d 7374 642d  1f/cosmwasm-std-
+  - 01015d0: 312e 352e 372f 7372 632f 6578 706f 7274  1.5.7/src/export
+  - 01015e0: 732e 7273 8415 1000 6000 0000 9900 0000  s.rs....`.......
+  - 01015f0: 1f00 0000 8415 1000 6000 0000 b100 0000  ........`.......
+  - 0101600: 1f00 0000 3a00 0000 0000 0000 0100 0000  ....:...........
+  - 0101610: 3b00 0000 3c00 0000 3d00 0000 3e00 0000  ;...<...=...>...
+  - 0101620: 3f00 0000 4000 0000 3a00 0000 0000 0000  ?...@...:.......
+  - 0101630: 0100 0000 4100 0000 4200 0000 4300 0000  ....A...B...C...
+  - 0101640: 4400 0000 4500 0000 4600 0000 4700 0000  D...E...F...G...
+  - 0101650: 4800 0000 3a00 0000 0000 0000 0100 0000  H...:...........
+  - 0101660: 4900 0000 8415 1000 6000 0000 7b00 0000  I.......`...{...
+  - 0101670: 1f00 0000 8415 1000 6000 0000 f600 0000  ........`.......
+  - 0101680: 1f00 0000 2f75 7372 2f6c 6f63 616c 2f63  ..../usr/local/c
+  - 0101690: 6172 676f 2f72 6567 6973 7472 792f 7372  argo/registry/sr
+  - 01016a0: 632f 696e 6465 782e 6372 6174 6573 2e69  c/index.crates.i
+  - 01016b0: 6f2d 3666 3137 6432 3262 6261 3135 3030  o-6f17d22bba1500
+  - 01016c0: 3166 2f63 772d 7374 6f72 6167 652d 706c  1f/cw-storage-pl
+  - 01016d0: 7573 2d31 2e32 2e30 2f73 7263 2f70 6174  us-1.2.0/src/pat
+  - 01016e0: 682e 7273 8416 1000 6000 0000 2900 0000  h.rs....`...)...
+  - 01016f0: 16                                       .
+ - segment[10] memory=0 size=3601 - init i32=1054464
+  - 0101700: 6174 7465 6d70 7420 746f 2073 7562 7472  attempt to subtr
+  - 0101710: 6163 7420 7769 7468 206f 7665 7266 6c6f  act with overflo
+  - 0101720: 7700 0000 4a00 0000 0c00 0000 0400 0000  w...J...........
+  - 0101730: 4b00 0000 4c00 0000 0600 0000 6120 4469  K...L.......a Di
+  - 0101740: 7370 6c61 7920 696d 706c 656d 656e 7461  splay implementa
+  - 0101750: 7469 6f6e 2072 6574 7572 6e65 6420 616e  tion returned an
+  - 0101760: 2065 7272 6f72 2075 6e65 7870 6563 7465   error unexpecte
+  - 0101770: 646c 7900 3a00 0000 0000 0000 0100 0000  dly.:...........
+  - 0101780: 4d00 0000 2f72 7573 7463 2f39 6230 3039  M.../rustc/9b009
+  - 0101790: 3536 6535 3630 3039 6261 6232 6161 3135  56e56009bab2aa15
+  - 01017a0: 6437 6266 6631 3039 3136 3539 3965 3364  d7bff10916599e3d
+  - 01017b0: 3664 362f 6c69 6272 6172 792f 616c 6c6f  6d6/library/allo
+  - 01017c0: 632f 7372 632f 7374 7269 6e67 2e72 7300  c/src/string.rs.
+  - 01017d0: 8417 1000 4b00 0000 fa09 0000 0e00 0000  ....K...........
+  - 01017e0: 4572 726f 726d 6973 7369 6e67 2066 6965  Errormissing fie
+  - 01017f0: 6c64 2060 6000 0000 e517 1000 0f00 0000  ld ``...........
+  - 0101800: f417 1000 0100 0000 756e 6b6e 6f77 6e20  ........unknown 
+  - 0101810: 6669 656c 6420 6060 2c20 7468 6572 6520  field ``, there 
+  - 0101820: 6172 6520 6e6f 2066 6965 6c64 7300 0000  are no fields...
+  - 0101830: 0818 1000 0f00 0000 1718 1000 1600 0000  ................
+  - 0101840: 602c 2065 7870 6563 7465 6420 0818 1000  `, expected ....
+  - 0101850: 0f00 0000 4018 1000 0c00 0000 696e 7661  ....@.......inva
+  - 0101860: 6c69 6420 6c65 6e67 7468 202c 2065 7870  lid length , exp
+  - 0101870: 6563 7465 6420 0000 5c18 1000 0f00 0000  ected ..\.......
+  - 0101880: 6b18 1000 0b00 0000 6475 706c 6963 6174  k.......duplicat
+  - 0101890: 6520 6669 656c 6420 6000 0000 8818 1000  e field `.......
+  - 01018a0: 1100 0000 f417 1000 0100 0000 756e 6b6e  ............unkn
+  - 01018b0: 6f77 6e20 7661 7269 616e 7420 6060 2c20  own variant ``, 
+  - 01018c0: 7468 6572 6520 6172 6520 6e6f 2076 6172  there are no var
+  - 01018d0: 6961 6e74 7300 0000 ac18 1000 1100 0000  iants...........
+  - 01018e0: bd18 1000 1800 0000 ac18 1000 1100 0000  ................
+  - 01018f0: 4018 1000 0c00 0000 696e 7661 6c69 6420  @.......invalid 
+  - 0101900: 6261 7365 3634 3a20 f818 1000 1000 0000  base64: ........
+  - 0101910: 5665 7269 6669 6361 7469 6f6e 4572 7273  VerificationErrs
+  - 0101920: 6f75 7263 6500 0000 4e00 0000 0400 0000  ource...N.......
+  - 0101930: 0400 0000 4f00 0000 5265 636f 7665 7250  ....O...RecoverP
+  - 0101940: 7562 6b65 7945 7272 4e00 0000 0400 0000  ubkeyErrN.......
+  - 0101950: 0400 0000 5000 0000 4765 6e65 7269 6345  ....P...GenericE
+  - 0101960: 7272 6d73 6700 0000 4e00 0000 0400 0000  rrmsg...N.......
+  - 0101970: 0400 0000 1600 0000 496e 7661 6c69 6442  ........InvalidB
+  - 0101980: 6173 6536 3449 6e76 616c 6964 4461 7461  ase64InvalidData
+  - 0101990: 5369 7a65 6578 7065 6374 6564 5100 0000  SizeexpectedQ...
+  - 01019a0: 0800 0000 0800 0000 5200 0000 6163 7475  ........R...actu
+  - 01019b0: 616c 0000 4e00 0000 0400 0000 0400 0000  al..N...........
+  - 01019c0: 5300 0000 496e 7661 6c69 6448 6578 496e  S...InvalidHexIn
+  - 01019d0: 7661 6c69 6455 7466 384e 6f74 466f 756e  validUtf8NotFoun
+  - 01019e0: 646b 696e 6450 6172 7365 4572 7274 6172  dkindParseErrtar
+  - 01019f0: 6765 745f 7479 7065 4a00 0000 0c00 0000  get_typeJ.......
+  - 0101a00: 0400 0000 5400 0000 5365 7269 616c 697a  ....T...Serializ
+  - 0101a10: 6545 7272 736f 7572 6365 5f74 7970 654f  eErrsource_typeO
+  - 0101a20: 7665 7266 6c6f 7700 4e00 0000 0400 0000  verflow.N.......
+  - 0101a30: 0400 0000 5500 0000 4469 7669 6465 4279  ....U...DivideBy
+  - 0101a40: 5a65 726f 4e00 0000 0400 0000 0400 0000  ZeroN...........
+  - 0101a50: 5600 0000 436f 6e76 6572 7369 6f6e 4f76  V...ConversionOv
+  - 0101a60: 6572 666c 6f77 0000 4e00 0000 0400 0000  erflow..N.......
+  - 0101a70: 0400 0000 5700 0000 696e 7661 6c69 6420  ....W...invalid 
+  - 0101a80: 5569 6e74 3634 2027 2720 2d20 781a 1000  Uint64 '' - x...
+  - 0101a90: 1000 0000 881a 1000 0400 0000 696e 7661  ............inva
+  - 0101aa0: 6c69 6420 5569 6e74 3132 3820 2700 0000  lid Uint128 '...
+  - 0101ab0: 9c1a 1000 1100 0000 881a 1000 0400 0000  ................
+  - 0101ac0: 4f76 6572 666c 6f77 4572 726f 726f 7065  OverflowErrorope
+  - 0101ad0: 7261 7469 6f6e 0000 5800 0000 0100 0000  ration..X.......
+  - 0101ae0: 0100 0000 5900 0000 6f70 6572 616e 6431  ....Y...operand1
+  - 0101af0: 6f70 6572 616e 6432 4469 7669 6465 4279  operand2DivideBy
+  - 0101b00: 5a65 726f 4572 726f 726f 7065 7261 6e64  ZeroErroroperand
+  - 0101b10: 4164 6453 7562 4d75 6c50 6f77 5368 7253  AddSubMulPowShrS
+  - 0101b20: 686c 436f 6e76 6572 7369 6f6e 4f76 6572  hlConversionOver
+  - 0101b30: 666c 6f77 4572 726f 7200 0000 4e00 0000  flowError...N...
+  - 0101b40: 0800 0000 0400 0000 5a00 0000 7661 6c75  ........Z...valu
+  - 0101b50: 6563 6f6e 6365 6e74 7261 7465 6463 6f6e  econcentratedcon
+  - 0101b60: 7472 6163 7473 2f7a 6170 7065 722f 7372  tracts/zapper/sr
+  - 0101b70: 632f 6f70 7469 6d61 6c5f 7377 6170 2e72  c/optimal_swap.r
+  - 0101b80: 7300 0000 5d1b 1000 2400 0000 3e00 0000  s...]...$...>...
+  - 0101b90: 1d00 0000 5d1b 1000 2400 0000 3f00 0000  ....]...$...?...
+  - 0101ba0: 1d00 0000 5d1b 1000 2400 0000 1d00 0000  ....]...$.......
+  - 0101bb0: 1b00 0000 5d1b 1000 2400 0000 1e00 0000  ....]...$.......
+  - 0101bc0: 1b00 0000 7377 6170 5f61 7373 6574 5f61  ....swap_asset_a
+  - 0101bd0: 5f61 6d6f 756e 7473 7761 705f 6173 7365  _amountswap_asse
+  - 0101be0: 745f 625f 616d 6f75 6e74 7265 7475 726e  t_b_amountreturn
+  - 0101bf0: 5f61 5f61 6d6f 756e 7472 6574 7572 6e5f  _a_amountreturn_
+  - 0101c00: 625f 616d 6f75 6e74 6974 6572 6174 696f  b_amountiteratio
+  - 0101c10: 6e73 6469 6666 6572 656e 6365 5d1b 1000  nsdifference]...
+  - 0101c20: 2400 0000 4f00 0000 1b00 0000 5d1b 1000  $...O.......]...
+  - 0101c30: 2400 0000 5000 0000 1b00 0000 6163 7469  $...P.......acti
+  - 0101c40: 6f6e 7a61 7070 6572 2f6f 7074 696d 616c  onzapper/optimal
+  - 0101c50: 5f73 7761 7000 0000 5d1b 1000 2400 0000  _swap...]...$...
+  - 0101c60: 7d00 0000 1a00 0000 5d1b 1000 2400 0000  }.......]...$...
+  - 0101c70: 7f00 0000 1a00 0000 7665 332d 7a61 7070  ........ve3-zapp
+  - 0101c80: 6572 312e 392e 3872 6f75 7465 7374 6f6b  er1.9.8routestok
+  - 0101c90: 656e 5f63 6f6e 6669 6770 7265 7669 6f75  en_configpreviou
+  - 0101ca0: 735f 636f 6e74 7261 6374 5f6e 616d 6570  s_contract_namep
+  - 0101cb0: 7265 7669 6f75 735f 636f 6e74 7261 6374  revious_contract
+  - 0101cc0: 5f76 6572 7369 6f6e 6e65 775f 636f 6e74  _versionnew_cont
+  - 0101cd0: 7261 6374 5f6e 616d 656e 6577 5f63 6f6e  ract_namenew_con
+  - 0101ce0: 7472 6163 745f 7665 7273 696f 6e00 0000  tract_version...
+  - 0101cf0: 101b 1000 131b 1000 161b 1000 191b 1000  ................
+  - 0101d00: 1c1b 1000 1f1b 1000 7665 335f 7a61 7070  ........ve3_zapp
+  - 0101d10: 6572 3a3a 7374 6174 653a 3a52 6f75 7465  er::state::Route
+  - 0101d20: 436f 6e66 6967 6377 323a 3a43 6f6e 7472  Configcw2::Contr
+  - 0101d30: 6163 7456 6572 7369 6f6e 7665 335f 7368  actVersionve3_sh
+  - 0101d40: 6172 6564 3a3a 6d73 6773 5f7a 6170 7065  ared::msgs_zappe
+  - 0101d50: 723a 3a52 6f75 7465 5265 7370 6f6e 7365  r::RouteResponse
+  - 0101d60: 4974 656d 636f 736d 7761 736d 5f73 7464  Itemcosmwasm_std
+  - 0101d70: 3a3a 7265 7375 6c74 733a 3a63 6f6e 7472  ::results::contr
+  - 0101d80: 6163 745f 7265 7375 6c74 3a3a 436f 6e74  act_result::Cont
+  - 0101d90: 7261 6374 5265 7375 6c74 3c63 6f73 6d77  ractResult<cosmw
+  - 0101da0: 6173 6d5f 7374 643a 3a72 6573 756c 7473  asm_std::results
+  - 0101db0: 3a3a 7265 7370 6f6e 7365 3a3a 5265 7370  ::response::Resp
+  - 0101dc0: 6f6e 7365 3e63 6f73 6d77 6173 6d5f 7374  onse>cosmwasm_st
+  - 0101dd0: 643a 3a71 7565 7279 3a3a 5175 6572 7952  d::query::QueryR
+  - 0101de0: 6571 7565 7374 3c63 6f73 6d77 6173 6d5f  equest<cosmwasm_
+  - 0101df0: 7374 643a 3a72 6573 756c 7473 3a3a 656d  std::results::em
+  - 0101e00: 7074 793a 3a45 6d70 7479 3e76 6533 5f73  pty::Empty>ve3_s
+  - 0101e10: 6861 7265 643a 3a6d 7367 735f 7a61 7070  hared::msgs_zapp
+  - 0101e20: 6572 3a3a 436f 6e66 6967 6377 3230 3a3a  er::Configcw20::
+  - 0101e30: 6d73 673a 3a43 7732 3045 7865 6375 7465  msg::Cw20Execute
+  - 0101e40: 4d73 6761 6c6c 6f63 3a3a 7665 633a 3a56  Msgalloc::vec::V
+  - 0101e50: 6563 3c76 6533 5f73 6861 7265 643a 3a6d  ec<ve3_shared::m
+  - 0101e60: 7367 735f 7a61 7070 6572 3a3a 526f 7574  sgs_zapper::Rout
+  - 0101e70: 6552 6573 706f 6e73 6549 7465 6d3e 636f  eResponseItem>co
+  - 0101e80: 736d 7761 736d 5f73 7464 3a3a 7265 7375  smwasm_std::resu
+  - 0101e90: 6c74 733a 3a63 6f6e 7472 6163 745f 7265  lts::contract_re
+  - 0101ea0: 7375 6c74 3a3a 436f 6e74 7261 6374 5265  sult::ContractRe
+  - 0101eb0: 7375 6c74 3c63 6f73 6d77 6173 6d5f 7374  sult<cosmwasm_st
+  - 0101ec0: 643a 3a62 696e 6172 793a 3a42 696e 6172  d::binary::Binar
+  - 0101ed0: 793e 6377 3230 3a3a 7175 6572 793a 3a43  y>cw20::query::C
+  - 0101ee0: 7732 3051 7565 7279 4d73 6776 6533 5f73  w20QueryMsgve3_s
+  - 0101ef0: 6861 7265 643a 3a6d 7367 735f 7a61 7070  hared::msgs_zapp
+  - 0101f00: 6572 3a3a 5375 7070 6f72 7473 5377 6170  er::SupportsSwap
+  - 0101f10: 5265 7370 6f6e 7365 7665 335f 7a61 7070  Responseve3_zapp
+  - 0101f20: 6572 3a3a 7374 6174 653a 3a54 6f6b 656e  er::state::Token
+  - 0101f30: 436f 6e66 6967 6377 3230 3a3a 7175 6572  Configcw20::quer
+  - 0101f40: 793a 3a42 616c 616e 6365 5265 7370 6f6e  y::BalanceRespon
+  - 0101f50: 7365 7665 335f 7368 6172 6564 3a3a 6d73  seve3_shared::ms
+  - 0101f60: 6773 5f67 6c6f 6261 6c5f 636f 6e66 6967  gs_global_config
+  - 0101f70: 3a3a 4d69 6772 6174 654d 7367 7665 335f  ::MigrateMsgve3_
+  - 0101f80: 7368 6172 6564 3a3a 6d73 6773 5f7a 6170  shared::msgs_zap
+  - 0101f90: 7065 723a 3a51 7565 7279 4d73 6763 7732  per::QueryMsgcw2
+  - 0101fa0: 303a 3a71 7565 7279 3a3a 4d69 6e74 6572  0::query::Minter
+  - 0101fb0: 5265 7370 6f6e 7365 636f 736d 7761 736d  Responsecosmwasm
+  - 0101fc0: 5f73 7464 3a3a 7479 7065 733a 3a4d 6573  _std::types::Mes
+  - 0101fd0: 7361 6765 496e 666f 636f 736d 7761 736d  sageInfocosmwasm
+  - 0101fe0: 5f73 7464 3a3a 7479 7065 733a 3a45 6e76  _std::types::Env
+  - 0101ff0: 636f 736d 7761 736d 5f73 7464 3a3a 7175  cosmwasm_std::qu
+  - 0102000: 6572 793a 3a62 616e 6b3a 3a42 616c 616e  ery::bank::Balan
+  - 0102010: 6365 5265 7370 6f6e 7365 7665 335f 7368  ceResponseve3_sh
+  - 0102020: 6172 6564 3a3a 6d73 6773 5f7a 6170 7065  ared::msgs_zappe
+  - 0102030: 723a 3a45 7865 6375 7465 4d73 6776 6533  r::ExecuteMsgve3
+  - 0102040: 5f73 6861 7265 643a 3a6d 7367 735f 7a61  _shared::msgs_za
+  - 0102050: 7070 6572 3a3a 496e 7374 616e 7469 6174  pper::Instantiat
+  - 0102060: 654d 7367 5375 624d 7367 6964 6d73 6767  eMsgSubMsgidmsgg
+  - 0102070: 6173 5f6c 696d 6974 7265 706c 795f 6f6e  as_limitreply_on
+  - 0102080: 5265 706c 794f 6e61 6c77 6179 7365 7272  ReplyOnalwayserr
+  - 0102090: 6f72 7375 6363 6573 736e 6576 6572 456d  orsuccessneverEm
+  - 01020a0: 7074 7945 7665 6e74 7479 7065 6174 7472  ptyEventtypeattr
+  - 01020b0: 6962 7574 6573 4174 7472 6962 7574 656b  ibutesAttributek
+  - 01020c0: 6579 7661 6c75 6552 6573 706f 6e73 656d  eyvalueResponsem
+  - 01020d0: 6573 7361 6765 7365 7665 6e74 7364 6174  essageseventsdat
+  - 01020e0: 616e 6174 6976 6563 7732 3000 e120 1000  anativecw20.. ..
+  - 01020f0: 0600 0000 e720 1000 0400 0000 2f72 7573  ..... ....../rus
+  - 0102100: 7463 2f39 6230 3039 3536 6535 3630 3039  tc/9b00956e56009
+  - 0102110: 6261 6232 6161 3135 6437 6266 6631 3039  bab2aa15d7bff109
+  - 0102120: 3136 3539 3965 3364 3664 362f 6c69 6272  16599e3d6d6/libr
+  - 0102130: 6172 792f 616c 6c6f 632f 7372 632f 7665  ary/alloc/src/ve
+  - 0102140: 632f 6d6f 642e 7273 fc20 1000 4c00 0000  c/mod.rs. ..L...
+  - 0102150: d608 0000 0d00 0000 4173 7365 7449 6e66  ........AssetInf
+  - 0102160: 6f42 6173 6500 0000 5b00 0000 0000 0000  oBase...[.......
+  - 0102170: 0100 0000 5c00 0000 5d00 0000 5e00 0000  ....\...]...^...
+  - 0102180: 4578 7069 7261 7469 6f6e 6174 5f68 6569  Expirationat_hei
+  - 0102190: 6768 7461 745f 7469 6d65 6e65 7665 7249  ghtat_timeneverI
+  - 01021a0: 6263 4d73 6774 7261 6e73 6665 7263 6861  bcMsgtransfercha
+  - 01021b0: 6e6e 656c 5f69 6474 6f5f 6164 6472 6573  nnel_idto_addres
+  - 01021c0: 7361 6d6f 756e 7474 696d 656f 7574 7365  samounttimeoutse
+  - 01021d0: 6e64 5f70 6163 6b65 7464 6174 6163 6c6f  nd_packetdataclo
+  - 01021e0: 7365 5f63 6861 6e6e 656c 4962 6354 696d  se_channelIbcTim
+  - 01021f0: 656f 7574 626c 6f63 6b74 696d 6573 7461  eoutblocktimesta
+  - 0102200: 6d70 4962 6354 696d 656f 7574 426c 6f63  mpIbcTimeoutBloc
+  - 0102210: 6b72 6576 6973 696f 6e68 6569 6768 7443  krevisionheightC
+  - 0102220: 6f69 6e64 656e 6f6d 2322 1000 0500 0000  oindenom#"......
+  - 0102230: c121 1000 0600 0000 5f00 0000 0c00 0000  .!......_.......
+  - 0102240: 0400 0000 6000 0000 6100 0000 0600 0000  ....`...a.......
+  - 0102250: 6120 4469 7370 6c61 7920 696d 706c 656d  a Display implem
+  - 0102260: 656e 7461 7469 6f6e 2072 6574 7572 6e65  entation returne
+  - 0102270: 6420 616e 2065 7272 6f72 2075 6e65 7870  d an error unexp
+  - 0102280: 6563 7465 646c 7900 6200 0000 0000 0000  ectedly.b.......
+  - 0102290: 0100 0000 6300 0000 2f72 7573 7463 2f39  ....c.../rustc/9
+  - 01022a0: 6230 3039 3536 6535 3630 3039 6261 6232  b00956e56009bab2
+  - 01022b0: 6161 3135 6437 6266 6631 3039 3136 3539  aa15d7bff1091659
+  - 01022c0: 3965 3364 3664 362f 6c69 6272 6172 792f  9e3d6d6/library/
+  - 01022d0: 616c 6c6f 632f 7372 632f 7374 7269 6e67  alloc/src/string
+  - 01022e0: 2e72 7300 9822 1000 4b00 0000 fa09 0000  .rs.."..K.......
+  - 01022f0: 0e00 0000 4572 726f 7261 7474 656d 7074  ....Errorattempt
+  - 0102300: 2074 6f20 6a6f 696e 2069 6e74 6f20 636f   to join into co
+  - 0102310: 6c6c 6563 7469 6f6e 2077 6974 6820 6c65  llection with le
+  - 0102320: 6e20 3e20 7573 697a 653a 3a4d 4158 6d69  n > usize::MAXmi
+  - 0102330: 6420 3e20 6c65 6e00 2e23 1000 0900 0000  d > len..#......
+  - 0102340: 2f72 7573 7463 2f39 6230 3039 3536 6535  /rustc/9b00956e5
+  - 0102350: 3630 3039 6261 6232 6161 3135 6437 6266  6009bab2aa15d7bf
+  - 0102360: 6631 3039 3136 3539 3965 3364 3664 362f  f10916599e3d6d6/
+  - 0102370: 6c69 6272 6172 792f 616c 6c6f 632f 7372  library/alloc/sr
+  - 0102380: 632f 7374 722e 7273 4023 1000 4800 0000  c/str.rs@#..H...
+  - 0102390: b200 0000 1600 0000 4023 1000 4800 0000  ........@#..H...
+  - 01023a0: 9b00 0000 0a00 0000 496e 7661 6c69 6448  ........InvalidH
+  - 01023b0: 6173 6846 6f72 6d61 7449 6e76 616c 6964  ashFormatInvalid
+  - 01023c0: 5369 676e 6174 7572 6546 6f72 6d61 7449  SignatureFormatI
+  - 01023d0: 6e76 616c 6964 5265 636f 7665 7279 5061  nvalidRecoveryPa
+  - 01023e0: 7261 6d55 6e6b 6e6f 776e 4572 7265 7272  ramUnknownErrerr
+  - 01023f0: 6f72 5f63 6f64 6500 6400 0000 0400 0000  or_code.d.......
+  - 0102400: 0400 0000 2b00 0000 636f 6e74 7261 6374  ....+...contract
+  - 0102410: 732f 7a61 7070 6572 2f73 7263 2f71 7565  s/zapper/src/que
+  - 0102420: 7279 2e72 7300 0000 0824 1000 1d00 0000  ry.rs....$......
+  - 0102430: 3800 0000 1a00 0000 5175 6572 6965 7220  8.......Querier 
+  - 0102440: 636f 6e74 7261 6374 2065 7272 6f72 3a20  contract error: 
+  - 0102450: 3824 1000 1800 0000 5175 6572 6965 7220  8$......Querier 
+  - 0102460: 7379 7374 656d 2065 7272 6f72 3a20 0000  system error: ..
+  - 0102470: 5824 1000 1600 0000 5365 7269 616c 697a  X$......Serializ
+  - 0102480: 696e 6720 5175 6572 7952 6571 7565 7374  ing QueryRequest
+  - 0102490: 3a20 0000 7824 1000 1a00 0000 6f6b 6572  : ..x$......oker
+  - 01024a0: 726f 722f 7573 722f 6c6f 6361 6c2f 6361  ror/usr/local/ca
+  - 01024b0: 7267 6f2f 7265 6769 7374 7279 2f73 7263  rgo/registry/src
+  - 01024c0: 2f69 6e64 6578 2e63 7261 7465 732e 696f  /index.crates.io
+  - 01024d0: 2d36 6631 3764 3232 6262 6131 3530 3031  -6f17d22bba15001
+  - 01024e0: 662f 6377 2d73 746f 7261 6765 2d70 6c75  f/cw-storage-plu
+  - 01024f0: 732d 312e 322e 302f 7372 632f 6b65 7973  s-1.2.0/src/keys
+  - 0102500: 2e72 7300 a324 1000 6000 0000 4900 0000  .rs..$..`...I...
+  - 0102510: 16                                       .
+ - segment[11] memory=0 size=1041 - init i32=1058080
+  - 0102520: 6174 7465 6d70 7420 746f 2073 7562 7472  attempt to subtr
+  - 0102530: 6163 7420 7769 7468 206f 7665 7266 6c6f  act with overflo
+  - 0102540: 7776 6533 5f73 6861 7265 643a 3a6d 7367  wve3_shared::msg
+  - 0102550: 735f 7a61 7070 6572 3a3a 436f 6e66 6967  s_zapper::Config
+  - 0102560: 7479 7065 3a20 3b20 6b65 793a 2000 0000  type: ; key: ...
+  - 0102570: 6025 1000 0600 0000 6625 1000 0700 0000  `%......f%......
+  - 0102580: 7665 335f 7a61 7070 6572 3a3a 7374 6174  ve3_zapper::stat
+  - 0102590: 653a 3a52 6f75 7465 436f 6e66 6967 6d69  e::RouteConfigmi
+  - 01025a0: 6e74 6572 6361 7000 9e25 1000 0600 0000  ntercap..%......
+  - 01025b0: a425 1000 0300 0000 6261 6c61 6e63 6500  .%......balance.
+  - 01025c0: b825 1000 0700 0000 7300 0000 0c00 0000  .%......s.......
+  - 01025d0: 0400 0000 7400 0000 7500 0000 0600 0000  ....t...u.......
+  - 01025e0: 6120 4469 7370 6c61 7920 696d 706c 656d  a Display implem
+  - 01025f0: 656e 7461 7469 6f6e 2072 6574 7572 6e65  entation returne
+  - 0102600: 6420 616e 2065 7272 6f72 2075 6e65 7870  d an error unexp
+  - 0102610: 6563 7465 646c 7900 7600 0000 0000 0000  ectedly.v.......
+  - 0102620: 0100 0000 7700 0000 2f72 7573 7463 2f39  ....w.../rustc/9
+  - 0102630: 6230 3039 3536 6535 3630 3039 6261 6232  b00956e56009bab2
+  - 0102640: 6161 3135 6437 6266 6631 3039 3136 3539  aa15d7bff1091659
+  - 0102650: 3965 3364 3664 362f 6c69 6272 6172 792f  9e3d6d6/library/
+  - 0102660: 616c 6c6f 632f 7372 632f 7374 7269 6e67  alloc/src/string
+  - 0102670: 2e72 7300 2826 1000 4b00 0000 fa09 0000  .rs.(&..K.......
+  - 0102680: 0e00 0000 7572 6c65 6d62 6564 6465 6473  ....urlembeddeds
+  - 0102690: 7667 706e 6743 7732 3051 7565 7279 4d73  vgpngCw20QueryMs
+  - 01026a0: 6761 6464 7265 7373 746f 6b65 6e5f 696e  gaddresstoken_in
+  - 01026b0: 666f 616c 6c6f 7761 6e63 656f 776e 6572  foallowanceowner
+  - 01026c0: 7370 656e 6465 726d 6172 6b65 7469 6e67  spendermarketing
+  - 01026d0: 5f69 6e66 6f64 6f77 6e6c 6f61 645f 6c6f  _infodownload_lo
+  - 01026e0: 676f 616c 6c5f 616c 6c6f 7761 6e63 6573  goall_allowances
+  - 01026f0: 7374 6172 745f 6166 7465 726c 696d 6974  start_afterlimit
+  - 0102700: 616c 6c5f 6163 636f 756e 7473 4d69 6e74  all_accountsMint
+  - 0102710: 6572 5265 7370 6f6e 7365 4261 6c61 6e63  erResponseBalanc
+  - 0102720: 6552 6573 706f 6e73 6545 7272 6f72 636f  eResponseErrorco
+  - 0102730: 6e74 7261 6374 732f 7a61 7070 6572 2f73  ntracts/zapper/s
+  - 0102740: 7263 2f6f 7074 696d 616c 5f73 7761 705f  rc/optimal_swap_
+  - 0102750: 7374 6162 6c65 2e72 7300 0000 2e27 1000  stable.rs....'..
+  - 0102760: 2b00 0000 1a00 0000 2b00 0000 2e27 1000  +.......+....'..
+  - 0102770: 2b00 0000 1b00 0000 2b00 0000 7377 6170  +.......+...swap
+  - 0102780: 7069 6e67 2020 6220 3d20 2061 202b 2020  ping  b =  a +  
+  - 0102790: 6220 2069 7465 7261 7469 6f6e 7300 0000  b  iterations...
+  - 01027a0: 7c27 1000 0900 0000 8527 1000 0500 0000  |'.......'......
+  - 01027b0: 8a27 1000 0500 0000 8f27 1000 0300 0000  .'.......'......
+  - 01027c0: 9227 1000 0b00 0000 2061 203d 2000 0000  .'...... a = ...
+  - 01027d0: 7c27 1000 0900 0000 c827 1000 0500 0000  |'.......'......
+  - 01027e0: 8a27 1000 0500 0000 8f27 1000 0300 0000  .'.......'......
+  - 01027f0: 9227 1000 0b00 0000 5824 1000 0000 0000  .'......X$......
+  - 0102800: 4173 7365 7274 696f 6e46 6169 6c65 643a  AssertionFailed:
+  - 0102810: 2062 616c 616e 6365 2020 736d 616c 6c65   balance  smalle
+  - 0102820: 7220 7468 616e 2065 7870 6563 7465 6420  r than expected 
+  - 0102830: 0028 1000 1900 0000 1928 1000 1700 0000  .(.......(......
+  - 0102840: 4e6f 2072 6f75 7465 2066 6f75 6e64 3a20  No route found: 
+  - 0102850: 6672 6f6d 3a20 2074 6f3a 2000 4028 1000  from:  to: .@(..
+  - 0102860: 1600 0000 5628 1000 0500 0000 4578 7065  ....V(......Expe
+  - 0102870: 6374 696e 6720 6173 7365 7473 2074 6861  cting assets tha
+  - 0102880: 7420 6172 6520 756e 6b6e 6f77 6e4e 6f20  t are unknownNo 
+  - 0102890: 736f 6c75 7469 6f6e 2066 6f75 6e64 2066  solution found f
+  - 01028a0: 6f72 206f 7074 696d 616c 2073 7761 7020  or optimal swap 
+  - 01028b0: 696e 2063 6f6e 6669 6775 7265 6420 6974  in configured it
+  - 01028c0: 6572 6174 696f 6e73 3a20 6465 706f 7369  erations: deposi
+  - 01028d0: 743a 202c 2070 6f6f 6c3a 202c 206d 7367  t: , pool: , msg
+  - 01028e0: 3a20 0000 8d28 1000 4600 0000 d328 1000  : ...(..F....(..
+  - 01028f0: 0800 0000 db28 1000 0700 0000 6f77 6e65  .....(......owne
+  - 0102900: 7270 656e 6469 6e67 5f6f 776e 6572 7065  rpending_ownerpe
+  - 0102910: 6e64 696e 675f 6578 7069 7279 fc28 1000  nding_expiry.(..
+  - 0102920: 0500 0000 0129 1000 0d00 0000 0e29 1000  .....).......)..
+  - 0102930: 0e                                       .
+ - segment[12] memory=0 size=1105 - init i32=1059136
+  - 0102940: 6174 7465 6d70 7420 746f 2061 6464 2077  attempt to add w
+  - 0102950: 6974 6820 6f76 6572 666c 6f77 496e 6465  ith overflowInde
+  - 0102960: 7820 6f75 7420 6f66 2062 6f75 6e64 7300  x out of bounds.
+  - 0102970: 5c29 1000 1300 0000 6465 6e6f 6d61 6d6f  \)......denomamo
+  - 0102980: 756e 7451 7565 7279 5265 7175 6573 7462  untQueryRequestb
+  - 0102990: 616e 6b63 7573 746f 6d73 7461 7267 6174  ankcustomstargat
+  - 01029a0: 6570 6174 6864 6174 6169 6263 7761 736d  epathdataibcwasm
+  - 01029b0: 4962 6351 7565 7279 706f 7274 5f69 646c  IbcQueryport_idl
+  - 01029c0: 6973 745f 6368 616e 6e65 6c73 6368 616e  ist_channelschan
+  - 01029d0: 6e65 6c63 6861 6e6e 656c 5f69 6442 616e  nelchannel_idBan
+  - 01029e0: 6b51 7565 7279 7375 7070 6c79 6261 6c61  kQuerysupplybala
+  - 01029f0: 6e63 6561 6464 7265 7373 616c 6c5f 6261  nceaddressall_ba
+  - 0102a00: 6c61 6e63 6573 5761 736d 5175 6572 7973  lancesWasmQuerys
+  - 0102a10: 6d61 7274 636f 6e74 7261 6374 5f61 6464  martcontract_add
+  - 0102a20: 726d 7367 7261 776b 6579 636f 6e74 7261  rmsgrawkeycontra
+  - 0102a30: 6374 5f69 6e66 6f63 6f73 6d77 6173 6d5f  ct_infocosmwasm_
+  - 0102a40: 7374 643a 3a71 7565 7279 3a3a 5175 6572  std::query::Quer
+  - 0102a50: 7952 6571 7565 7374 3c63 6f73 6d77 6173  yRequest<cosmwas
+  - 0102a60: 6d5f 7374 643a 3a72 6573 756c 7473 3a3a  m_std::results::
+  - 0102a70: 656d 7074 793a 3a45 6d70 7479 3e76 6533  empty::Empty>ve3
+  - 0102a80: 5f73 6861 7265 643a 3a6d 7367 735f 6173  _shared::msgs_as
+  - 0102a90: 7365 745f 636f 6d70 6f75 6e64 696e 673a  set_compounding:
+  - 0102aa0: 3a45 7865 6375 7465 4d73 6763 7732 303a  :ExecuteMsgcw20:
+  - 0102ab0: 3a6d 7367 3a3a 4377 3230 4578 6563 7574  :msg::Cw20Execut
+  - 0102ac0: 654d 7367 7665 335f 7368 6172 6564 3a3a  eMsgve3_shared::
+  - 0102ad0: 6d73 6773 5f7a 6170 7065 723a 3a45 7865  msgs_zapper::Exe
+  - 0102ae0: 6375 7465 4d73 6763 7732 303a 3a71 7565  cuteMsgcw20::que
+  - 0102af0: 7279 3a3a 4377 3230 5175 6572 794d 7367  ry::Cw20QueryMsg
+  - 0102b00: 7665 335f 7368 6172 6564 3a3a 6164 6170  ve3_shared::adap
+  - 0102b10: 7465 7273 3a3a 7061 6972 3a3a 5061 6972  ters::pair::Pair
+  - 0102b20: 4578 6563 7574 654d 7367 7665 335f 7368  ExecuteMsgve3_sh
+  - 0102b30: 6172 6564 3a3a 6164 6170 7465 7273 3a3a  ared::adapters::
+  - 0102b40: 7061 6972 3a3a 5061 6972 5175 6572 7957  pair::PairQueryW
+  - 0102b50: 774d 7367 7665 335f 7368 6172 6564 3a3a  wMsgve3_shared::
+  - 0102b60: 6164 6170 7465 7273 3a3a 7061 6972 3a3a  adapters::pair::
+  - 0102b70: 5061 6972 5175 6572 794d 7367 7665 335f  PairQueryMsgve3_
+  - 0102b80: 7368 6172 6564 3a3a 6164 6170 7465 7273  shared::adapters
+  - 0102b90: 3a3a 7061 6972 3a3a 5061 6972 4377 3230  ::pair::PairCw20
+  - 0102ba0: 486f 6f6b 4d73 6776 6533 5f73 6861 7265  HookMsgve3_share
+  - 0102bb0: 643a 3a6d 7367 735f 6173 7365 745f 7374  d::msgs_asset_st
+  - 0102bc0: 616b 696e 673a 3a45 7865 6375 7465 4d73  aking::ExecuteMs
+  - 0102bd0: 6776 6533 5f73 6861 7265 643a 3a6d 7367  gve3_shared::msg
+  - 0102be0: 735f 6173 7365 745f 7374 616b 696e 673a  s_asset_staking:
+  - 0102bf0: 3a43 7732 3048 6f6f 6b4d 7367 7665 335f  :Cw20HookMsgve3_
+  - 0102c00: 7368 6172 6564 3a3a 6d73 6773 5f61 7373  shared::msgs_ass
+  - 0102c10: 6574 5f63 6f6d 706f 756e 6469 6e67 3a3a  et_compounding::
+  - 0102c20: 4377 3230 486f 6f6b 4d73 6763 7732 303a  Cw20HookMsgcw20:
+  - 0102c30: 3a71 7565 7279 3a3a 4261 6c61 6e63 6552  :query::BalanceR
+  - 0102c40: 6573 706f 6e73 6576 6533 5f73 6861 7265  esponseve3_share
+  - 0102c50: 643a 3a61 6461 7074 6572 733a 3a70 6169  d::adapters::pai
+  - 0102c60: 723a 3a53 696d 756c 6174 696f 6e52 6573  r::SimulationRes
+  - 0102c70: 706f 6e73 6576 6533 5f73 6861 7265 643a  ponseve3_shared:
+  - 0102c80: 3a61 6461 7074 6572 733a 3a70 6169 723a  :adapters::pair:
+  - 0102c90: 3a50 6169 7249 6e66 6f41 7374 726f 706f  :PairInfoAstropo
+  - 0102ca0: 7274 636f 736d 7761 736d 5f73 7464 3a3a  rtcosmwasm_std::
+  - 0102cb0: 7175 6572 793a 3a62 616e 6b3a 3a42 616c  query::bank::Bal
+  - 0102cc0: 616e 6365 5265 7370 6f6e 7365 7665 335f  anceResponseve3_
+  - 0102cd0: 7368 6172 6564 3a3a 6164 6170 7465 7273  shared::adapters
+  - 0102ce0: 3a3a 7061 6972 3a3a 5061 6972 496e 666f  ::pair::PairInfo
+  - 0102cf0: 5777 6377 5f6f 776e 6162 6c65 3a3a 4f77  Wwcw_ownable::Ow
+  - 0102d00: 6e65 7273 6869 703c 636f 736d 7761 736d  nership<cosmwasm
+  - 0102d10: 5f73 7464 3a3a 6164 6472 6573 7365 733a  _std::addresses:
+  - 0102d20: 3a41 6464 723e 5175 6572 6965 7220 636f  :Addr>Querier co
+  - 0102d30: 6e74 7261 6374 2065 7272 6f72 3a20 0000  ntract error: ..
+  - 0102d40: 262d 1000 1800 0000 5175 6572 6965 7220  &-......Querier 
+  - 0102d50: 7379 7374 656d 2065 7272 6f72 3a20 0000  system error: ..
+  - 0102d60: 482d 1000 1600 0000 5365 7269 616c 697a  H-......Serializ
+  - 0102d70: 696e 6720 5175 6572 7952 6571 7565 7374  ing QueryRequest
+  - 0102d80: 3a20 0000 682d 1000 1a00 0000 456d 7074  : ..h-......Empt
+  - 0102d90: 79                                       y
+ - segment[13] memory=0 size=1505 - init i32=1060256
+  - 0102da0: 6174 7465 6d70 7420 746f 2073 7562 7472  attempt to subtr
+  - 0102db0: 6163 7420 7769 7468 206f 7665 7266 6c6f  act with overflo
+  - 0102dc0: 7700 0000 ec29 1000 0700 0000 696e 666f  w....)......info
+  - 0102dd0: 6174 5f68 6569 6768 7461 745f 7469 6d65  at_heightat_time
+  - 0102de0: 6e65 7665 7200 0000 d02d 1000 0900 0000  never....-......
+  - 0102df0: d92d 1000 0700 0000 e02d 1000 0500 0000  .-.......-......
+  - 0102e00: 6e61 7469 7665 6377 3230 0000 8200 0000  nativecw20......
+  - 0102e10: 0c00 0000 0400 0000 8300 0000 8400 0000  ................
+  - 0102e20: 8500 0000 6120 4469 7370 6c61 7920 696d  ....a Display im
+  - 0102e30: 706c 656d 656e 7461 7469 6f6e 2072 6574  plementation ret
+  - 0102e40: 7572 6e65 6420 616e 2065 7272 6f72 2075  urned an error u
+  - 0102e50: 6e65 7870 6563 7465 646c 7900 8600 0000  nexpectedly.....
+  - 0102e60: 0000 0000 0100 0000 8700 0000 2f72 7573  ............/rus
+  - 0102e70: 7463 2f39 6230 3039 3536 6535 3630 3039  tc/9b00956e56009
+  - 0102e80: 6261 6232 6161 3135 6437 6266 6631 3039  bab2aa15d7bff109
+  - 0102e90: 3136 3539 3965 3364 3664 362f 6c69 6272  16599e3d6d6/libr
+  - 0102ea0: 6172 792f 616c 6c6f 632f 7372 632f 7374  ary/alloc/src/st
+  - 0102eb0: 7269 6e67 2e72 7300 6c2e 1000 4b00 0000  ring.rs.l...K...
+  - 0102ec0: fa09 0000 0e00 0000 2f72 7573 7463 2f39  ......../rustc/9
+  - 0102ed0: 6230 3039 3536 6535 3630 3039 6261 6232  b00956e56009bab2
+  - 0102ee0: 6161 3135 6437 6266 6631 3039 3136 3539  aa15d7bff1091659
+  - 0102ef0: 3965 3364 3664 362f 6c69 6272 6172 792f  9e3d6d6/library/
+  - 0102f00: 636f 7265 2f73 7263 2f73 6c69 6365 2f73  core/src/slice/s
+  - 0102f10: 6f72 742e 7273 0000 c82e 1000 4e00 0000  ort.rs......N...
+  - 0102f20: 3b04 0000 0e00 0000 c82e 1000 4e00 0000  ;...........N...
+  - 0102f30: 4804 0000 1c00 0000 c82e 1000 4e00 0000  H...........N...
+  - 0102f40: 4904 0000 1d00 0000 c82e 1000 4e00 0000  I...........N...
+  - 0102f50: 4a04 0000 2500 0000 c82e 1000 4e00 0000  J...%.......N...
+  - 0102f60: 8e04 0000 4000 0000 c82e 1000 4e00 0000  ....@.......N...
+  - 0102f70: b404 0000 4e00 0000 c82e 1000 4e00 0000  ....N.......N...
+  - 0102f80: c204 0000 5600 0000 6173 7365 7274 696f  ....V...assertio
+  - 0102f90: 6e20 6661 696c 6564 3a20 656e 6420 3e3d  n failed: end >=
+  - 0102fa0: 2073 7461 7274 2026 2620 656e 6420 3c3d   start && end <=
+  - 0102fb0: 206c 656e c82e 1000 4e00 0000 2d05 0000   len....N...-...
+  - 0102fc0: 0500 0000 6173 7365 7274 696f 6e20 6661  ....assertion fa
+  - 0102fd0: 696c 6564 3a20 6f66 6673 6574 2021 3d20  iled: offset != 
+  - 0102fe0: 3020 2626 206f 6666 7365 7420 3c3d 206c  0 && offset <= l
+  - 0102ff0: 656e 0000 c82e 1000 4e00 0000 9b00 0000  en......N.......
+  - 0103000: 0500 0000 4377 3230 4578 6563 7574 654d  ....Cw20ExecuteM
+  - 0103010: 7367 7472 616e 7366 6572 7265 6369 7069  sgtransferrecipi
+  - 0103020: 656e 7462 7572 6e73 656e 6463 6f6e 7472  entburnsendcontr
+  - 0103030: 6163 7469 6e63 7265 6173 655f 616c 6c6f  actincrease_allo
+  - 0103040: 7761 6e63 6573 7065 6e64 6572 6578 7069  wancespenderexpi
+  - 0103050: 7265 7364 6563 7265 6173 655f 616c 6c6f  resdecrease_allo
+  - 0103060: 7761 6e63 6574 7261 6e73 6665 725f 6672  wancetransfer_fr
+  - 0103070: 6f6d 7365 6e64 5f66 726f 6d62 7572 6e5f  omsend_fromburn_
+  - 0103080: 6672 6f6d 6d69 6e74 7570 6461 7465 5f6d  frommintupdate_m
+  - 0103090: 696e 7465 726e 6577 5f6d 696e 7465 7275  internew_minteru
+  - 01030a0: 7064 6174 655f 6d61 726b 6574 696e 6770  pdate_marketingp
+  - 01030b0: 726f 6a65 6374 6465 7363 7269 7074 696f  rojectdescriptio
+  - 01030c0: 6e6d 6172 6b65 7469 6e67 7570 6c6f 6164  nmarketingupload
+  - 01030d0: 5f6c 6f67 6f75 726c 656d 6265 6464 6564  _logourlembedded
+  - 01030e0: 7376 6770 6e67 4377 3230 5175 6572 794d  svgpngCw20QueryM
+  - 01030f0: 7367 746f 6b65 6e5f 696e 666f 616c 6c6f  sgtoken_infoallo
+  - 0103100: 7761 6e63 656d 696e 7465 726d 6172 6b65  wancemintermarke
+  - 0103110: 7469 6e67 5f69 6e66 6f64 6f77 6e6c 6f61  ting_infodownloa
+  - 0103120: 645f 6c6f 676f 616c 6c5f 616c 6c6f 7761  d_logoall_allowa
+  - 0103130: 6e63 6573 7374 6172 745f 6166 7465 726c  ncesstart_afterl
+  - 0103140: 696d 6974 616c 6c5f 6163 636f 756e 7473  imitall_accounts
+  - 0103150: 4377 3230 5265 6365 6976 654d 7367 7365  Cw20ReceiveMsgse
+  - 0103160: 6e64 6572 4572 726f 7229 6d69 7373 696e  nderError)missin
+  - 0103170: 6720 6669 656c 6420 6060 0000 6a31 1000  g field ``..j1..
+  - 0103180: 0f00 0000 7931 1000 0100 0000 756e 6b6e  ....y1......unkn
+  - 0103190: 6f77 6e20 6669 656c 6420 6060 2c20 7468  own field ``, th
+  - 01031a0: 6572 6520 6172 6520 6e6f 2066 6965 6c64  ere are no field
+  - 01031b0: 7300 0000 8c31 1000 0f00 0000 9b31 1000  s....1.......1..
+  - 01031c0: 1600 0000 602c 2065 7870 6563 7465 6420  ....`, expected 
+  - 01031d0: 8c31 1000 0f00 0000 c431 1000 0c00 0000  .1.......1......
+  - 01031e0: 696e 7661 6c69 6420 6c65 6e67 7468 202c  invalid length ,
+  - 01031f0: 2065 7870 6563 7465 6420 0000 e031 1000   expected ...1..
+  - 0103200: 0f00 0000 ef31 1000 0b00 0000 6475 706c  .....1......dupl
+  - 0103210: 6963 6174 6520 6669 656c 6420 6000 0000  icate field `...
+  - 0103220: 0c32 1000 1100 0000 7931 1000 0100 0000  .2......y1......
+  - 0103230: 756e 6b6e 6f77 6e20 7661 7269 616e 7420  unknown variant 
+  - 0103240: 6000 0000 3032 1000 1100 0000 c431 1000  `...02.......1..
+  - 0103250: 0c00 0000 696e 7661 6c69 6420 5569 6e74  ....invalid Uint
+  - 0103260: 3634 2027 2720 2d20 5432 1000 1000 0000  64 '' - T2......
+  - 0103270: 6432 1000 0400 0000 696e 7661 6c69 6420  d2......invalid 
+  - 0103280: 5569 6e74 3132 3820 2700 0000 7832 1000  Uint128 '...x2..
+  - 0103290: 1100 0000 6432 1000 0400 0000 2f75 7372  ....d2....../usr
+  - 01032a0: 2f6c 6f63 616c 2f63 6172 676f 2f72 6567  /local/cargo/reg
+  - 01032b0: 6973 7472 792f 7372 632f 696e 6465 782e  istry/src/index.
+  - 01032c0: 6372 6174 6573 2e69 6f2d 3666 3137 6432  crates.io-6f17d2
+  - 01032d0: 3262 6261 3135 3030 3166 2f73 6572 6465  2bba15001f/serde
+  - 01032e0: 2d6a 736f 6e2d 7761 736d 2d30 2e35 2e32  -json-wasm-0.5.2
+  - 01032f0: 2f73 7263 2f64 652f 6d6f 642e 7273 0000  /src/de/mod.rs..
+  - 0103300: 9c32 1000 6200 0000 5c02 0000 0d00 0000  .2..b...\.......
+  - 0103310: 9c32 1000 6200 0000 3402 0000 1100 0000  .2..b...4.......
+  - 0103320: 9c32 1000 6200 0000 8402 0000 1100 0000  .2..b...........
+  - 0103330: 756c 6c41 7373 6574 4261 7365 4578 7069  ullAssetBaseExpi
+  - 0103340: 7261 7469 6f6e 616e 2061 7272 6179 206f  rationan array o
+  - 0103350: 6620 6c65 6e67 7468 2032 0000 8600 0000  f length 2......
+  - 0103360: 0000 0000 0100 0000 8800 0000 6f77 6e65  ............owne
+  - 0103370: 7273 6869 7076 6972 7475 616c 0000 0000  rshipvirtual....
+  - 0103380: 02                                       .
+ - segment[14] memory=0 size=85 - init i32=1061808
+  - 01033b0: 6973 7375 6520 7769 7468 2077 7720 7369  issue with ww si
+  - 01033c0: 6d75 6c61 7469 6f6e 2020 2d3e 2000 0000  mulation  -> ...
+  - 01033d0: b033 1000 1900 0000 c933 1000 0400 0000  .3.......3......
+  - 01033e0: 6973 7375 6520 7769 7468 2073 696d 756c  issue with simul
+  - 01033f0: 6174 696f 6e20 0000 e033 1000 1600 0000  ation ...3......
+  - 0103400: c933 1000 04                             .3...
+ - segment[15] memory=0 size=1 - init i32=1061920
+  - 0103420: 03                                       .
+ - segment[16] memory=0 size=3481 - init i32=1061992
+  - 0103468: 6f6e 6c79 2063 7732 3063 6c61 696d 5f72  only cw20claim_r
+  - 0103478: 6577 6172 6473 7265 6365 6976 6545 7865  ewardsreceiveExe
+  - 0103488: 6375 7465 4d73 6772 6563 6569 7665 724f  cuteMsgreceiverO
+  - 0103498: 6c64 4173 7365 7449 6e66 6f74 6f6b 656e  ldAssetInfotoken
+  - 01034a8: 6e61 7469 7665 5f74 6f6b 656e a334 1000  native_token.4..
+  - 01034b8: 0500 0000 a834 1000 0c00 0000 142a 1000  .....4.......*..
+  - 01034c8: 0d00 0000 7829 1000 0500 0000 4f6c 6441  ....x)......OldA
+  - 01034d8: 7373 6574 6173 7365 745f 696e 666f 736c  ssetasset_infosl
+  - 01034e8: 6971 7569 6469 7479 5f74 6f6b 656e 7061  iquidity_tokenpa
+  - 01034f8: 6972 5f74 7970 6500 dc34 1000 0b00 0000  ir_type..4......
+  - 0103508: 142a 1000 0d00 0000 e734 1000 0f00 0000  .*.......4......
+  - 0103518: f634 1000 0900 0000 5061 6972 496e 666f  .4......PairInfo
+  - 0103528: 5061 6972 5479 7065 7879 6b73 7461 626c  PairTypexykstabl
+  - 0103538: 6573 7461 626c 655f 7768 6974 655f 7768  estable_white_wh
+  - 0103548: 616c 6578 796b 5f77 6869 7465 5f77 6861  alexyk_white_wha
+  - 0103558: 6c65 0000 3035 1000 0300 0000 3335 1000  le..05......35..
+  - 0103568: 0600 0000 9329 1000 0600 0000 3935 1000  .....)......95..
+  - 0103578: 1200 0000 4b35 1000 0f00 0000 5061 6972  ....K5......Pair
+  - 0103588: 4578 6563 7574 654d 7367 7377 6170 6f66  ExecuteMsgswapof
+  - 0103598: 6665 725f 6173 7365 7462 656c 6965 665f  fer_assetbelief_
+  - 01035a8: 7072 6963 656d 6178 5f73 7072 6561 6474  pricemax_spreadt
+  - 01035b8: 6f70 726f 7669 6465 5f6c 6971 7569 6469  oprovide_liquidi
+  - 01035c8: 7479 6173 7365 7473 736c 6970 7061 6765  tyassetsslippage
+  - 01035d8: 5f74 6f6c 6572 616e 6365 7769 7468 6472  _tolerancewithdr
+  - 01035e8: 6177 5f6c 6971 7569 6469 7479 6173 7365  aw_liquidityasse
+  - 01035f8: 745f 6465 6369 6d61 6c73 0000 dc34 1000  t_decimals...4..
+  - 0103608: 0b00 0000 142a 1000 0d00 0000 e734 1000  .....*.......4..
+  - 0103618: 0f00 0000 f435 1000 0e00 0000 f634 1000  .....5.......4..
+  - 0103628: 0900 0000 7374 6162 6c65 5f73 7761 7063  ....stable_swapc
+  - 0103638: 6f6e 7374 616e 745f 7072 6f64 7563 7400  onstant_product.
+  - 0103648: 2c36 1000 0b00 0000 3736 1000 1000 0000  ,6......76......
+  - 0103658: 616d 7000 5836 1000 0300 0000 5061 6972  amp.X6......Pair
+  - 0103668: 4377 3230 486f 6f6b 4d73 6750 6169 7251  Cw20HookMsgPairQ
+  - 0103678: 7565 7279 4d73 6770 6169 7273 696d 756c  ueryMsgpairsimul
+  - 0103688: 6174 696f 6e61 736b 5f61 7373 6574 5f69  ationask_asset_i
+  - 0103698: 6e66 6f50 6169 7251 7565 7279 5777 4d73  nfoPairQueryWwMs
+  - 01036a8: 6772 6574 7572 6e5f 616d 6f75 6e74 7370  greturn_amountsp
+  - 01036b8: 7265 6164 5f61 6d6f 756e 7463 6f6d 6d69  read_amountcommi
+  - 01036c8: 7373 696f 6e5f 616d 6f75 6e74 7377 6170  ssion_amountswap
+  - 01036d8: 5f66 6565 5f61 6d6f 756e 7470 726f 746f  _fee_amountproto
+  - 01036e8: 636f 6c5f 6665 655f 616d 6f75 6e74 6275  col_fee_amountbu
+  - 01036f8: 726e 5f66 6565 5f61 6d6f 756e 7400 0000  rn_fee_amount...
+  - 0103708: 5c29 1000 0000 0000 556e 6175 7468 6f72  \)......Unauthor
+  - 0103718: 697a 6564 556e 6175 7468 6f72 697a 6564  izedUnauthorized
+  - 0103728: 206d 6973 7369 6e67 2072 6967 6874 3a20   missing right: 
+  - 0103738: 282c 2000 1c37 1000 1d00 0000 3937 1000  (, ..7......97..
+  - 0103748: 0200 0000 6931 1000 0100 0000 4361 6c6c  ....i1......Call
+  - 0103758: 6261 636b 7320 6361 6e20 6f6e 6c79 2062  backs can only b
+  - 0103768: 6520 696e 766f 6b65 6420 6279 2074 6865  e invoked by the
+  - 0103778: 2063 6f6e 7472 6163 7420 6974 7365 6c66   contract itself
+  - 0103788: 4e6f 7420 616c 6c6f 7765 6420 746f 2073  Not allowed to s
+  - 0103798: 656e 6420 6675 6e64 7320 7769 7468 2074  end funds with t
+  - 01037a8: 6865 2065 7865 6375 7469 6f6e 2e4e 6f74  he execution.Not
+  - 01037b8: 2066 6f75 6e64 3a20 b537 1000 0b00 0000   found: .7......
+  - 01037c8: 4e6f 7420 7375 7070 6f72 7465 643a 2000  Not supported: .
+  - 01037d8: c837 1000 0f00 0000 4e6f 7420 7375 7070  .7......Not supp
+  - 01037e8: 6f72 7465 643a 2041 7373 6574 2049 6e66  orted: Asset Inf
+  - 01037f8: 6f49 6e73 7566 6669 6369 656e 7420 6261  oInsufficient ba
+  - 0103808: 6c61 6e63 653a 2000 f937 1000 1600 0000  lance: ..7......
+  - 0103818: 5772 6f6e 6720 6465 706f 7369 743a 2000  Wrong deposit: .
+  - 0103828: 1838 1000 0f00 0000 436f 6e74 7261 6374  .8......Contract
+  - 0103838: 5f6e 616d 6520 646f 6573 206e 6f74 206d  _name does not m
+  - 0103848: 6174 6368 3a20 7072 6576 3a20 2c20 6e65  atch: prev: , ne
+  - 0103858: 773a 2000 3038 1000 2400 0000 5438 1000  w: .08..$...T8..
+  - 0103868: 0700 0000 2c20 636f 6e74 6169 6e69 6e67  ...., containing
+  - 0103878: 3a20 0000 5c29 1000 0000 0000 6c38 1000  : ..\)......l8..
+  - 0103888: 0e00 0000 6761 7567 6543 7732 3048 6f6f  ....gaugeCw20Hoo
+  - 0103898: 6b4d 7367 7374 616b 6575 6e73 7461 6b65  kMsgstakeunstake
+  - 01038a8: 7570 6461 7465 5f63 6f6e 6669 6763 616c  update_configcal
+  - 01038b8: 6c62 6163 6b43 616c 6c62 6163 6b4d 7367  lbackCallbackMsg
+  - 01038c8: 636f 6e66 6967 6173 7365 7464 6973 7472  configassetdistr
+  - 01038d8: 6962 7574 696f 6e74 6f74 616c 5f76 7041  ibutiontotal_vpA
+  - 01038e8: 7373 6574 4469 7374 7269 6275 7469 6f6e  ssetDistribution
+  - 01038f8: 7965 6172 6c79 5f74 616b 655f 7261 7465  yearly_take_rate
+  - 0103908: 7374 616b 655f 636f 6e66 6967 4173 7365  stake_configAsse
+  - 0103918: 7443 6f6e 6669 6741 7373 6574 496e 666f  tConfigAssetInfo
+  - 0103928: 5769 7468 436f 6e66 6967 7570 6461 7465  WithConfigupdate
+  - 0103938: 5f72 6577 6172 6473 696e 6974 6961 6c5f  _rewardsinitial_
+  - 0103948: 6261 6c61 6e63 6574 7261 636b 5f62 7269  balancetrack_bri
+  - 0103958: 6265 7366 6f72 5f61 7373 6574 696e 6974  besfor_assetinit
+  - 0103968: 6961 6c5f 6261 6c61 6e63 6573 6469 7374  ial_balancesdist
+  - 0103978: 7269 6275 7465 5f62 7269 6265 7364 6973  ribute_bribesdis
+  - 0103988: 7472 6962 7574 655f 7461 6b65 7461 6b65  tribute_taketake
+  - 0103998: 5f61 7373 6574 636c 6169 6d5f 7265 7761  _assetclaim_rewa
+  - 01039a8: 7264 7768 6974 656c 6973 745f 6173 7365  rdwhitelist_asse
+  - 01039b8: 7473 7265 6d6f 7665 5f61 7373 6574 7375  tsremove_assetsu
+  - 01039c8: 7064 6174 655f 6173 7365 745f 636f 6e66  pdate_asset_conf
+  - 01039d8: 6967 7365 745f 6173 7365 745f 7265 7761  igset_asset_rewa
+  - 01039e8: 7264 5f64 6973 7472 6962 7574 696f 6e64  rd_distributiond
+  - 01039f8: 6973 7472 6962 7574 655f 7461 6b65 5f72  istribute_take_r
+  - 0103a08: 6174 6575 7064 6174 6569 6e74 6f6d 696e  ateupdateintomin
+  - 0103a18: 5f72 6563 6569 7665 6474 6f6b 656e 7364  _receivedtokensd
+  - 0103a28: 6566 6175 6c74 6372 6561 7465 5f6c 7073  efaultcreate_lps
+  - 0103a38: 7461 6765 706f 7374 5f61 6374 696f 6e77  tagepost_actionw
+  - 0103a48: 6974 6864 7261 775f 6c70 7a61 7069 6e73  ithdraw_lpzapins
+  - 0103a58: 6572 745f 726f 7574 6573 6465 6c65 7465  ert_routesdelete
+  - 0103a68: 5f72 6f75 7465 7375 7064 6174 655f 6365  _routesupdate_ce
+  - 0103a78: 6e74 6572 7372 6567 6973 7465 725f 7369  ntersregister_si
+  - 0103a88: 6e67 6c65 5f64 6972 6563 7469 6f6e 526f  ngle_directionRo
+  - 0103a98: 7574 6549 6e69 7472 6f75 7465 7352 6f75  uteInitroutesRou
+  - 0103aa8: 7465 4465 6c65 7465 6672 6f6d 6f70 7469  teDeletefromopti
+  - 0103ab8: 6d61 6c5f 7377 6170 7061 6972 5f69 6e66  mal_swappair_inf
+  - 0103ac8: 6f73 7761 705f 7374 6167 6561 7373 6572  oswap_stageasser
+  - 0103ad8: 745f 7265 6365 6976 6564 6173 7365 745f  t_receivedasset_
+  - 0103ae8: 7374 616b 696e 676c 6971 7569 645f 7374  stakingliquid_st
+  - 0103af8: 616b 6563 6f6d 706f 756e 6465 7273 656e  akecompoundersen
+  - 0103b08: 645f 7265 7375 6c74 7365 6e64 5f72 6573  d_resultsend_res
+  - 0103b18: 756c 7473 6578 6563 7574 655f 7265 7375  ultsexecute_resu
+  - 0103b28: 6c74 506f 7374 4163 7469 6f6e 4372 6561  ltPostActionCrea
+  - 0103b38: 7465 506f 7374 4163 7469 6f6e 5769 7468  tePostActionWith
+  - 0103b48: 6472 6177 7377 6170 5f74 6f53 7461 6765  drawswap_toStage
+  - 0103b58: 7374 6167 655f 7479 7065 5374 6167 6554  stage_typeStageT
+  - 0103b68: 7970 6577 6869 7465 5f77 6861 6c65 6173  ypewhite_whaleas
+  - 0103b78: 7472 6f70 6f72 7453 7461 6b65 436f 6e66  troportStakeConf
+  - 0103b88: 6967 7265 7761 7264 5f69 6e66 6f73 7665  igreward_infosve
+  - 0103b98: 3300 0000 9c3b 1000 0000 0000 436f 6e74  3....;......Cont
+  - 0103ba8: 7261 6374 206f 776e 6572 7368 6970 2068  ract ownership h
+  - 0103bb8: 6173 2062 6565 6e20 7265 6e6f 756e 6365  as been renounce
+  - 0103bc8: 6443 616c 6c65 7220 6973 206e 6f74 2074  dCaller is not t
+  - 0103bd8: 6865 2063 6f6e 7472 6163 7427 7320 6375  he contract's cu
+  - 0103be8: 7272 656e 7420 6f77 6e65 7243 616c 6c65  rrent ownerCalle
+  - 0103bf8: 7220 6973 206e 6f74 2074 6865 2063 6f6e  r is not the con
+  - 0103c08: 7472 6163 7427 7320 7065 6e64 696e 6720  tract's pending 
+  - 0103c18: 6f77 6e65 7254 6865 7265 2069 736e 2774  ownerThere isn't
+  - 0103c28: 2061 2070 656e 6469 6e67 206f 776e 6572   a pending owner
+  - 0103c38: 7368 6970 2074 7261 6e73 6665 7241 2070  ship transferA p
+  - 0103c48: 656e 6469 6e67 206f 776e 6572 7368 6970  ending ownership
+  - 0103c58: 2074 7261 6e73 6665 7220 6578 6973 7473   transfer exists
+  - 0103c68: 2062 7574 2069 7420 6861 7320 6578 7069   but it has expi
+  - 0103c78: 7265 647c 6e61 7469 7665 3a00 7c3c 1000  red|native:.|<..
+  - 0103c88: 0700 0000 6377 3230 3a00 0000 8c3c 1000  ....cw20:....<..
+  - 0103c98: 0500 0000 7374 6420 6572 726f 7220 656e  ....std error en
+  - 0103ca8: 636f 756e 7465 7265 6420 7768 696c 6520  countered while 
+  - 0103cb8: 6861 6e64 6c69 6e67 2061 7373 6574 733a  handling assets:
+  - 0103cc8: 2000 0000 9c3c 1000 2d00 0000 6f76 6572   ....<..-...over
+  - 0103cd8: 666c 6f77 2065 7272 6f72 2065 6e63 6f75  flow error encou
+  - 0103ce8: 6e74 6572 6564 2077 6869 6c65 2068 616e  ntered while han
+  - 0103cf8: 646c 696e 6720 6173 7365 7473 3a20 0000  dling assets: ..
+  - 0103d08: d43c 1000 3200 0000 696e 7661 6c69 6420  .<..2...invalid 
+  - 0103d18: 6173 7365 7420 7479 7065 2060 603b 206d  asset type ``; m
+  - 0103d28: 7573 7420 6265 2065 6974 6865 7220 606e  ust be either `n
+  - 0103d38: 6174 6976 6560 206f 7220 6063 7732 3060  ative` or `cw20`
+  - 0103d48: 103d 1000 1400 0000 243d 1000 2400 0000  .=......$=..$...
+  - 0103d58: 696e 7661 6c69 6420 6173 7365 7420 696e  invalid asset in
+  - 0103d68: 666f 2060 603b 206d 7573 7420 6265 2069  fo ``; must be i
+  - 0103d78: 6e20 7468 6520 666f 726d 6174 2060 6000  n the format ``.
+  - 0103d88: 583d 1000 1400 0000 6c3d 1000 1a00 0000  X=......l=......
+  - 0103d98: 863d 1000 0100 0000 696e 7661 6c69 6420  .=......invalid 
+  - 0103da8: 6173 7365 7420 6060 3b20 6d75 7374 2062  asset ``; must b
+  - 0103db8: 6520 696e 2074 6865 2066 6f72 6d61 7420  e in the format 
+  - 0103dc8: 606e 6174 6976 653a 7b64 656e 6f6d 7d3a  `native:{denom}:
+  - 0103dd8: 7b61 6d6f 756e 747d 6020 6f72 2060 6377  {amount}` or `cw
+  - 0103de8: 3230 3a7b 636f 6e74 7261 6374 5f61 6464  20:{contract_add
+  - 0103df8: 727d 3a7b 616d 6f75 6e74 7d60 a03d 1000  r}:{amount}`.=..
+  - 0103e08: 0f00 0000 af3d 1000 5500 0000 696e 7661  .....=..U...inva
+  - 0103e18: 6c69 6420 6173 7365 7420 616d 6f75 6e74  lid asset amount
+  - 0103e28: 2060 603b 206d 7573 7420 6265 2061 6e20   ``; must be an 
+  - 0103e38: 3132 382d 6269 7420 756e 7369 676e 6564  128-bit unsigned
+  - 0103e48: 2069 6e74 6567 6572 143e 1000 1600 0000   integer.>......
+  - 0103e58: 2a3e 1000 2600 0000 6661 696c 6564 2074  *>..&...failed t
+  - 0103e68: 6f20 7061 7273 6520 7364 6b20 636f 696e  o parse sdk coin
+  - 0103e78: 2073 7472 696e 6720 6000 0000 603e 1000   string `...`>..
+  - 0103e88: 2100 0000 863d 1000 0100 0000 6465 6e6f  !....=......deno
+  - 0103e98: 6d20 6060 2069 7320 6e6f 7420 696e 2074  m `` is not in t
+  - 0103ea8: 6865 2077 6869 7465 6c69 7374 3b20 6d75  he whitelist; mu
+  - 0103eb8: 7374 2062 6520 6000 943e 1000 0700 0000  st be `..>......
+  - 0103ec8: 9b3e 1000 2400 0000 863d 1000 0100 0000  .>..$....=......
+  - 0103ed8: 6173 7365 7420 6060 2069 7320 6e6f 7420  asset `` is not 
+  - 0103ee8: 666f 756e 6420 696e 2061 7373 6574 206c  found in asset l
+  - 0103ef8: 6973 7400 d83e 1000 0700 0000 df3e 1000  ist..>.......>..
+  - 0103f08: 1c00 0000 6e61 7469 7665 2063 6f69 6e73  ....native coins
+  - 0103f18: 2064 6f20 6e6f 7420 6861 7665 2074 6865   do not have the
+  - 0103f28: 2060 6020 6d65 7468 6f64 0000 0c3f 1000   `` method...?..
+  - 0103f38: 1e00 0000 2a3f 1000 0800 0000 6361 6e6e  ....*?......cann
+  - 0103f48: 6f74 2063 6173 7420 6173 7365 7420 2074  ot cast asset  t
+  - 0103f58: 6f20 636f 736d 7761 736d 5f73 7464 3a3a  o cosmwasm_std::
+  - 0103f68: 436f 696e 443f 1000 1200 0000 563f 1000  CoinD?......V?..
+  - 0103f78: 1600 0000 6174 7465 6d70 7420 746f 206a  ....attempt to j
+  - 0103f88: 6f69 6e20 696e 746f 2063 6f6c 6c65 6374  oin into collect
+  - 0103f98: 696f 6e20 7769 7468 206c 656e 203e 2075  ion with len > u
+  - 0103fa8: 7369 7a65 3a3a 4d41 586d 6964 203e 206c  size::MAXmid > l
+  - 0103fb8: 656e 0000 b13f 1000 0900 0000 2f72 7573  en...?....../rus
+  - 0103fc8: 7463 2f39 6230 3039 3536 6535 3630 3039  tc/9b00956e56009
+  - 0103fd8: 6261 6232 6161 3135 6437 6266 6631 3039  bab2aa15d7bff109
+  - 0103fe8: 3136 3539 3965 3364 3664 362f 6c69 6272  16599e3d6d6/libr
+  - 0103ff8: 6172 792f 616c 6c6f 632f 7372 632f 7374  ary/alloc/src/st
+  - 0104008: 722e 7273 c43f 1000 4800 0000 b200 0000  r.rs.?..H.......
+  - 0104018: 1600 0000 c43f 1000 4800 0000 9b00 0000  .....?..H.......
+  - 0104028: 0a00 0000 3a00 0000 2c40 1000 0000 0000  ....:...,@......
+  - 0104038: 2c40 1000 0100 0000 636f 6e74 7261 6374  ,@......contract
+  - 0104048: 5f69 6e66 6f00 0000 4040 1000 0d00 0000  _info...@@......
+  - 0104058: 636f 6e74 7261 6374 7665 7273 696f 6e00  contractversion.
+  - 0104068: 5840 1000 0800 0000 6040 1000 0700 0000  X@......`@......
+  - 0104078: 8f00 0000 0c00 0000 0400 0000 9000 0000  ................
+  - 0104088: 9100 0000 9200 0000 6120 4469 7370 6c61  ........a Displa
+  - 0104098: 7920 696d 706c 656d 656e 7461 7469 6f6e  y implementation
+  - 01040a8: 2072 6574 7572 6e65 6420 616e 2065 7272   returned an err
+  - 01040b8: 6f72 2075 6e65 7870 6563 7465 646c 7900  or unexpectedly.
+  - 01040c8: 9300 0000 0000 0000 0100 0000 9400 0000  ................
+  - 01040d8: 2f72 7573 7463 2f39 6230 3039 3536 6535  /rustc/9b00956e5
+  - 01040e8: 3630 3039 6261 6232 6161 3135 6437 6266  6009bab2aa15d7bf
+  - 01040f8: 6631 3039 3136 3539 3965 3364 3664 362f  f10916599e3d6d6/
+  - 0104108: 6c69 6272 6172 792f 616c 6c6f 632f 7372  library/alloc/sr
+  - 0104118: 632f 7374 7269 6e67 2e72 7300 d840 1000  c/string.rs..@..
+  - 0104128: 4b00 0000 fa09 0000 0e00 0000 4572 726f  K...........Erro
+  - 0104138: 7263 7732 3a3a 436f 6e74 7261 6374 5665  rcw2::ContractVe
+  - 0104148: 7273 696f 6e00 0000 9500 0000 0c00 0000  rsion...........
+  - 0104158: 0400 0000 9600 0000 9700 0000 9200 0000  ................
+  - 0104168: 2f75 7372 2f6c 6f63 616c 2f63 6172 676f  /usr/local/cargo
+  - 0104178: 2f72 6567 6973 7472 792f 7372 632f 696e  /registry/src/in
+  - 0104188: 6465 782e 6372 6174 6573 2e69 6f2d 3666  dex.crates.io-6f
+  - 0104198: 3137 6432 3262 6261 3135 3030 3166 2f73  17d22bba15001f/s
+  - 01041a8: 6572 6465 2d6a 736f 6e2d 7761 736d 2d30  erde-json-wasm-0
+  - 01041b8: 2e35 2e32 2f73 7263 2f64 652f 6d6f 642e  .5.2/src/de/mod.
+  - 01041c8: 7273 0000 6841 1000 6200 0000 5c02 0000  rs..hA..b...\...
+  - 01041d8: 0d00 0000 0000 0000 6174 7465 6d70 7420  ........attempt 
+  - 01041e8: 746f 2073 7562 7472 6163 7420 7769 7468  to subtract with
+  - 01041f8: 206f 7665 7266 6c6f 77                    overflow
+ - segment[17] memory=0 size=549 - init i32=1065488
+  - 0104210: 6174 7465 6d70 7420 746f 2061 6464 2077  attempt to add w
+  - 0104220: 6974 6820 6f76 6572 666c 6f77 636f 6e74  ith overflowcont
+  - 0104230: 7261 6374 7665 7273 696f 6e63 7732 3a3a  ractversioncw2::
+  - 0104240: 436f 6e74 7261 6374 5665 7273 696f 6e74  ContractVersiont
+  - 0104250: 7970 653a 203b 206b 6579 3a20 4f42 1000  ype: ; key: OB..
+  - 0104260: 0600 0000 5542 1000 0700 0000 9a00 0000  ....UB..........
+  - 0104270: 0400 0000 0400 0000 9b00 0000 6d69 7373  ............miss
+  - 0104280: 696e 6720 6669 656c 6420 6060 7c42 1000  ing field ``|B..
+  - 0104290: 0f00 0000 8b42 1000 0100 0000 756e 6b6e  .....B......unkn
+  - 01042a0: 6f77 6e20 6669 656c 6420 6060 2c20 7468  own field ``, th
+  - 01042b0: 6572 6520 6172 6520 6e6f 2066 6965 6c64  ere are no field
+  - 01042c0: 7300 0000 9c42 1000 0f00 0000 ab42 1000  s....B.......B..
+  - 01042d0: 1600 0000 602c 2065 7870 6563 7465 6420  ....`, expected 
+  - 01042e0: 9c42 1000 0f00 0000 d442 1000 0c00 0000  .B.......B......
+  - 01042f0: 6475 706c 6963 6174 6520 6669 656c 6420  duplicate field 
+  - 0104300: 6000 0000 f042 1000 1100 0000 8b42 1000  `....B.......B..
+  - 0104310: 0100 0000 9c00 0000 1400 0000 0400 0000  ................
+  - 0104320: 9d00 0000 9e00 0000 9f00 0000 a000 0000  ................
+  - 0104330: 2f75 7372 2f6c 6f63 616c 2f63 6172 676f  /usr/local/cargo
+  - 0104340: 2f72 6567 6973 7472 792f 7372 632f 696e  /registry/src/in
+  - 0104350: 6465 782e 6372 6174 6573 2e69 6f2d 3666  dex.crates.io-6f
+  - 0104360: 3137 6432 3262 6261 3135 3030 3166 2f63  17d22bba15001f/c
+  - 0104370: 772d 7374 6f72 6167 652d 706c 7573 2d31  w-storage-plus-1
+  - 0104380: 2e32 2e30 2f73 7263 2f69 7465 725f 6865  .2.0/src/iter_he
+  - 0104390: 6c70 6572 732e 7273 3043 1000 6800 0000  lpers.rs0C..h...
+  - 01043a0: 1d00 0000 0800 0000 436f 756c 6420 6e6f  ........Could no
+  - 01043b0: 7420 7265 6164 2032 2062 7974 6520 6c65  t read 2 byte le
+  - 01043c0: 6e67 7468 2f75 7372 2f6c 6f63 616c 2f63  ngth/usr/local/c
+  - 01043d0: 6172 676f 2f72 6567 6973 7472 792f 7372  argo/registry/sr
+  - 01043e0: 632f 696e 6465 782e 6372 6174 6573 2e69  c/index.crates.i
+  - 01043f0: 6f2d 3666 3137 6432 3262 6261 3135 3030  o-6f17d22bba1500
+  - 0104400: 3166 2f63 772d 7374 6f72 6167 652d 706c  1f/cw-storage-pl
+  - 0104410: 7573 2d31 2e32 2e30 2f73 7263 2f68 656c  us-1.2.0/src/hel
+  - 0104420: 7065 7273 2e72 7300 c443 1000 6300 0000  pers.rs..C..c...
+  - 0104430: 1500 0000 11                             .....
+ - segment[18] memory=0 size=885 - init i32=1066048
+  - 0104440: 6174 7465 6d70 7420 746f 2061 6464 2077  attempt to add w
+  - 0104450: 6974 6820 6f76 6572 666c 6f77 c443 1000  ith overflow.C..
+  - 0104460: 6300 0000 1500 0000 0900 0000 c443 1000  c............C..
+  - 0104470: 6300 0000 2d00 0000 1100 0000 c443 1000  c...-........C..
+  - 0104480: 6300 0000 2d00 0000 0900 0000 c443 1000  c...-........C..
+  - 0104490: 6300 0000 2a00 0000 1100 0000 c443 1000  c...*........C..
+  - 01044a0: 6300 0000 2a00 0000 0900 0000 6f6e 6c79  c...*.......only
+  - 01044b0: 2073 7570 706f 7274 7320 6e61 6d65 7370   supports namesp
+  - 01044c0: 6163 6573 2075 7020 746f 206c 656e 6774  aces up to lengt
+  - 01044d0: 6820 3078 4646 4646 ac44 1000 2c00 0000  h 0xFFFF.D..,...
+  - 01044e0: c443 1000 6300 0000 4000 0000 0900 0000  .C..c...@.......
+  - 01044f0: 4e6f 6e65 536f 6d65 a100 0000 0400 0000  NoneSome........
+  - 0104500: 0400 0000 a200 0000 4672 6f6d 5574 6638  ........FromUtf8
+  - 0104510: 4572 726f 7262 7974 6573 0000 a300 0000  Errorbytes......
+  - 0104520: 0c00 0000 0400 0000 a400 0000 6572 726f  ............erro
+  - 0104530: 7200 0000 a500 0000 0400 0000 0400 0000  r...............
+  - 0104540: a600 0000 2f75 7372 2f6c 6f63 616c 2f63  ..../usr/local/c
+  - 0104550: 6172 676f 2f72 6567 6973 7472 792f 7372  argo/registry/sr
+  - 0104560: 632f 696e 6465 782e 6372 6174 6573 2e69  c/index.crates.i
+  - 0104570: 6f2d 3666 3137 6432 3262 6261 3135 3030  o-6f17d22bba1500
+  - 0104580: 3166 2f62 6173 6536 342d 302e 3231 2e37  1f/base64-0.21.7
+  - 0104590: 2f73 7263 2f65 6e63 6f64 652e 7273 0000  /src/encode.rs..
+  - 01045a0: 4445 1000 5a00 0000 5000 0000 3300 0000  DE..Z...P...3...
+  - 01045b0: 7573 697a 6520 6f76 6572 666c 6f77 2077  usize overflow w
+  - 01045c0: 6865 6e20 6361 6c63 756c 6174 696e 6720  hen calculating 
+  - 01045d0: 6236 3420 6c65 6e67 7468 0000 4445 1000  b64 length..DE..
+  - 01045e0: 5a00 0000 5700 0000 0a00 0000 696e 7465  Z...W.......inte
+  - 01045f0: 6765 7220 6f76 6572 666c 6f77 2077 6865  ger overflow whe
+  - 0104600: 6e20 6361 6c63 756c 6174 696e 6720 6275  n calculating bu
+  - 0104610: 6666 6572 2073 697a 652f 7573 722f 6c6f  ffer size/usr/lo
+  - 0104620: 6361 6c2f 6361 7267 6f2f 7265 6769 7374  cal/cargo/regist
+  - 0104630: 7279 2f73 7263 2f69 6e64 6578 2e63 7261  ry/src/index.cra
+  - 0104640: 7465 732e 696f 2d36 6631 3764 3232 6262  tes.io-6f17d22bb
+  - 0104650: 6131 3530 3031 662f 6261 7365 3634 2d30  a15001f/base64-0
+  - 0104660: 2e32 312e 372f 7372 632f 656e 6769 6e65  .21.7/src/engine
+  - 0104670: 2f6d 6f64 2e72 7300 1946 1000 5e00 0000  /mod.rs..F..^...
+  - 0104680: 7c00 0000 1200 0000 496e 7661 6c69 6420  |.......Invalid 
+  - 0104690: 5554 4638 a700 0000 1400 0000 0400 0000  UTF8............
+  - 01046a0: a800 0000 1946 1000 5e00 0000 8200 0000  .....F..^.......
+  - 01046b0: 2400 0000 6361 6c6c 6564 2060 5265 7375  $...called `Resu
+  - 01046c0: 6c74 3a3a 756e 7772 6170 2829 6020 6f6e  lt::unwrap()` on
+  - 01046d0: 2061 6e20 6045 7272 6020 7661 6c75 6500   an `Err` value.
+  - 01046e0: 6174 7465 6d70 7420 746f 2061 6464 2077  attempt to add w
+  - 01046f0: 6974 6820 6f76 6572 666c 6f77 aa00 0000  ith overflow....
+  - 0104700: 0c00 0000 0400 0000 ab00 0000 ac00 0000  ................
+  - 0104710: ad00 0000 6120 4469 7370 6c61 7920 696d  ....a Display im
+  - 0104720: 706c 656d 656e 7461 7469 6f6e 2072 6574  plementation ret
+  - 0104730: 7572 6e65 6420 616e 2065 7272 6f72 2075  urned an error u
+  - 0104740: 6e65 7870 6563 7465 646c 7900 ae00 0000  nexpectedly.....
+  - 0104750: 0000 0000 0100 0000 af00 0000 2f72 7573  ............/rus
+  - 0104760: 7463 2f39 6230 3039 3536 6535 3630 3039  tc/9b00956e56009
+  - 0104770: 6261 6232 6161 3135 6437 6266 6631 3039  bab2aa15d7bff109
+  - 0104780: 3136 3539 3965 3364 3664 362f 6c69 6272  16599e3d6d6/libr
+  - 0104790: 6172 792f 616c 6c6f 632f 7372 632f 7374  ary/alloc/src/st
+  - 01047a0: 7269 6e67 2e72 7300 5c47 1000 4b00 0000  ring.rs.\G..K...
+  - 01047b0: fa09 0000 0e                             .....
+ - segment[19] memory=0 size=1 - init i32=1066968
+  - 01047d8: 01                                       .
+ - segment[20] memory=0 size=231 - init i32=1067000
+  - 01047f8: 2f75 7372 2f6c 6f63 616c 2f63 6172 676f  /usr/local/cargo
+  - 0104808: 2f72 6567 6973 7472 792f 7372 632f 696e  /registry/src/in
+  - 0104818: 6465 782e 6372 6174 6573 2e69 6f2d 3666  dex.crates.io-6f
+  - 0104828: 3137 6432 3262 6261 3135 3030 3166 2f62  17d22bba15001f/b
+  - 0104838: 6e75 6d2d 302e 3130 2e30 2f73 7263 2f62  num-0.10.0/src/b
+  - 0104848: 7569 6e74 2f6d 6f64 2e72 7300 f847 1000  uint/mod.rs..G..
+  - 0104858: 5b00 0000 b902 0000 0100 0000 2f75 7372  [.........../usr
+  - 0104868: 2f6c 6f63 616c 2f63 6172 676f 2f72 6567  /local/cargo/reg
+  - 0104878: 6973 7472 792f 7372 632f 696e 6465 782e  istry/src/index.
+  - 0104888: 6372 6174 6573 2e69 6f2d 3666 3137 6432  crates.io-6f17d2
+  - 0104898: 3262 6261 3135 3030 3166 2f62 6e75 6d2d  2bba15001f/bnum-
+  - 01048a8: 302e 3130 2e30 2f73 7263 2f62 7569 6e74  0.10.0/src/buint
+  - 01048b8: 2f72 6164 6978 2e72 7300 0000 6448 1000  /radix.rs...dH..
+  - 01048c8: 5d00 0000 a202 0000 0100 0000 4572 726f  ]...........Erro
+  - 01048d8: 7200 0000 e046 10                        r....F.
+ - segment[21] memory=0 size=6 - init i32=1067242
+  - 01048ea: 64a7 b3b6 e00d                           d.....
+ - segment[22] memory=0 size=1117 - init i32=1067272
+  - 0104908: 2f75 7372 2f6c 6f63 616c 2f63 6172 676f  /usr/local/cargo
+  - 0104918: 2f72 6567 6973 7472 792f 7372 632f 696e  /registry/src/in
+  - 0104928: 6465 782e 6372 6174 6573 2e69 6f2d 3666  dex.crates.io-6f
+  - 0104938: 3137 6432 3262 6261 3135 3030 3166 2f63  17d22bba15001f/c
+  - 0104948: 6f73 6d77 6173 6d2d 7374 642d 312e 352e  osmwasm-std-1.5.
+  - 0104958: 372f 7372 632f 6d61 7468 2f75 696e 7432  7/src/math/uint2
+  - 0104968: 3536 2e72 7344 656e 6f6d 696e 6174 6f72  56.rsDenominator
+  - 0104978: 206d 7573 7420 6e6f 7420 6265 207a 6572   must not be zer
+  - 0104988: 6f00 0000 6d49 1000 1c00 0000 0849 1000  o...mI.......I..
+  - 0104998: 6500 0000 bb00 0000 1100 0000 4d75 6c74  e...........Mult
+  - 01049a8: 6970 6c69 6361 7469 6f6e 206f 7665 7266  iplication overf
+  - 01049b8: 6c6f 7700 a449 1000 1700 0000 0849 1000  low..I.......I..
+  - 01049c8: 6500 0000 bd00 0000 3900 0000 b000 0000  e.......9.......
+  - 01049d8: 1c00 0000 0400 0000 b100 0000 0849 1000  .............I..
+  - 01049e8: 6500 0000 e800 0000 0e00 0000 6174 7465  e...........atte
+  - 01049f8: 6d70 7420 746f 2061 6464 2077 6974 6820  mpt to add with 
+  - 0104a08: 6f76 6572 666c 6f77 f449 1000 1c00 0000  overflow.I......
+  - 0104a18: 0849 1000 6500 0000 5b01 0000 1500 0000  .I..e...[.......
+  - 0104a28: 6174 7465 6d70 7420 746f 2073 7562 7472  attempt to subtr
+  - 0104a38: 6163 7420 7769 7468 206f 7665 7266 6c6f  act with overflo
+  - 0104a48: 7700 0000 284a 1000 2100 0000 0849 1000  w...(J..!....I..
+  - 0104a58: 6500 0000 6601 0000 1500 0000 6174 7465  e...f.......atte
+  - 0104a68: 6d70 7420 746f 2064 6976 6964 6520 6279  mpt to divide by
+  - 0104a78: 207a 6572 6f00 0000 0849 1000 6500 0000   zero....I..e...
+  - 0104a88: f001 0000 1200 0000 6174 7465 6d70 7420  ........attempt 
+  - 0104a98: 746f 206d 756c 7469 706c 7920 7769 7468  to multiply with
+  - 0104aa8: 206f 7665 7266 6c6f 7700 0000 0849 1000   overflow....I..
+  - 0104ab8: 6500 0000 2002 0000 1200 0000 7269 6768  e... .......righ
+  - 0104ac8: 7420 7368 6966 7420 6572 726f 723a 2020  t shift error:  
+  - 0104ad8: 6973 206c 6172 6765 7220 6f72 2065 7175  is larger or equ
+  - 0104ae8: 616c 2074 6861 6e20 7468 6520 6e75 6d62  al than the numb
+  - 0104af8: 6572 206f 6620 6269 7473 2069 6e20 5569  er of bits in Ui
+  - 0104b08: 6e74 3235 3600 0000 c44a 1000 1300 0000  nt256....J......
+  - 0104b18: d74a 1000 3600 0000 0849 1000 6500 0000  .J..6....I..e...
+  - 0104b28: 3202 0000 0d00 0000 5569 6e74 3531 3255  2.......Uint512U
+  - 0104b38: 696e 7432 3536 4164 6453 7562 4d75 6c50  int256AddSubMulP
+  - 0104b48: 6f77 5368 7253 686c 4f76 6572 666c 6f77  owShrShlOverflow
+  - 0104b58: 4572 726f 726f 7065 7261 7469 6f6e 0000  Erroroperation..
+  - 0104b68: b200 0000 0100 0000 0100 0000 b300 0000  ................
+  - 0104b78: 6f70 6572 616e 6431 aa00 0000 0c00 0000  operand1........
+  - 0104b88: 0400 0000 b400 0000 6f70 6572 616e 6432  ........operand2
+  - 0104b98: b500 0000 0400 0000 0400 0000 b600 0000  ................
+  - 0104ba8: 3e4b 1000 414b 1000 444b 1000 474b 1000  >K..AK..DK..GK..
+  - 0104bb8: 4a4b 1000 4d4b 1000 4361 6e6e 6f74 2070  JK..MK..Cannot p
+  - 0104bc8: 6172 7365 2072 6571 7565 7374 3a20 2069  arse request:  i
+  - 0104bd8: 6e3a 2000 c04b 1000 1600 0000 d64b 1000  n: ..K.......K..
+  - 0104be8: 0500 0000 4361 6e6e 6f74 2070 6172 7365  ....Cannot parse
+  - 0104bf8: 2072 6573 706f 6e73 653a 2000 ec4b 1000   response: ..K..
+  - 0104c08: 1700 0000 d64b 1000 0500 0000 4e6f 2073  .....K......No s
+  - 0104c18: 7563 6820 636f 6e74 7261 6374 3a20 0000  uch contract: ..
+  - 0104c28: 144c 1000 1200 0000 4e6f 2073 7563 6820  .L......No such 
+  - 0104c38: 636f 6465 3a20 0000 304c 1000 0e00 0000  code: ..0L......
+  - 0104c48: 556e 6b6e 6f77 6e20 7379 7374 656d 2065  Unknown system e
+  - 0104c58: 7272 6f72 556e 7375 7070 6f72 7465 6420  rrorUnsupported 
+  - 0104c68: 7175 6572 7920 7479 7065 3a20 5c4c 1000  query type: \L..
+  - 0104c78: 1800 0000 5379 7374 656d 4572 726f 7269  ....SystemErrori
+  - 0104c88: 6e76 616c 6964 5f72 6571 7565 7374 696e  nvalid_requestin
+  - 0104c98: 7661 6c69 645f 7265 7370 6f6e 7365 6e6f  valid_responseno
+  - 0104ca8: 5f73 7563 685f 636f 6e74 7261 6374 6e6f  _such_contractno
+  - 0104cb8: 5f73 7563 685f 636f 6465 756e 6b6e 6f77  _such_codeunknow
+  - 0104cc8: 6e75 6e73 7570 706f 7274 6564 5f72 6571  nunsupported_req
+  - 0104cd8: 7565 7374 874c 1000 0f00 0000 964c 1000  uest.L.......L..
+  - 0104ce8: 1000 0000 a64c 1000 1000 0000 b64c 1000  .....L.......L..
+  - 0104cf8: 0c00 0000 c24c 1000 0700 0000 c94c 1000  .....L.......L..
+  - 0104d08: 1300 0000 6572 726f 7272 6571 7565 7374  ....errorrequest
+  - 0104d18: 0c4d 1000 0500 0000 114d 1000 0700 0000  .M.......M......
+  - 0104d28: 7265 7370 6f6e 7365 0c4d 1000 0500 0000  response.M......
+  - 0104d38: 284d 1000 0800 0000 6164 6472 404d 1000  (M......addr@M..
+  - 0104d48: 0400 0000 636f 6465 5f69 6400 4c4d 1000  ....code_id.LM..
+  - 0104d58: 0700 0000 6b69 6e64 5c4d 1000 04         ....kind\M...
+ - segment[23] memory=0 size=33 - init i32=1068400
+  - 0104d70: 6174 7465 6d70 7420 746f 2061 6464 2077  attempt to add w
+  - 0104d80: 6974 6820 6f76 6572 666c 6f77 0000 0000  ith overflow....
+  - 0104d90: 01                                       .
+ - segment[24] memory=0 size=145 - init i32=1068496
+  - 0104dd0: 2f75 7372 2f6c 6f63 616c 2f63 6172 676f  /usr/local/cargo
+  - 0104de0: 2f72 6567 6973 7472 792f 7372 632f 696e  /registry/src/in
+  - 0104df0: 6465 782e 6372 6174 6573 2e69 6f2d 3666  dex.crates.io-6f
+  - 0104e00: 3137 6432 3262 6261 3135 3030 3166 2f62  17d22bba15001f/b
+  - 0104e10: 6e75 6d2d 302e 3130 2e30 2f73 7263 2f62  num-0.10.0/src/b
+  - 0104e20: 7569 6e74 2f6d 6f64 2e72 7300 d04d 1000  uint/mod.rs..M..
+  - 0104e30: 5b00 0000 b902 0000 0100 0000 0000 0000  [...............
+  - 0104e40: 6174 7465 6d70 7420 746f 2073 7562 7472  attempt to subtr
+  - 0104e50: 6163 7420 7769 7468 206f 7665 7266 6c6f  act with overflo
+  - 0104e60: 77                                       w
+ - segment[25] memory=0 size=1893 - init i32=1068656
+  - 0104e70: 6174 7465 6d70 7420 746f 2073 6869 6674  attempt to shift
+  - 0104e80: 206c 6566 7420 7769 7468 206f 7665 7266   left with overf
+  - 0104e90: 6c6f 7700 2f75 7372 2f6c 6f63 616c 2f63  low./usr/local/c
+  - 0104ea0: 6172 676f 2f72 6567 6973 7472 792f 7372  argo/registry/sr
+  - 0104eb0: 632f 696e 6465 782e 6372 6174 6573 2e69  c/index.crates.i
+  - 0104ec0: 6f2d 3666 3137 6432 3262 6261 3135 3030  o-6f17d22bba1500
+  - 0104ed0: 3166 2f62 6e75 6d2d 302e 3130 2e30 2f73  1f/bnum-0.10.0/s
+  - 0104ee0: 7263 2f62 7569 6e74 2f72 6164 6978 2e72  rc/buint/radix.r
+  - 0104ef0: 7300 0000 944e 1000 5d00 0000 a202 0000  s....N..].......
+  - 0104f00: 0100 0000 2f75 7372 2f6c 6f63 616c 2f63  ..../usr/local/c
+  - 0104f10: 6172 676f 2f72 6567 6973 7472 792f 7372  argo/registry/sr
+  - 0104f20: 632f 696e 6465 782e 6372 6174 6573 2e69  c/index.crates.i
+  - 0104f30: 6f2d 3666 3137 6432 3262 6261 3135 3030  o-6f17d22bba1500
+  - 0104f40: 3166 2f62 6e75 6d2d 302e 3130 2e30 2f73  1f/bnum-0.10.0/s
+  - 0104f50: 7263 2f62 7569 6e74 2f63 6865 636b 6564  rc/buint/checked
+  - 0104f60: 2e72 7300 044f 1000 5f00 0000 1902 0000  .rs..O.._.......
+  - 0104f70: 0100 0000 2f75 7372 2f6c 6f63 616c 2f63  ..../usr/local/c
+  - 0104f80: 6172 676f 2f72 6567 6973 7472 792f 7372  argo/registry/sr
+  - 0104f90: 632f 696e 6465 782e 6372 6174 6573 2e69  c/index.crates.i
+  - 0104fa0: 6f2d 3666 3137 6432 3262 6261 3135 3030  o-6f17d22bba1500
+  - 0104fb0: 3166 2f63 6f73 6d77 6173 6d2d 7374 642d  1f/cosmwasm-std-
+  - 0104fc0: 312e 352e 372f 7372 632f 6d61 7468 2f75  1.5.7/src/math/u
+  - 0104fd0: 696e 7435 3132 2e72 7300 0000 744f 1000  int512.rs...tO..
+  - 0104fe0: 6500 0000 dd01 0000 2800 0000 bf00 0000  e.......(.......
+  - 0104ff0: 0c00 0000 0400 0000 c000 0000 c100 0000  ................
+  - 0105000: ad00 0000 6120 4469 7370 6c61 7920 696d  ....a Display im
+  - 0105010: 706c 656d 656e 7461 7469 6f6e 2072 6574  plementation ret
+  - 0105020: 7572 6e65 6420 616e 2065 7272 6f72 2075  urned an error u
+  - 0105030: 6e65 7870 6563 7465 646c 7900 c200 0000  nexpectedly.....
+  - 0105040: 0000 0000 0100 0000 c300 0000 2f72 7573  ............/rus
+  - 0105050: 7463 2f39 6230 3039 3536 6535 3630 3039  tc/9b00956e56009
+  - 0105060: 6261 6232 6161 3135 6437 6266 6631 3039  bab2aa15d7bff109
+  - 0105070: 3136 3539 3965 3364 3664 362f 6c69 6272  16599e3d6d6/libr
+  - 0105080: 6172 792f 616c 6c6f 632f 7372 632f 7374  ary/alloc/src/st
+  - 0105090: 7269 6e67 2e72 7300 4c50 1000 4b00 0000  ring.rs.LP..K...
+  - 01050a0: fa09 0000 0e00 0000 4572 726f 7200 0000  ........Error...
+  - 01050b0: a850 1000 0000 0000 636f 736d 7761 736d  .P......cosmwasm
+  - 01050c0: 5f73 7464 3a3a 7265 7375 6c74 733a 3a73  _std::results::s
+  - 01050d0: 7973 7465 6d5f 7265 7375 6c74 3a3a 5379  ystem_result::Sy
+  - 01050e0: 7374 656d 5265 7375 6c74 3c63 6f73 6d77  stemResult<cosmw
+  - 01050f0: 6173 6d5f 7374 643a 3a72 6573 756c 7473  asm_std::results
+  - 0105100: 3a3a 636f 6e74 7261 6374 5f72 6573 756c  ::contract_resul
+  - 0105110: 743a 3a43 6f6e 7472 6163 7452 6573 756c  t::ContractResul
+  - 0105120: 743c 636f 736d 7761 736d 5f73 7464 3a3a  t<cosmwasm_std::
+  - 0105130: 6269 6e61 7279 3a3a 4269 6e61 7279 3e3e  binary::Binary>>
+  - 0105140: 5665 7269 6669 6361 7469 6f6e 2065 7272  Verification err
+  - 0105150: 6f72 3a20 4051 1000 1400 0000 5265 636f  or: @Q......Reco
+  - 0105160: 7665 7220 7075 626b 6579 2065 7272 6f72  ver pubkey error
+  - 0105170: 3a20 0000 5c51 1000 1600 0000 4765 6e65  : ..\Q......Gene
+  - 0105180: 7269 6320 6572 726f 723a 2000 7c51 1000  ric error: .|Q..
+  - 0105190: 0f00 0000 496e 7661 6c69 6420 4261 7365  ....Invalid Base
+  - 01051a0: 3634 2073 7472 696e 673a 2000 9451 1000  64 string: ..Q..
+  - 01051b0: 1700 0000 496e 7661 6c69 6420 6461 7461  ....Invalid data
+  - 01051c0: 2073 697a 653a 2065 7870 6563 7465 643d   size: expected=
+  - 01051d0: 2061 6374 7561 6c3d b451 1000 1c00 0000   actual=.Q......
+  - 01051e0: d051 1000 0800 0000 496e 7661 6c69 6420  .Q......Invalid 
+  - 01051f0: 6865 7820 7374 7269 6e67 3a20 e851 1000  hex string: .Q..
+  - 0105200: 1400 0000 4361 6e6e 6f74 2064 6563 6f64  ....Cannot decod
+  - 0105210: 6520 5554 4638 2062 7974 6573 2069 6e74  e UTF8 bytes int
+  - 0105220: 6f20 7374 7269 6e67 3a20 0000 0452 1000  o string: ...R..
+  - 0105230: 2600 0000 206e 6f74 2066 6f75 6e64 0000  &... not found..
+  - 0105240: a850 1000 0000 0000 3452 1000 0a00 0000  .P......4R......
+  - 0105250: 4572 726f 7220 7061 7273 696e 6720 696e  Error parsing in
+  - 0105260: 746f 2074 7970 6520 3a20 0000 5052 1000  to type : ..PR..
+  - 0105270: 1800 0000 6852 1000 0200 0000 4572 726f  ....hR......Erro
+  - 0105280: 7220 7365 7269 616c 697a 696e 6720 7479  r serializing ty
+  - 0105290: 7065 2000 7c52 1000 1700 0000 6852 1000  pe .|R......hR..
+  - 01052a0: 0200 0000 4f76 6572 666c 6f77 3a20 0000  ....Overflow: ..
+  - 01052b0: a452 1000 0a00 0000 4469 7669 6465 2062  .R......Divide b
+  - 01052c0: 7920 7a65 726f 3a20 b852 1000 1000 0000  y zero: .R......
+  - 01052d0: 436f 6e76 6572 7369 6f6e 2065 7272 6f72  Conversion error
+  - 01052e0: 3a20 4164 6453 7562 4d75 6c50 6f77 5368  : AddSubMulPowSh
+  - 01052f0: 7253 686c 4361 6e6e 6f74 2020 7769 7468  rShlCannot  with
+  - 0105300: 2020 616e 6420 0000 f452 1000 0700 0000    and ...R......
+  - 0105310: fb52 1000 0600 0000 0153 1000 0500 0000  .R.......S......
+  - 0105320: 4361 6e6e 6f74 2064 6976 6964 6520 2062  Cannot divide  b
+  - 0105330: 7920 7a65 726f 0000 2053 1000 0e00 0000  y zero.. S......
+  - 0105340: 2e53 1000 0800 0000 4465 6e6f 6d69 6e61  .S......Denomina
+  - 0105350: 746f 7220 6d75 7374 206e 6f74 2062 6520  tor must not be 
+  - 0105360: 7a65 726f 4d75 6c74 6970 6c69 6361 7469  zeroMultiplicati
+  - 0105370: 6f6e 206f 7665 7266 6c6f 7743 6f6e 7472  on overflowContr
+  - 0105380: 6163 7452 6573 756c 746f 6b65 7272 6f72  actResultokerror
+  - 0105390: 8953 1000 0200 0000 8b53 1000 0500 0000  .S.......S......
+  - 01053a0: e252 1000 e552 1000 e852 1000 eb52 1000  .R...R...R...R..
+  - 01053b0: ee52 1000 f152 1000 c400 0000 0c00 0000  .R...R..........
+  - 01053c0: 0400 0000 c500 0000 c600 0000 ad00 0000  ................
+  - 01053d0: 6120 4469 7370 6c61 7920 696d 706c 656d  a Display implem
+  - 01053e0: 656e 7461 7469 6f6e 2072 6574 7572 6e65  entation returne
+  - 01053f0: 6420 616e 2065 7272 6f72 2075 6e65 7870  d an error unexp
+  - 0105400: 6563 7465 646c 7900 c700 0000 0000 0000  ectedly.........
+  - 0105410: 0100 0000 c800 0000 2f72 7573 7463 2f39  ......../rustc/9
+  - 0105420: 6230 3039 3536 6535 3630 3039 6261 6232  b00956e56009bab2
+  - 0105430: 6161 3135 6437 6266 6631 3039 3136 3539  aa15d7bff1091659
+  - 0105440: 3965 3364 3664 362f 6c69 6272 6172 792f  9e3d6d6/library/
+  - 0105450: 616c 6c6f 632f 7372 632f 7374 7269 6e67  alloc/src/string
+  - 0105460: 2e72 7300 1854 1000 4b00 0000 fa09 0000  .rs..T..K.......
+  - 0105470: 0e00 0000 4572 726f 7200 0000 1200 0000  ....Error.......
+  - 0105480: 7454 1000 0000 0000 2f75 7372 2f6c 6f63  tT....../usr/loc
+  - 0105490: 616c 2f63 6172 676f 2f72 6567 6973 7472  al/cargo/registr
+  - 01054a0: 792f 7372 632f 696e 6465 782e 6372 6174  y/src/index.crat
+  - 01054b0: 6573 2e69 6f2d 3666 3137 6432 3262 6261  es.io-6f17d22bba
+  - 01054c0: 3135 3030 3166 2f63 6f73 6d77 6173 6d2d  15001f/cosmwasm-
+  - 01054d0: 7374 642d 312e 352e 372f 7372 632f 6d61  std-1.5.7/src/ma
+  - 01054e0: 7468 2f75 696e 7431 3238 2e72 7361 7474  th/uint128.rsatt
+  - 01054f0: 656d 7074 2074 6f20 6164 6420 7769 7468  empt to add with
+  - 0105500: 206f 7665 7266 6c6f 7700 0000 ed54 1000   overflow....T..
+  - 0105510: 1c00 0000 8854 1000 6500 0000 1301 0000  .....T..e.......
+  - 0105520: 1500 0000 6174 7465 6d70 7420 746f 2073  ....attempt to s
+  - 0105530: 7562 7472 6163 7420 7769 7468 206f 7665  ubtract with ove
+  - 0105540: 7266 6c6f 7700 0000 2455 1000 2100 0000  rflow...$U..!...
+  - 0105550: 8854 1000 6500 0000 1e01 0000 1500 0000  .T..e...........
+  - 0105560: 5569 6e74 3132 3855 696e 7432 3536 0000  Uint128Uint256..
+  - 0105570: 2f72 7573 7463 2f39 6230 3039 3536 6535  /rustc/9b00956e5
+  - 0105580: 3630 3039 6261 6232 6161 3135 6437 6266  6009bab2aa15d7bf
+  - 0105590: 6631 3039 3136 3539 3965 3364 3664 362f  f10916599e3d6d6/
+  - 01055a0: 6c69 6272 6172 792f 636f 7265 2f73 7263  library/core/src
+  - 01055b0: 2f69 7465 722f 7472 6169 7473 2f61 6363  /iter/traits/acc
+  - 01055c0: 756d 2e72 7300 0000 7055 1000 5500 0000  um.rs...pU..U...
+  - 01055d0: 9500 0000 01                             .....
+ - segment[26] memory=0 size=389 - init i32=1070560
+  - 01055e0: 6174 7465 6d70 7420 746f 2061 6464 2077  attempt to add w
+  - 01055f0: 6974 6820 6f76 6572 666c 6f77 2f72 7573  ith overflow/rus
+  - 0105600: 7463 2f39 6230 3039 3536 6535 3630 3039  tc/9b00956e56009
+  - 0105610: 6261 6232 6161 3135 6437 6266 6631 3039  bab2aa15d7bff109
+  - 0105620: 3136 3539 3965 3364 3664 362f 6c69 6272  16599e3d6d6/libr
+  - 0105630: 6172 792f 616c 6c6f 632f 7372 632f 7665  ary/alloc/src/ve
+  - 0105640: 632f 6d6f 642e 7273 fc55 1000 4c00 0000  c/mod.rs.U..L...
+  - 0105650: d608 0000 0d00 0000 6d69 7373 696e 6720  ........missing 
+  - 0105660: 6669 656c 6420 6060 5856 1000 0f00 0000  field ``XV......
+  - 0105670: 6756 1000 0100 0000 6475 706c 6963 6174  gV......duplicat
+  - 0105680: 6520 6669 656c 6420 6000 0000 7856 1000  e field `...xV..
+  - 0105690: 1100 0000 6756 1000 0100 0000 756e 6b6e  ....gV......unkn
+  - 01056a0: 6f77 6e20 7661 7269 616e 7420 6060 2c20  own variant ``, 
+  - 01056b0: 7468 6572 6520 6172 6520 6e6f 2076 6172  there are no var
+  - 01056c0: 6961 6e74 7300 0000 9c56 1000 1100 0000  iants....V......
+  - 01056d0: ad56 1000 1800 0000 602c 2065 7870 6563  .V......`, expec
+  - 01056e0: 7465 6420 9c56 1000 1100 0000 d856 1000  ted .V.......V..
+  - 01056f0: 0c00 0000 2f75 7372 2f6c 6f63 616c 2f63  ..../usr/local/c
+  - 0105700: 6172 676f 2f72 6567 6973 7472 792f 7372  argo/registry/sr
+  - 0105710: 632f 696e 6465 782e 6372 6174 6573 2e69  c/index.crates.i
+  - 0105720: 6f2d 3666 3137 6432 3262 6261 3135 3030  o-6f17d22bba1500
+  - 0105730: 3166 2f73 6572 6465 2d6a 736f 6e2d 7761  1f/serde-json-wa
+  - 0105740: 736d 2d30 2e35 2e32 2f73 7263 2f64 652f  sm-0.5.2/src/de/
+  - 0105750: 6d6f 642e 7273 0000 f456 1000 6200 0000  mod.rs...V..b...
+  - 0105760: 5c02 0000 0d                             \....
+ - segment[27] memory=0 size=529 - init i32=1070960
+  - 0105770: 6174 7465 6d70 7420 746f 2073 7562 7472  attempt to subtr
+  - 0105780: 6163 7420 7769 7468 206f 7665 7266 6c6f  act with overflo
+  - 0105790: 7700 0000 f456 1000 6200 0000 3402 0000  w....V..b...4...
+  - 01057a0: 1100 0000 f456 1000 6200 0000 8402 0000  .....V..b.......
+  - 01057b0: 1100 0000 0100 0041 4243 4445 4647 4849  .......ABCDEFGHI
+  - 01057c0: 4a4b 4c4d 4e4f 5051 5253 5455 5657 5859  JKLMNOPQRSTUVWXY
+  - 01057d0: 5a61 6263 6465 6667 6869 6a6b 6c6d 6e6f  Zabcdefghijklmno
+  - 01057e0: 7071 7273 7475 7677 7879 7a30 3132 3334  pqrstuvwxyz01234
+  - 01057f0: 3536 3738 392b 2fff ffff ffff ffff ffff  56789+/.........
+  - 0105800: ffff ffff ffff ffff ffff ffff ffff ffff  ................
+  - 0105810: ffff ffff ffff ffff ffff ffff ffff ffff  ................
+  - 0105820: ffff 3eff ffff 3f34 3536 3738 393a 3b3c  ..>...?456789:;<
+  - 0105830: 3dff ffff ffff ffff 0001 0203 0405 0607  =...............
+  - 0105840: 0809 0a0b 0c0d 0e0f 1011 1213 1415 1617  ................
+  - 0105850: 1819 ffff ffff ffff 1a1b 1c1d 1e1f 2021  .............. !
+  - 0105860: 2223 2425 2627 2829 2a2b 2c2d 2e2f 3031  "#$%&'()*+,-./01
+  - 0105870: 3233 ffff ffff ffff ffff ffff ffff ffff  23..............
+  - 0105880: ffff ffff ffff ffff ffff ffff ffff ffff  ................
+  - 0105890: ffff ffff ffff ffff ffff ffff ffff ffff  ................
+  - 01058a0: ffff ffff ffff ffff ffff ffff ffff ffff  ................
+  - 01058b0: ffff ffff ffff ffff ffff ffff ffff ffff  ................
+  - 01058c0: ffff ffff ffff ffff ffff ffff ffff ffff  ................
+  - 01058d0: ffff ffff ffff ffff ffff ffff ffff ffff  ................
+  - 01058e0: ffff ffff ffff ffff ffff ffff ffff ffff  ................
+  - 01058f0: ffff ffff ffff ff69 6e76 616c 6964 2062  .......invalid b
+  - 0105900: 6173 6536 343a 2000 f758 1000 1000 0000  ase64: ..X......
+  - 0105910: 2f75 7372 2f6c 6f63 616c 2f63 6172 676f  /usr/local/cargo
+  - 0105920: 2f72 6567 6973 7472 792f 7372 632f 696e  /registry/src/in
+  - 0105930: 6465 782e 6372 6174 6573 2e69 6f2d 3666  dex.crates.io-6f
+  - 0105940: 3137 6432 3262 6261 3135 3030 3166 2f63  17d22bba15001f/c
+  - 0105950: 6f73 6d77 6173 6d2d 7374 642d 312e 352e  osmwasm-std-1.5.
+  - 0105960: 372f 7372 632f 7365 6374 696f 6e73 2e72  7/src/sections.r
+  - 0105970: 7300 0000 1059 1000 6100 0000 1a00 0000  s....Y..a.......
+  - 0105980: 10                                       .
+ - segment[28] memory=0 size=293 - init i32=1071504
+  - 0105990: 6174 7465 6d70 7420 746f 206d 756c 7469  attempt to multi
+  - 01059a0: 706c 7920 7769 7468 206f 7665 7266 6c6f  ply with overflo
+  - 01059b0: 7700 0000 1059 1000 6100 0000 1a00 0000  w....Y..a.......
+  - 01059c0: 0500 0000 4361 6e6e 6f74 2072 6561 6420  ....Cannot read 
+  - 01059d0: 7365 6374 696f 6e20 6c65 6e67 7468 0000  section length..
+  - 01059e0: c459 1000 1a00 0000 1059 1000 6100 0000  .Y.......Y..a...
+  - 01059f0: 3700 0000 0900 0000 1059 1000 6100 0000  7........Y..a...
+  - 0105a00: 3900 0000 1800 0000 6572 726f 7272 6571  9.......errorreq
+  - 0105a10: 7565 7374 7265 7370 6f6e 7365 6164 6472  uestresponseaddr
+  - 0105a20: 636f 6465 5f69 646b 696e 6400 0000 0000  code_idkind.....
+  - 0105a30: 6174 7465 6d70 7420 746f 2061 6464 2077  attempt to add w
+  - 0105a40: 6974 6820 6f76 6572 666c 6f77 2f75 7372  ith overflow/usr
+  - 0105a50: 2f6c 6f63 616c 2f63 6172 676f 2f72 6567  /local/cargo/reg
+  - 0105a60: 6973 7472 792f 7372 632f 696e 6465 782e  istry/src/index.
+  - 0105a70: 6372 6174 6573 2e69 6f2d 3666 3137 6432  crates.io-6f17d2
+  - 0105a80: 3262 6261 3135 3030 3166 2f62 6e75 6d2d  2bba15001f/bnum-
+  - 0105a90: 302e 3130 2e30 2f73 7263 2f62 7569 6e74  0.10.0/src/buint
+  - 0105aa0: 2f6d 6f64 2e72 7300 4c5a 1000 5b00 0000  /mod.rs.LZ..[...
+  - 0105ab0: b902 0000 01                             .....
+ - segment[29] memory=0 size=33 - init i32=1071808
+  - 0105ac0: 6174 7465 6d70 7420 746f 2073 7562 7472  attempt to subtr
+  - 0105ad0: 6163 7420 7769 7468 206f 7665 7266 6c6f  act with overflo
+  - 0105ae0: 77                                       w
+ - segment[30] memory=0 size=35 - init i32=1071856
+  - 0105af0: 6174 7465 6d70 7420 746f 2073 6869 6674  attempt to shift
+  - 0105b00: 206c 6566 7420 7769 7468 206f 7665 7266   left with overf
+  - 0105b10: 6c6f 77                                  low
+ - segment[31] memory=0 size=161 - init i32=1071904
+  - 0105b20: 6174 7465 6d70 7420 746f 2073 6869 6674  attempt to shift
+  - 0105b30: 2072 6967 6874 2077 6974 6820 6f76 6572   right with over
+  - 0105b40: 666c 6f77 2f75 7372 2f6c 6f63 616c 2f63  flow/usr/local/c
+  - 0105b50: 6172 676f 2f72 6567 6973 7472 792f 7372  argo/registry/sr
+  - 0105b60: 632f 696e 6465 782e 6372 6174 6573 2e69  c/index.crates.i
+  - 0105b70: 6f2d 3666 3137 6432 3262 6261 3135 3030  o-6f17d22bba1500
+  - 0105b80: 3166 2f62 6e75 6d2d 302e 3130 2e30 2f73  1f/bnum-0.10.0/s
+  - 0105b90: 7263 2f62 7569 6e74 2f72 6164 6978 2e72  rc/buint/radix.r
+  - 0105ba0: 7300 0000 445b 1000 5d00 0000 a202 0000  s...D[..].......
+  - 0105bb0: 0100 0000 445b 1000 5d00 0000 1700 0000  ....D[..].......
+  - 0105bc0: 05                                       .
+ - segment[32] memory=0 size=976 - init i32=1072080
+  - 0105bd0: 6174 7465 6d70 7420 746f 2063 616c 6375  attempt to calcu
+  - 0105be0: 6c61 7465 2074 6865 2072 656d 6169 6e64  late the remaind
+  - 0105bf0: 6572 2077 6974 6820 6120 6469 7669 736f  er with a diviso
+  - 0105c00: 7220 6f66 207a 6572 6f00 0000 0000 0000  r of zero.......
+  - 0105c10: 6174 7465 6d70 7420 746f 2064 6976 6964  attempt to divid
+  - 0105c20: 6520 6279 207a 6572 6f00 0000 445b 1000  e by zero...D[..
+  - 0105c30: 5d00 0000 1c00 0000 0800 0000 445b 1000  ]...........D[..
+  - 0105c40: 5d00 0000 1f00 0000 0900 0000 2f75 7372  ].........../usr
+  - 0105c50: 2f6c 6f63 616c 2f63 6172 676f 2f72 6567  /local/cargo/reg
+  - 0105c60: 6973 7472 792f 7372 632f 696e 6465 782e  istry/src/index.
+  - 0105c70: 6372 6174 6573 2e69 6f2d 3666 3137 6432  crates.io-6f17d2
+  - 0105c80: 3262 6261 3135 3030 3166 2f62 6e75 6d2d  2bba15001f/bnum-
+  - 0105c90: 302e 3130 2e30 2f73 7263 2f62 7569 6e74  0.10.0/src/buint
+  - 0105ca0: 2f63 6865 636b 6564 2e72 7300 4c5c 1000  /checked.rs.L\..
+  - 0105cb0: 5f00 0000 1902 0000 0100 0000 2f75 7372  _.........../usr
+  - 0105cc0: 2f6c 6f63 616c 2f63 6172 676f 2f72 6567  /local/cargo/reg
+  - 0105cd0: 6973 7472 792f 7372 632f 696e 6465 782e  istry/src/index.
+  - 0105ce0: 6372 6174 6573 2e69 6f2d 3666 3137 6432  crates.io-6f17d2
+  - 0105cf0: 3262 6261 3135 3030 3166 2f62 6e75 6d2d  2bba15001f/bnum-
+  - 0105d00: 302e 3130 2e30 2f73 7263 2f64 6967 6974  0.10.0/src/digit
+  - 0105d10: 2e72 7300 bc5c 1000 5700 0000 7e00 0000  .rs..\..W...~...
+  - 0105d20: 0100 0000 5574 6638 4572 726f 7276 616c  ....Utf8Errorval
+  - 0105d30: 6964 5f75 705f 746f cb00 0000 0400 0000  id_up_to........
+  - 0105d40: 0400 0000 cc00 0000 6572 726f 725f 6c65  ........error_le
+  - 0105d50: 6e00 0000 cb00 0000 0400 0000 0400 0000  n...............
+  - 0105d60: cd00 0000 496e 7661 6c69 6420 6861 7368  ....Invalid hash
+  - 0105d70: 2066 6f72 6d61 7449 6e76 616c 6964 2073   formatInvalid s
+  - 0105d80: 6967 6e61 7475 7265 2066 6f72 6d61 7449  ignature formatI
+  - 0105d90: 6e76 616c 6964 2072 6563 6f76 6572 7920  nvalid recovery 
+  - 0105da0: 7061 7261 6d65 7465 722e 2053 7570 706f  parameter. Suppo
+  - 0105db0: 7274 6564 2076 616c 7565 733a 2030 2061  rted values: 0 a
+  - 0105dc0: 6e64 2031 2e55 6e6b 6e6f 776e 2065 7272  nd 1.Unknown err
+  - 0105dd0: 6f72 3a20 c55d 1000 0f00 0000 4261 7463  or: .]......Batc
+  - 0105de0: 6820 6572 726f 7247 656e 6572 6963 2065  h errorGeneric e
+  - 0105df0: 7272 6f72 496e 7661 6c69 6420 7075 626c  rrorInvalid publ
+  - 0105e00: 6963 206b 6579 2066 6f72 6d61 746f 6b65  ic key formatoke
+  - 0105e10: 7272 6f72 0d5e 1000 0200 0000 0f5e 1000  rror.^.......^..
+  - 0105e20: 0500 0000 d000 0000 0c00 0000 0400 0000  ................
+  - 0105e30: d100 0000 d200 0000 ad00 0000 6120 4469  ............a Di
+  - 0105e40: 7370 6c61 7920 696d 706c 656d 656e 7461  splay implementa
+  - 0105e50: 7469 6f6e 2072 6574 7572 6e65 6420 616e  tion returned an
+  - 0105e60: 2065 7272 6f72 2075 6e65 7870 6563 7465   error unexpecte
+  - 0105e70: 646c 7900 d300 0000 0000 0000 0100 0000  dly.............
+  - 0105e80: d400 0000 2f72 7573 7463 2f39 6230 3039  ..../rustc/9b009
+  - 0105e90: 3536 6535 3630 3039 6261 6232 6161 3135  56e56009bab2aa15
+  - 0105ea0: 6437 6266 6631 3039 3136 3539 3965 3364  d7bff10916599e3d
+  - 0105eb0: 3664 362f 6c69 6272 6172 792f 616c 6c6f  6d6/library/allo
+  - 0105ec0: 632f 7372 632f 7374 7269 6e67 2e72 7300  c/src/string.rs.
+  - 0105ed0: 845e 1000 4b00 0000 fa09 0000 0e00 0000  .^..K...........
+  - 0105ee0: d500 0000 0400 0000 0400 0000 a200 0000  ................
+  - 0105ef0: 4572 726f 722f 7573 722f 6c6f 6361 6c2f  Error/usr/local/
+  - 0105f00: 6361 7267 6f2f 7265 6769 7374 7279 2f73  cargo/registry/s
+  - 0105f10: 7263 2f69 6e64 6578 2e63 7261 7465 732e  rc/index.crates.
+  - 0105f20: 696f 2d36 6631 3764 3232 6262 6131 3530  io-6f17d22bba150
+  - 0105f30: 3031 662f 636f 736d 7761 736d 2d73 7464  01f/cosmwasm-std
+  - 0105f40: 2d31 2e35 2e37 2f73 7263 2f6d 6174 682f  -1.5.7/src/math/
+  - 0105f50: 6465 6369 6d61 6c32 3536 2e72 7363 616c  decimal256.rscal
+  - 0105f60: 6c65 6420 6052 6573 756c 743a 3a75 6e77  led `Result::unw
+  - 0105f70: 7261 7028 2960 206f 6e20 616e 2060 4572  rap()` on an `Er
+  - 0105f80: 7260 2076 616c 7565 d000 0000 0c00 0000  r` value........
+  - 0105f90: 0400 0000 d600 0000 0000 64a7 b3b6 e00d  ..........d.....
+ - segment[33] memory=0 size=2891 - init i32=1073080
+  - 0105fb8: 1200 0000 e05e 1000 0000 0000 f55e 1000  .....^.......^..
+  - 0105fc8: 6800 0000 5802 0000 4900 0000 4469 7669  h...X...I...Divi
+  - 0105fd8: 7369 6f6e 2066 6169 6c65 6420 2d20 6465  sion failed - de
+  - 0105fe8: 6e6f 6d69 6e61 746f 7220 6d75 7374 206e  nominator must n
+  - 0105ff8: 6f74 2062 6520 7a65 726f 0000 d45f 1000  ot be zero..._..
+  - 0106008: 2e00 0000 f55e 1000 6800 0000 ca02 0000  .....^..h.......
+  - 0106018: 1100 0000 4469 7669 7369 6f6e 2066 6169  ....Division fai
+  - 0106028: 6c65 6420 2d20 6d75 6c74 6970 6c69 6361  led - multiplica
+  - 0106038: 7469 6f6e 206f 7665 7266 6c6f 7700 0000  tion overflow...
+  - 0106048: 1c60 1000 2900 0000 f55e 1000 6800 0000  .`..)....^..h...
+  - 0106058: cd02 0000 1100 0000 d300 0000 0000 0000  ................
+  - 0106068: 0100 0000 d700 0000 d800 0000 d800 0000  ................
+  - 0106078: 544c 3b44 523a 2056 616c 7565 206d 7573  TL;DR: Value mus
+  - 0106088: 7420 6e6f 7420 6265 2065 6d70 7479 2069  t not be empty i
+  - 0106098: 6e20 5374 6f72 6167 653a 3a73 6574 2062  n Storage::set b
+  - 01060a8: 7574 2069 6e20 6d6f 7374 2063 6173 6573  ut in most cases
+  - 01060b8: 2079 6f75 2063 616e 2075 7365 2053 746f   you can use Sto
+  - 01060c8: 7261 6765 3a3a 7265 6d6f 7665 2069 6e73  rage::remove ins
+  - 01060d8: 7465 6164 2e20 4c6f 6e67 2073 746f 7279  tead. Long story
+  - 01060e8: 3a20 4765 7474 696e 6720 656d 7074 7920  : Getting empty 
+  - 01060f8: 7661 6c75 6573 2066 726f 6d20 7374 6f72  values from stor
+  - 0106108: 6167 6520 6973 206e 6f74 2077 656c 6c20  age is not well 
+  - 0106118: 7375 7070 6f72 7465 6420 6174 2074 6865  supported at the
+  - 0106128: 206d 6f6d 656e 742e 2053 6f6d 6520 6f66   moment. Some of
+  - 0106138: 206f 7572 2069 6e74 6572 6e61 6c20 696e   our internal in
+  - 0106148: 7465 7266 6163 6573 2063 616e 6e6f 7420  terfaces cannot 
+  - 0106158: 6469 6666 6572 656e 7469 6174 6520 6265  differentiate be
+  - 0106168: 7477 6565 6e20 6120 6e6f 6e2d 6578 6973  tween a non-exis
+  - 0106178: 7465 6e74 206b 6579 2061 6e64 2061 6e20  tent key and an 
+  - 0106188: 656d 7074 7920 7661 6c75 652e 2052 6967  empty value. Rig
+  - 0106198: 6874 206e 6f77 2c20 796f 7520 6361 6e6e  ht now, you cann
+  - 01061a8: 6f74 2072 656c 7920 6f6e 2074 6865 2062  ot rely on the b
+  - 01061b8: 6568 6176 696f 7572 206f 6620 656d 7074  ehaviour of empt
+  - 01061c8: 7920 7661 6c75 6573 2e20 546f 2070 726f  y values. To pro
+  - 01061d8: 7465 6374 2079 6f75 2066 726f 6d20 7472  tect you from tr
+  - 01061e8: 6f75 626c 6520 6c61 7465 7220 6f6e 2c20  ouble later on, 
+  - 01061f8: 7765 2073 746f 7020 6865 7265 2e20 536f  we stop here. So
+  - 0106208: 7272 7920 666f 7220 7468 6520 696e 636f  rry for the inco
+  - 0106218: 6e76 656e 6965 6e63 6521 2057 6520 6869  nvenience! We hi
+  - 0106228: 6768 6c79 2077 656c 636f 6d65 2079 6f75  ghly welcome you
+  - 0106238: 2074 6f20 636f 6e74 7269 6275 7465 2074   to contribute t
+  - 0106248: 6f20 436f 736d 5761 736d 2c20 6d61 6b69  o CosmWasm, maki
+  - 0106258: 6e67 2074 6869 7320 6d6f 7265 2073 6f6c  ng this more sol
+  - 0106268: 6964 206f 6e65 2077 6179 206f 7220 7468  id one way or th
+  - 0106278: 6520 6f74 6865 722e 7860 1000 0802 0000  e other.x`......
+  - 0106288: 2f75 7372 2f6c 6f63 616c 2f63 6172 676f  /usr/local/cargo
+  - 0106298: 2f72 6567 6973 7472 792f 7372 632f 696e  /registry/src/in
+  - 01062a8: 6465 782e 6372 6174 6573 2e69 6f2d 3666  dex.crates.io-6f
+  - 01062b8: 3137 6432 3262 6261 3135 3030 3166 2f63  17d22bba15001f/c
+  - 01062c8: 6f73 6d77 6173 6d2d 7374 642d 312e 352e  osmwasm-std-1.5.
+  - 01062d8: 372f 7372 632f 696d 706f 7274 732e 7273  7/src/imports.rs
+  - 01062e8: 8862 1000 6000 0000 6f00 0000 0d00 0000  .b..`...o.......
+  - 01062f8: d500 0000 0400 0000 0400 0000 d900 0000  ................
+  - 0106308: da00 0000 db00 0000 dc00 0000 6164 6472  ............addr
+  - 0106318: 5f76 616c 6964 6174 6520 6572 726f 7265  _validate errore
+  - 0106328: 643a 2000 1463 1000 1700 0000 696e 7075  d: ..c......inpu
+  - 0106338: 7420 746f 6f20 6c6f 6e67 2066 6f72 2061  t too long for a
+  - 0106348: 6464 725f 7661 6c69 6461 7465 6164 6472  ddr_validateaddr
+  - 0106358: 5f63 616e 6f6e 6963 616c 697a 6520 6572  _canonicalize er
+  - 0106368: 726f 7265 643a 2000 5463 1000 1b00 0000  rored: .Tc......
+  - 0106378: 696e 7075 7420 746f 6f20 6c6f 6e67 2066  input too long f
+  - 0106388: 6f72 2061 6464 725f 6361 6e6f 6e69 6361  or addr_canonica
+  - 0106398: 6c69 7a65 6164 6472 5f68 756d 616e 697a  lizeaddr_humaniz
+  - 01063a8: 6520 6572 726f 7265 643a 2000 9c63 1000  e errored: ..c..
+  - 01063b8: 1700 0000 4d65 7373 6167 6554 6f6f 4c6f  ....MessageTooLo
+  - 01063c8: 6e67 206d 7573 7420 6e6f 7420 6861 7070  ng must not happ
+  - 01063d8: 656e 2e20 5468 6973 2069 7320 6120 6275  en. This is a bu
+  - 01063e8: 6720 696e 2074 6865 2056 4d2e bc63 1000  g in the VM..c..
+  - 01063f8: 3800 0000 8862 1000 6000 0000 7501 0000  8....b..`...u...
+  - 0106408: 1200 0000 8862 1000 6000 0000 9201 0000  .....b..`.......
+  - 0106418: 1200 0000 4572 726f 7220 636f 6465 2032  ....Error code 2
+  - 0106428: 2075 6e75 7365 6420 7369 6e63 6520 436f   unused since Co
+  - 0106438: 736d 5761 736d 2030 2e31 352e 2054 6869  smWasm 0.15. Thi
+  - 0106448: 7320 6973 2061 2062 7567 2069 6e20 7468  s is a bug in th
+  - 0106458: 6520 564d 2e00 0000 1c64 1000 4100 0000  e VM.....d..A...
+  - 0106468: 8862 1000 6000 0000 ab01 0000 1200 0000  .b..`...........
+  - 0106478: 496e 7661 6c69 6448 6173 6846 6f72 6d61  InvalidHashForma
+  - 0106488: 7420 6d75 7374 206e 6f74 2068 6170 7065  t must not happe
+  - 0106498: 6e2e 2054 6869 7320 6973 2061 2062 7567  n. This is a bug
+  - 01064a8: 2069 6e20 7468 6520 564d 2e00 7864 1000   in the VM..xd..
+  - 01064b8: 3b00 0000 8862 1000 6000 0000 ac01 0000  ;....b..`.......
+  - 01064c8: 1200 0000 8862 1000 6000 0000 cb01 0000  .....b..`.......
+  - 01064d8: 1200 0000 8862 1000 6000 0000 cc01 0000  .....b..`.......
+  - 01064e8: 1200 0000 5265 6769 6f6e 2070 6f69 6e74  ....Region point
+  - 01064f8: 6572 2069 7320 6e75 6c6c 0000 ec64 1000  er is null...d..
+  - 0106508: 1600 0000 2f75 7372 2f6c 6f63 616c 2f63  ..../usr/local/c
+  - 0106518: 6172 676f 2f72 6567 6973 7472 792f 7372  argo/registry/sr
+  - 0106528: 632f 696e 6465 782e 6372 6174 6573 2e69  c/index.crates.i
+  - 0106538: 6f2d 3666 3137 6432 3262 6261 3135 3030  o-6f17d22bba1500
+  - 0106548: 3166 2f63 6f73 6d77 6173 6d2d 7374 642d  1f/cosmwasm-std-
+  - 0106558: 312e 352e 372f 7372 632f 6d65 6d6f 7279  1.5.7/src/memory
+  - 0106568: 2e72 7300 0c65 1000 5f00 0000 3900 0000  .rs..e.._...9...
+  - 0106578: 0500 0000 5265 6769 6f6e 2073 7461 7274  ....Region start
+  - 0106588: 7320 6174 206e 756c 6c20 706f 696e 7465  s at null pointe
+  - 0106598: 7200 0000 7c65 1000 1d00 0000 0c65 1000  r...|e.......e..
+  - 01065a8: 5f00 0000 3f00 0000 0500 0000 d500 0000  _...?...........
+  - 01065b8: 0400 0000 0400 0000 b600 0000 4469 7669  ............Divi
+  - 01065c8: 6465 4279 5a65 726f 4572 726f 726f 7065  deByZeroErrorope
+  - 01065d8: 7261 6e64 dc65 1000 0000 0000 436f 6e74  rand.e......Cont
+  - 01065e8: 726f 6c20 6368 6172 6163 7465 7220 666f  rol character fo
+  - 01065f8: 756e 6420 696e 2073 7472 696e 672e 454f  und in string.EO
+  - 0106608: 4620 7768 696c 6520 7061 7273 696e 6720  F while parsing 
+  - 0106618: 6120 6c69 7374 2e45 4f46 2077 6869 6c65  a list.EOF while
+  - 0106628: 2070 6172 7369 6e67 2061 6e20 6f62 6a65   parsing an obje
+  - 0106638: 6374 2e45 4f46 2077 6869 6c65 2070 6172  ct.EOF while par
+  - 0106648: 7369 6e67 2061 2073 7472 696e 672e 454f  sing a string.EO
+  - 0106658: 4620 7768 696c 6520 7061 7273 696e 6720  F while parsing 
+  - 0106668: 6120 4a53 4f4e 2076 616c 7565 2e45 7870  a JSON value.Exp
+  - 0106678: 6563 7465 6420 7468 6973 2063 6861 7261  ected this chara
+  - 0106688: 6374 6572 2074 6f20 6265 2061 2060 273a  cter to be a `':
+  - 0106698: 2760 2e45 7870 6563 7465 6420 6120 6869  '`.Expected a hi
+  - 01066a8: 6768 2073 7572 726f 6761 7465 2028 4438  gh surrogate (D8
+  - 01066b8: 3030 e280 9344 4246 4629 2e45 7870 6563  00...DBFF).Expec
+  - 01066c8: 7465 6420 7468 6973 2063 6861 7261 6374  ted this charact
+  - 01066d8: 6572 2074 6f20 6265 2065 6974 6865 7220  er to be either 
+  - 01066e8: 6120 6027 2c27 6020 6f72 6120 6027 5d27  a `','` ora `']'
+  - 01066f8: 602e 4578 7065 6374 6564 2061 206c 6f77  `.Expected a low
+  - 0106708: 2073 7572 726f 6761 7465 2028 4443 3030   surrogate (DC00
+  - 0106718: e280 9344 4646 4629 2e45 7870 6563 7465  ...DFFF).Expecte
+  - 0106728: 6420 7468 6973 2063 6861 7261 6374 6572  d this character
+  - 0106738: 2074 6f20 6265 2065 6974 6865 7220 6120   to be either a 
+  - 0106748: 6027 2c27 6020 6f72 2061 2060 277d 2760  `','` or a `'}'`
+  - 0106758: 2e45 7870 6563 7465 6420 746f 2070 6172  .Expected to par
+  - 0106768: 7365 2065 6974 6865 7220 6120 6074 7275  se either a `tru
+  - 0106778: 6560 2c20 6066 616c 7365 602c 206f 7220  e`, `false`, or 
+  - 0106788: 6120 606e 756c 6c60 2e45 7870 6563 7465  a `null`.Expecte
+  - 0106798: 6420 7468 6973 2063 6861 7261 6374 6572  d this character
+  - 01067a8: 2074 6f20 7374 6172 7420 6120 4a53 4f4e   to start a JSON
+  - 01067b8: 2076 616c 7565 2e49 6e76 616c 6964 2065   value.Invalid e
+  - 01067c8: 7363 6170 6520 7365 7175 656e 6365 2e49  scape sequence.I
+  - 01067d8: 6e76 616c 6964 206e 756d 6265 722e 496e  nvalid number.In
+  - 01067e8: 7661 6c69 6420 7479 7065 496e 7661 6c69  valid typeInvali
+  - 01067f8: 6420 756e 6963 6f64 6520 636f 6465 2070  d unicode code p
+  - 0106808: 6f69 6e74 2e4f 626a 6563 7420 6b65 7920  oint.Object key 
+  - 0106818: 6973 206e 6f74 2061 2073 7472 696e 672e  is not a string.
+  - 0106828: 466f 756e 6420 6120 6c6f 6e65 2073 7572  Found a lone sur
+  - 0106838: 726f 6761 7465 2c20 7768 6963 6820 6361  rogate, which ca
+  - 0106848: 6e20 6578 6973 7420 696e 204a 534f 4e20  n exist in JSON 
+  - 0106858: 6275 7420 6361 6e6e 6f74 2062 6520 656e  but cannot be en
+  - 0106868: 636f 6465 6420 746f 2055 5446 2d38 2e4a  coded to UTF-8.J
+  - 0106878: 534f 4e20 6861 7320 6e6f 6e2d 7768 6974  SON has non-whit
+  - 0106888: 6573 7061 6365 2074 7261 696c 696e 6720  espace trailing 
+  - 0106898: 6368 6172 6163 7465 7273 2061 6674 6572  characters after
+  - 01068a8: 2074 6865 2076 616c 7565 2e4a 534f 4e20   the value.JSON 
+  - 01068b8: 6861 7320 6120 636f 6d6d 6120 6166 7465  has a comma afte
+  - 01068c8: 7220 7468 6520 6c61 7374 2076 616c 7565  r the last value
+  - 01068d8: 2069 6e20 616e 2061 7272 6179 206f 7220   in an array or 
+  - 01068e8: 6d61 702e 4a53 4f4e 2069 7320 6e65 7374  map.JSON is nest
+  - 01068f8: 6564 2074 6f6f 2064 6565 706c 792c 2065  ed too deeply, e
+  - 0106908: 7863 6565 6465 6420 7468 6520 7265 6375  xceeded the recu
+  - 0106918: 7273 696f 6e20 6c69 6d69 742e 2f75 7372  rsion limit./usr
+  - 0106928: 2f6c 6f63 616c 2f63 6172 676f 2f72 6567  /local/cargo/reg
+  - 0106938: 6973 7472 792f 7372 632f 696e 6465 782e  istry/src/index.
+  - 0106948: 6372 6174 6573 2e69 6f2d 3666 3137 6432  crates.io-6f17d2
+  - 0106958: 3262 6261 3135 3030 3166 2f73 6572 6465  2bba15001f/serde
+  - 0106968: 2d6a 736f 6e2d 7761 736d 2d30 2e35 2e32  -json-wasm-0.5.2
+  - 0106978: 2f73 7263 2f64 652f 756e 6573 6361 7065  /src/de/unescape
+  - 0106988: 2e72 7300 2469 1000 6700 0000 2500 0000  .rs.$i..g...%...
+  - 0106998: 1500 0000 0000 0000 6174 7465 6d70 7420  ........attempt 
+  - 01069a8: 746f 2061 6464 2077 6974 6820 6f76 6572  to add with over
+  - 01069b8: 666c 6f77 4e6f 6e2d 6865 7820 4153 4349  flowNon-hex ASCI
+  - 01069c8: 4920 6368 6172 6163 7465 7220 666f 756e  I character foun
+  - 01069d8: 6400 0000 bc69 1000 1d00 0000 2469 1000  d....i......$i..
+  - 01069e8: 6700 0000 9900 0000 0e00 0000 2f75 7372  g.........../usr
+  - 01069f8: 2f6c 6f63 616c 2f63 6172 676f 2f72 6567  /local/cargo/reg
+  - 0106a08: 6973 7472 792f 7372 632f 696e 6465 782e  istry/src/index.
+  - 0106a18: 6372 6174 6573 2e69 6f2d 3666 3137 6432  crates.io-6f17d2
+  - 0106a28: 3262 6261 3135 3030 3166 2f73 6572 6465  2bba15001f/serde
+  - 0106a38: 2d6a 736f 6e2d 7761 736d 2d30 2e35 2e32  -json-wasm-0.5.2
+  - 0106a48: 2f73 7263 2f64 652f 6d6f 642e 7273 0000  /src/de/mod.rs..
+  - 0106a58: f469 1000 6200 0000 2b00 0000 0900 0000  .i..b...+.......
+  - 0106a68: f469 1000 6200 0000 8800 0000 3600 0000  .i..b.......6...
+  - 0106a78: f469 1000 6200 0000 8400 0000 2c00 0000  .i..b.......,...
+  - 0106a88: 4275 6666 6572 2069 7320 6675 6c6c 0000  Buffer is full..
+  - 0106a98: 886a 1000 0000 0000 2f75 7372 2f6c 6f63  .j....../usr/loc
+  - 0106aa8: 616c 2f63 6172 676f 2f72 6567 6973 7472  al/cargo/registr
+  - 0106ab8: 792f 7372 632f 696e 6465 782e 6372 6174  y/src/index.crat
+  - 0106ac8: 6573 2e69 6f2d 3666 3137 6432 3262 6261  es.io-6f17d22bba
+  - 0106ad8: 3135 3030 3166 2f73 6572 6465 2d6a 736f  15001f/serde-jso
+  - 0106ae8: 6e2d 7761 736d 2d30 2e35 2e32 2f73 7263  n-wasm-0.5.2/src
+  - 0106af8: 2f73 6572 2f6d 6f64 2e72 73              /ser/mod.rs
+ - segment[34] memory=0 size=161 - init i32=1075984
+  - 0106b10: 6174 7465 6d70 7420 746f 2073 7562 7472  attempt to subtr
+  - 0106b20: 6163 7420 7769 7468 206f 7665 7266 6c6f  act with overflo
+  - 0106b30: 7766 616c 7365 0000 a06a 1000 6300 0000  wfalse...j..c...
+  - 0106b40: dd00 0000 0900 0000 2f72 7573 7463 2f39  ......../rustc/9
+  - 0106b50: 6230 3039 3536 6535 3630 3039 6261 6232  b00956e56009bab2
+  - 0106b60: 6161 3135 6437 6266 6631 3039 3136 3539  aa15d7bff1091659
+  - 0106b70: 3965 3364 3664 362f 6c69 6272 6172 792f  9e3d6d6/library/
+  - 0106b80: 636f 7265 2f73 7263 2f69 7465 722f 6164  core/src/iter/ad
+  - 0106b90: 6170 7465 7273 2f65 6e75 6d65 7261 7465  apters/enumerate
+  - 0106ba0: 2e72 7300 486b 1000 5b00 0000 3100 0000  .rs.Hk..[...1...
+  - 0106bb0: 09                                       .
+ - segment[35] memory=0 size=245 - init i32=1076160
+  - 0106bc0: 6174 7465 6d70 7420 746f 2061 6464 2077  attempt to add w
+  - 0106bd0: 6974 6820 6f76 6572 666c 6f77 696e 7465  ith overflowinte
+  - 0106be0: 726e 616c 2065 7272 6f72 3a20 656e 7465  rnal error: ente
+  - 0106bf0: 7265 6420 756e 7265 6163 6861 626c 6520  red unreachable 
+  - 0106c00: 636f 6465 3a20 0000 dc6b 1000 2a00 0000  code: ...k..*...
+  - 0106c10: 2f75 7372 2f6c 6f63 616c 2f63 6172 676f  /usr/local/cargo
+  - 0106c20: 2f72 6567 6973 7472 792f 7372 632f 696e  /registry/src/in
+  - 0106c30: 6465 782e 6372 6174 6573 2e69 6f2d 3666  dex.crates.io-6f
+  - 0106c40: 3137 6432 3262 6261 3135 3030 3166 2f62  17d22bba15001f/b
+  - 0106c50: 6173 6536 342d 302e 3231 2e37 2f73 7263  ase64-0.21.7/src
+  - 0106c60: 2f65 6e67 696e 652f 6765 6e65 7261 6c5f  /engine/general_
+  - 0106c70: 7075 7270 6f73 652f 6465 636f 6465 5f73  purpose/decode_s
+  - 0106c80: 7566 6669 782e 7273 106c 1000 7800 0000  uffix.rs.l..x...
+  - 0106c90: 1d00 0000 1900 0000 106c 1000 7800 0000  .........l..x...
+  - 0106ca0: 6300 0000 1000 0000 106c 1000 7800 0000  c........l..x...
+  - 0106cb0: 9000 0000 0d                             .....
+ - segment[36] memory=0 size=628 - init i32=1076416
+  - 0106cc0: 6174 7465 6d70 7420 746f 2073 7562 7472  attempt to subtr
+  - 0106cd0: 6163 7420 7769 7468 206f 7665 7266 6c6f  act with overflo
+  - 0106ce0: 7700 0000 106c 1000 7800 0000 a300 0000  w....l..x.......
+  - 0106cf0: 1200 0000 106c 1000 7800 0000 9a00 0000  .....l..x.......
+  - 0106d00: 0900 0000 496d 706f 7373 6962 6c65 3a20  ....Impossible: 
+  - 0106d10: 6d75 7374 206f 6e6c 7920 6861 7665 2030  must only have 0
+  - 0106d20: 2074 6f20 3820 696e 7075 7420 6279 7465   to 8 input byte
+  - 0106d30: 7320 696e 206c 6173 7420 6368 756e 6b2c  s in last chunk,
+  - 0106d40: 2077 6974 6820 6e6f 2069 6e76 616c 6964   with no invalid
+  - 0106d50: 206c 656e 6774 6873 046d 1000 5400 0000   lengths.m..T...
+  - 0106d60: 106c 1000 7800 0000 8500 0000 0e00 0000  .l..x...........
+  - 0106d70: 106c 1000 7800 0000 5600 0000 1500 0000  .l..x...V.......
+  - 0106d80: 106c 1000 7800 0000 5900 0000 3100 0000  .l..x...Y...1...
+  - 0106d90: 106c 1000 7800 0000 4d00 0000 1100 0000  .l..x...M.......
+  - 0106da0: 106c 1000 7800 0000 4300 0000 0d00 0000  .l..x...C.......
+  - 0106db0: 106c 1000 7800 0000 2e00 0000 2900 0000  .l..x.......)...
+  - 0106dc0: 2f75 7372 2f6c 6f63 616c 2f63 6172 676f  /usr/local/cargo
+  - 0106dd0: 2f72 6567 6973 7472 792f 7372 632f 696e  /registry/src/in
+  - 0106de0: 6465 782e 6372 6174 6573 2e69 6f2d 3666  dex.crates.io-6f
+  - 0106df0: 3137 6432 3262 6261 3135 3030 3166 2f62  17d22bba15001f/b
+  - 0106e00: 6173 6536 342d 302e 3231 2e37 2f73 7263  ase64-0.21.7/src
+  - 0106e10: 2f65 6e63 6f64 652e 7273 0000 c06d 1000  /encode.rs...m..
+  - 0106e20: 5a00 0000 8a00 0000 0900 0000 496e 7661  Z...........Inva
+  - 0106e30: 6c69 6420 6279 7465 202c 206f 6666 7365  lid byte , offse
+  - 0106e40: 7420 2e00 2c6e 1000 0d00 0000 396e 1000  t ..,n......9n..
+  - 0106e50: 0900 0000 426e 1000 0100 0000 456e 636f  ....Bn......Enco
+  - 0106e60: 6465 6420 7465 7874 2063 616e 6e6f 7420  ded text cannot 
+  - 0106e70: 6861 7665 2061 2036 2d62 6974 2072 656d  have a 6-bit rem
+  - 0106e80: 6169 6e64 6572 2e49 6e76 616c 6964 206c  ainder.Invalid l
+  - 0106e90: 6173 7420 7379 6d62 6f6c 2000 876e 1000  ast symbol ..n..
+  - 0106ea0: 1400 0000 396e 1000 0900 0000 426e 1000  ....9n......Bn..
+  - 0106eb0: 0100 0000 496e 7661 6c69 6420 7061 6464  ....Invalid padd
+  - 0106ec0: 696e 672f 7573 722f 6c6f 6361 6c2f 6361  ing/usr/local/ca
+  - 0106ed0: 7267 6f2f 7265 6769 7374 7279 2f73 7263  rgo/registry/src
+  - 0106ee0: 2f69 6e64 6578 2e63 7261 7465 732e 696f  /index.crates.io
+  - 0106ef0: 2d36 6631 3764 3232 6262 6131 3530 3031  -6f17d22bba15001
+  - 0106f00: 662f 6261 7365 3634 2d30 2e32 312e 372f  f/base64-0.21.7/
+  - 0106f10: 7372 632f 656e 6769 6e65 2f67 656e 6572  src/engine/gener
+  - 0106f20: 616c 5f70 7572 706f 7365 2f64 6563 6f64  al_purpose/decod
+  - 0106f30: 652e 7273                                e.rs
+ - segment[37] memory=0 size=49 - init i32=1077056
+  - 0106f40: 6174 7465 6d70 7420 746f 2073 7562 7472  attempt to subtr
+  - 0106f50: 6163 7420 7769 7468 206f 7665 7266 6c6f  act with overflo
+  - 0106f60: 7700 0000 c36e 1000 7100 0000 7200 0000  w....n..q...r...
+  - 0106f70: 37                                       7
+ - segment[38] memory=0 size=3100 - init i32=1077120
+  - 0106f80: 6174 7465 6d70 7420 746f 2061 6464 2077  attempt to add w
+  - 0106f90: 6974 6820 6f76 6572 666c 6f77 c36e 1000  ith overflow.n..
+  - 0106fa0: 7100 0000 7200 0000 2900 0000 c36e 1000  q...r...)....n..
+  - 0106fb0: 7100 0000 7300 0000 2f00 0000 c36e 1000  q...s.../....n..
+  - 0106fc0: 7100 0000 9000 0000 1100 0000 c36e 1000  q............n..
+  - 0106fd0: 7100 0000 9900 0000 2900 0000 c36e 1000  q.......)....n..
+  - 0106fe0: 7100 0000 9900 0000 1b00 0000 c36e 1000  q............n..
+  - 0106ff0: 7100 0000 9d00 0000 2900 0000 c36e 1000  q.......)....n..
+  - 0107000: 7100 0000 9d00 0000 2800 0000 c36e 1000  q.......(....n..
+  - 0107010: 7100 0000 9d00 0000 1900 0000 c36e 1000  q............n..
+  - 0107020: 7100 0000 a200 0000 1100 0000 c36e 1000  q............n..
+  - 0107030: 7100 0000 b000 0000 1300 0000 c36e 1000  q............n..
+  - 0107040: 7100 0000 b300 0000 2700 0000 c36e 1000  q.......'....n..
+  - 0107050: 7100 0000 b300 0000 1800 0000 c36e 1000  q............n..
+  - 0107060: 7100 0000 b600 0000 0900 0000 c36e 1000  q............n..
+  - 0107070: 7100 0000 da00 0000 1f00 0000 c36e 1000  q............n..
+  - 0107080: 7100 0000 e000 0000 1f00 0000 c36e 1000  q............n..
+  - 0107090: 7100 0000 e900 0000 1f00 0000 c36e 1000  q............n..
+  - 01070a0: 7100 0000 f200 0000 1f00 0000 c36e 1000  q............n..
+  - 01070b0: 7100 0000 fb00 0000 1f00 0000 c36e 1000  q............n..
+  - 01070c0: 7100 0000 0401 0000 1f00 0000 c36e 1000  q............n..
+  - 01070d0: 7100 0000 0d01 0000 1f00 0000 c36e 1000  q............n..
+  - 01070e0: 7100 0000 1601 0000 1f00 0000 c36e 1000  q............n..
+  - 01070f0: 7100 0000 1901 0000 0d00 0000 c36e 1000  q............n..
+  - 0107100: 7100 0000 1001 0000 0d00 0000 c36e 1000  q............n..
+  - 0107110: 7100 0000 0701 0000 0d00 0000 c36e 1000  q............n..
+  - 0107120: 7100 0000 fe00 0000 0d00 0000 c36e 1000  q............n..
+  - 0107130: 7100 0000 f500 0000 0d00 0000 c36e 1000  q............n..
+  - 0107140: 7100 0000 ec00 0000 0d00 0000 c36e 1000  q............n..
+  - 0107150: 7100 0000 e300 0000 0d00 0000 2f75 7372  q.........../usr
+  - 0107160: 2f6c 6f63 616c 2f63 6172 676f 2f72 6567  /local/cargo/reg
+  - 0107170: 6973 7472 792f 7372 632f 696e 6465 782e  istry/src/index.
+  - 0107180: 6372 6174 6573 2e69 6f2d 3666 3137 6432  crates.io-6f17d2
+  - 0107190: 3262 6261 3135 3030 3166 2f62 6173 6536  2bba15001f/base6
+  - 01071a0: 342d 302e 3231 2e37 2f73 7263 2f65 6e67  4-0.21.7/src/eng
+  - 01071b0: 696e 652f 6765 6e65 7261 6c5f 7075 7270  ine/general_purp
+  - 01071c0: 6f73 652f 6d6f 642e 7273 0000 5c71 1000  ose/mod.rs..\q..
+  - 01071d0: 6e00 0000 9600 0000 0d00 0000 5c71 1000  n...........\q..
+  - 01071e0: 6e00 0000 9800 0000 4600 0000 5c71 1000  n.......F...\q..
+  - 01071f0: 6e00 0000 9800 0000 4000 0000 5c71 1000  n.......@...\q..
+  - 0107200: 6e00 0000 9700 0000 0d00 0000 5c71 1000  n...........\q..
+  - 0107210: 6e00 0000 9a00 0000 0d00 0000 5c71 1000  n...........\q..
+  - 0107220: 6e00 0000 9e00 0000 0d00 0000 5c71 1000  n...........\q..
+  - 0107230: 6e00 0000 9f00 0000 0d00 0000 5c71 1000  n...........\q..
+  - 0107240: 6e00 0000 8700 0000 3300 0000 5c71 1000  n.......3...\q..
+  - 0107250: 6e00 0000 8700 0000 2500 0000 5c71 1000  n.......%...\q..
+  - 0107260: 6e00 0000 8800 0000 3a00 0000 5c71 1000  n.......:...\q..
+  - 0107270: 6e00 0000 8800 0000 2b00 0000 5c71 1000  n.......+...\q..
+  - 0107280: 6e00 0000 4000 0000 1b00 0000 5c71 1000  n...@.......\q..
+  - 0107290: 6e00 0000 4200 0000 2f00 0000 5c71 1000  n...B.../...\q..
+  - 01072a0: 6e00 0000 4200 0000 2000 0000 6065 7870  n...B... ...`exp
+  - 01072b0: 6c69 6369 7420 7061 6e69 632f 7573 722f  licit panic/usr/
+  - 01072c0: 6c6f 6361 6c2f 6361 7267 6f2f 7265 6769  local/cargo/regi
+  - 01072d0: 7374 7279 2f73 7263 2f69 6e64 6578 2e63  stry/src/index.c
+  - 01072e0: 7261 7465 732e 696f 2d36 6631 3764 3232  rates.io-6f17d22
+  - 01072f0: 6262 6131 3530 3031 662f 7365 7264 652d  bba15001f/serde-
+  - 0107300: 312e 302e 3230 392f 7372 632f 6465 2f6d  1.0.209/src/de/m
+  - 0107310: 6f64 2e72 7300 0000 bb72 1000 5a00 0000  od.rs....r..Z...
+  - 0107320: ec08 0000 1200 0000 ac72 1000 0100 0000  .........r......
+  - 0107330: ac72 1000 0100 0000 6020 6f72 2060 0000  .r......` or `..
+  - 0107340: ac72 1000 0100 0000 3873 1000 0600 0000  .r......8s......
+  - 0107350: ac72 1000 0100 0000 6f6e 6520 6f66 202c  .r......one of ,
+  - 0107360: 2000 0000 e300 0000 0800 0000 0400 0000   ...............
+  - 0107370: e400 0000 e500 0000 e300 0000 0800 0000  ................
+  - 0107380: 0400 0000 e600 0000 e800 0000 0c00 0000  ................
+  - 0107390: 0400 0000 e900 0000 ea00 0000 eb00 0000  ................
+  - 01073a0: 2f72 7573 742f 6465 7073 2f64 6c6d 616c  /rust/deps/dlmal
+  - 01073b0: 6c6f 632d 302e 322e 362f 7372 632f 646c  loc-0.2.6/src/dl
+  - 01073c0: 6d61 6c6c 6f63 2e72 7361 7373 6572 7469  malloc.rsasserti
+  - 01073d0: 6f6e 2066 6169 6c65 643a 2070 7369 7a65  on failed: psize
+  - 01073e0: 203e 3d20 7369 7a65 202b 206d 696e 5f6f   >= size + min_o
+  - 01073f0: 7665 7268 6561 6400 a073 1000 2900 0000  verhead..s..)...
+  - 0107400: a804 0000 0900 0000 6173 7365 7274 696f  ........assertio
+  - 0107410: 6e20 6661 696c 6564 3a20 7073 697a 6520  n failed: psize 
+  - 0107420: 3c3d 2073 697a 6520 2b20 6d61 785f 6f76  <= size + max_ov
+  - 0107430: 6572 6865 6164 0000 a073 1000 2900 0000  erhead...s..)...
+  - 0107440: ae04 0000 0d00 0000 6d65 6d6f 7279 2061  ........memory a
+  - 0107450: 6c6c 6f63 6174 696f 6e20 6f66 2020 6279  llocation of  by
+  - 0107460: 7465 7320 6661 696c 6564 0000 4874 1000  tes failed..Ht..
+  - 0107470: 1500 0000 5d74 1000 0d00 0000 6c69 6272  ....]t......libr
+  - 0107480: 6172 792f 7374 642f 7372 632f 616c 6c6f  ary/std/src/allo
+  - 0107490: 632e 7273 7c74 1000 1800 0000 6201 0000  c.rs|t......b...
+  - 01074a0: 0900 0000 6361 6e6e 6f74 206d 6f64 6966  ....cannot modif
+  - 01074b0: 7920 7468 6520 7061 6e69 6320 686f 6f6b  y the panic hook
+  - 01074c0: 2066 726f 6d20 6120 7061 6e69 636b 696e   from a panickin
+  - 01074d0: 6720 7468 7265 6164 a474 1000 3400 0000  g thread.t..4...
+  - 01074e0: 6c69 6272 6172 792f 7374 642f 7372 632f  library/std/src/
+  - 01074f0: 7061 6e69 636b 696e 672e 7273 e074 1000  panicking.rs.t..
+  - 0107500: 1c00 0000 8700 0000 0900 0000 e074 1000  .............t..
+  - 0107510: 1c00 0000 8402 0000 1e00 0000 e800 0000  ................
+  - 0107520: 0c00 0000 0400 0000 ec00 0000 ed00 0000  ................
+  - 0107530: 0800 0000 0400 0000 ee00 0000 ed00 0000  ................
+  - 0107540: 0800 0000 0400 0000 ef00 0000 f000 0000  ................
+  - 0107550: f100 0000 1000 0000 0400 0000 f200 0000  ................
+  - 0107560: f300 0000 f400 0000 0000 0000 0100 0000  ................
+  - 0107570: f500 0000 4861 7368 2074 6162 6c65 2063  ....Hash table c
+  - 0107580: 6170 6163 6974 7920 6f76 6572 666c 6f77  apacity overflow
+  - 0107590: 7475 1000 1c00 0000 2f72 7573 742f 6465  tu....../rust/de
+  - 01075a0: 7073 2f68 6173 6862 726f 776e 2d30 2e31  ps/hashbrown-0.1
+  - 01075b0: 342e 332f 7372 632f 7261 772f 6d6f 642e  4.3/src/raw/mod.
+  - 01075c0: 7273 0000 9875 1000 2a00 0000 5600 0000  rs...u..*...V...
+  - 01075d0: 2800 0000 4572 726f 7200 0000 f600 0000  (...Error.......
+  - 01075e0: 0c00 0000 0400 0000 f700 0000 f800 0000  ................
+  - 01075f0: f900 0000 6361 7061 6369 7479 206f 7665  ....capacity ove
+  - 0107600: 7266 6c6f 7700 0000 f475 1000 1100 0000  rflow....u......
+  - 0107610: 6c69 6272 6172 792f 616c 6c6f 632f 7372  library/alloc/sr
+  - 0107620: 632f 7261 775f 7665 632e 7273 1076 1000  c/raw_vec.rs.v..
+  - 0107630: 1c00 0000 1900 0000 0500 0000 6120 666f  ............a fo
+  - 0107640: 726d 6174 7469 6e67 2074 7261 6974 2069  rmatting trait i
+  - 0107650: 6d70 6c65 6d65 6e74 6174 696f 6e20 7265  mplementation re
+  - 0107660: 7475 726e 6564 2061 6e20 6572 726f 7200  turned an error.
+  - 0107670: fa00 0000 0000 0000 0100 0000 fb00 0000  ................
+  - 0107680: 6c69 6272 6172 792f 616c 6c6f 632f 7372  library/alloc/sr
+  - 0107690: 632f 666d 742e 7273 8076 1000 1800 0000  c/fmt.rs.v......
+  - 01076a0: 7902 0000 2000 0000 efbf bd29 2920 7368  y... ......)) sh
+  - 01076b0: 6f75 6c64 2062 6520 3c3d 206c 656e 2028  ould be <= len (
+  - 01076c0: 6973 2060 6174 6020 7370 6c69 7420 696e  is `at` split in
+  - 01076d0: 6465 7820 2869 7320 c376 1000 1500 0000  dex (is .v......
+  - 01076e0: ac76 1000 1700 0000 ab76 1000 0100 0000  .v.......v......
+  - 01076f0: 6361 6e6e 6f74 2070 6172 7365 2069 6e74  cannot parse int
+  - 0107700: 6567 6572 2066 726f 6d20 656d 7074 7920  eger from empty 
+  - 0107710: 7374 7269 6e67 696e 7661 6c69 6420 6469  stringinvalid di
+  - 0107720: 6769 7420 666f 756e 6420 696e 2073 7472  git found in str
+  - 0107730: 696e 676e 756d 6265 7220 746f 6f20 6c61  ingnumber too la
+  - 0107740: 7267 6520 746f 2066 6974 2069 6e20 7461  rge to fit in ta
+  - 0107750: 7267 6574 2074 7970 656e 756d 6265 7220  rget typenumber 
+  - 0107760: 746f 6f20 736d 616c 6c20 746f 2066 6974  too small to fit
+  - 0107770: 2069 6e20 7461 7267 6574 2074 7970 656e   in target typen
+  - 0107780: 756d 6265 7220 776f 756c 6420 6265 207a  umber would be z
+  - 0107790: 6572 6f20 666f 7220 6e6f 6e2d 7a65 726f  ero for non-zero
+  - 01077a0: 2074 7970 656c 6962 7261 7279 2f63 6f72   typelibrary/cor
+  - 01077b0: 652f 7372 632f 666d 742f 6d6f 642e 7273  e/src/fmt/mod.rs
+  - 01077c0: 292e 2e30 3132 3334 3536 3738 3961 6263  )..0123456789abc
+  - 01077d0: 6465 6600 f076 1000 0000 0000 3a5b 6361  def..v......:[ca
+  - 01077e0: 6c6c 6564 2060 4f70 7469 6f6e 3a3a 756e  lled `Option::un
+  - 01077f0: 7772 6170 2829 6020 6f6e 2061 2060 4e6f  wrap()` on a `No
+  - 0107800: 6e65 6020 7661 6c75 6500 0000 f076 1000  ne` value....v..
+  - 0107810: 0000 0000 dc77 1000 0100 0000 dc77 1000  .....w.......w..
+  - 0107820: 0100 0000 7061 6e69 636b 6564 2061 7420  ....panicked at 
+  - 0107830: 3a0a 0000 0101 0000 0000 0000 0100 0000  :...............
+  - 0107840: 0201 0000 696e 6465 7820 6f75 7420 6f66  ....index out of
+  - 0107850: 2062 6f75 6e64 733a 2074 6865 206c 656e   bounds: the len
+  - 0107860: 2069 7320 2062 7574 2074 6865 2069 6e64   is  but the ind
+  - 0107870: 6578 2069 7320 0000 4478 1000 2000 0000  ex is ..Dx.. ...
+  - 0107880: 6478 1000 1200 0000 3a20 0000 f076 1000  dx......: ...v..
+  - 0107890: 0000 0000 8878 1000 0200 0000 0301 0000  .....x..........
+  - 01078a0: 0c00 0000 0400 0000 0401 0000 0501 0000  ................
+  - 01078b0: 0601 0000 2020 2020 207b 202c 2020 7b0a  ....     { ,  {.
+  - 01078c0: 2c0a 7d20 7d28 280a 2c0a 5d6c 6962 7261  ,.} }((.,.]libra
+  - 01078d0: 7279 2f63 6f72 652f 7372 632f 666d 742f  ry/core/src/fmt/
+  - 01078e0: 6e75 6d2e 7273 0000 cb78 1000 1b00 0000  num.rs...x......
+  - 01078f0: 6900 0000 1700 0000 3078 3030 3031 3032  i.......0x000102
+  - 0107900: 3033 3034 3035 3036 3037 3038 3039 3130  0304050607080910
+  - 0107910: 3131 3132 3133 3134 3135 3136 3137 3138  1112131415161718
+  - 0107920: 3139 3230 3231 3232 3233 3234 3235 3236  1920212223242526
+  - 0107930: 3237 3238 3239 3330 3331 3332 3333 3334  2728293031323334
+  - 0107940: 3335 3336 3337 3338 3339 3430 3431 3432  3536373839404142
+  - 0107950: 3433 3434 3435 3436 3437 3438 3439 3530  4344454647484950
+  - 0107960: 3531 3532 3533 3534 3535 3536 3537 3538  5152535455565758
+  - 0107970: 3539 3630 3631 3632 3633 3634 3635 3636  5960616263646566
+  - 0107980: 3637 3638 3639 3730 3731 3732 3733 3734  6768697071727374
+  - 0107990: 3735 3736 3737 3738 3739 3830 3831 3832  7576777879808182
+  - 01079a0: 3833 3834 3835 3836 3837 3838 3839 3930  8384858687888990
+  - 01079b0: 3931 3932 3933 3934 3935 3936 3937 3938  9192939495969798
+  - 01079c0: 3939 6173 7365 7274 696f 6e20 6661 696c  99assertion fail
+  - 01079d0: 6564 3a20 2a63 7572 7220 3e20 3139 0000  ed: *curr > 19..
+  - 01079e0: cb78 1000 1b00 0000 ef01 0000 0500 0000  .x..............
+  - 01079f0: fc00 0000 a577 1000 1b00 0000 5c09 0000  .....w......\...
+  - 0107a00: 1a00 0000 a577 1000 1b00 0000 5509 0000  .....w......U...
+  - 0107a10: 2200 0000 7261 6e67 6520 7374 6172 7420  "...range start 
+  - 0107a20: 696e 6465 7820 206f 7574 206f 6620 7261  index  out of ra
+  - 0107a30: 6e67 6520 666f 7220 736c 6963 6520 6f66  nge for slice of
+  - 0107a40: 206c 656e 6774 6820 147a 1000 1200 0000   length .z......
+  - 0107a50: 267a 1000 2200 0000 7261 6e67 6520 656e  &z.."...range en
+  - 0107a60: 6420 696e 6465 7820 587a 1000 1000 0000  d index Xz......
+  - 0107a70: 267a 1000 2200 0000 736c 6963 6520 696e  &z.."...slice in
+  - 0107a80: 6465 7820 7374 6172 7473 2061 7420 2062  dex starts at  b
+  - 0107a90: 7574 2065 6e64 7320 6174 2000 787a 1000  ut ends at .xz..
+  - 0107aa0: 1600 0000 8e7a 1000 0d00 0000 696e 7661  .....z......inva
+  - 0107ab0: 6c69 6420 7574 662d 3820 7365 7175 656e  lid utf-8 sequen
+  - 0107ac0: 6365 206f 6620 2062 7974 6573 2066 726f  ce of  bytes fro
+  - 0107ad0: 6d20 696e 6465 7820 ac7a 1000 1a00 0000  m index .z......
+  - 0107ae0: c67a 1000 1200 0000 696e 636f 6d70 6c65  .z......incomple
+  - 0107af0: 7465 2075 7466 2d38 2062 7974 6520 7365  te utf-8 byte se
+  - 0107b00: 7175 656e 6365 2066 726f 6d20 696e 6465  quence from inde
+  - 0107b10: 7820 0000 e87a 1000 2a00 0000 0101 0101  x ...z..*.......
+  - 0107b20: 0101 0101 0101 0101 0101 0101 0101 0101  ................
+  - 0107b30: 0101 0101 0101 0101 0101 0101 0101 0101  ................
+  - 0107b40: 0101 0101 0101 0101 0101 0101 0101 0101  ................
+  - 0107b50: 0101 0101 0101 0101 0101 0101 0101 0101  ................
+  - 0107b60: 0101 0101 0101 0101 0101 0101 0101 0101  ................
+  - 0107b70: 0101 0101 0101 0101 0101 0101 0101 0101  ................
+  - 0107b80: 0101 0101 0101 0101 0101 0101 0101 0101  ................
+  - 0107b90: 0101 0101 0101 0101 0101 0101            ............
+ - segment[39] memory=0 size=51 - init i32=1080286
+  - 0107bde: 0202 0202 0202 0202 0202 0202 0202 0202  ................
+  - 0107bee: 0202 0202 0202 0202 0202 0202 0202 0303  ................
+  - 0107bfe: 0303 0303 0303 0303 0303 0303 0303 0404  ................
+  - 0107c0e: 0404 04                                  ...
+ - segment[40] memory=0 size=2782 - init i32=1080349
+  - 0107c1d: 5b2e 2e2e 5d62 6567 696e 203c 3d20 656e  [...]begin <= en
+  - 0107c2d: 6420 2820 3c3d 2029 2077 6865 6e20 736c  d ( <= ) when sl
+  - 0107c3d: 6963 696e 6720 6060 0000 0022 7c10 000e  icing ``..."|...
+  - 0107c4d: 0000 0030 7c10 0004 0000 0034 7c10 0010  ...0|......4|...
+  - 0107c5d: 0000 0044 7c10 0001 0000 0062 7974 6520  ...D|......byte 
+  - 0107c6d: 696e 6465 7820 2069 7320 6e6f 7420 6120  index  is not a 
+  - 0107c7d: 6368 6172 2062 6f75 6e64 6172 793b 2069  char boundary; i
+  - 0107c8d: 7420 6973 2069 6e73 6964 6520 2028 6279  t is inside  (by
+  - 0107c9d: 7465 7320 2920 6f66 2060 0068 7c10 000b  tes ) of `.h|...
+  - 0107cad: 0000 0073 7c10 0026 0000 0099 7c10 0008  ...s|..&....|...
+  - 0107cbd: 0000 00a1 7c10 0006 0000 0044 7c10 0001  ....|......D|...
+  - 0107ccd: 0000 0020 6973 206f 7574 206f 6620 626f  ... is out of bo
+  - 0107cdd: 756e 6473 206f 6620 6000 0068 7c10 000b  unds of `..h|...
+  - 0107ced: 0000 00d0 7c10 0016 0000 0044 7c10 0001  ....|......D|...
+  - 0107cfd: 0000 006c 6962 7261 7279 2f63 6f72 652f  ...library/core/
+  - 0107d0d: 7372 632f 7374 722f 6d6f 642e 7273 0000  src/str/mod.rs..
+  - 0107d1d: 7d10 001b 0000 000d 0100 002c 0000 006c  }..........,...l
+  - 0107d2d: 6962 7261 7279 2f63 6f72 652f 7372 632f  ibrary/core/src/
+  - 0107d3d: 756e 6963 6f64 652f 7072 696e 7461 626c  unicode/printabl
+  - 0107d4d: 652e 7273 0000 002c 7d10 0025 0000 001a  e.rs...,}..%....
+  - 0107d5d: 0000 0036 0000 002c 7d10 0025 0000 000a  ...6...,}..%....
+  - 0107d6d: 0000 002b 0000 0000 0601 0103 0104 0205  ...+............
+  - 0107d7d: 0707 0208 0809 020a 050b 020e 0410 0111  ................
+  - 0107d8d: 0212 0513 1114 0115 0217 0219 0d1c 051d  ................
+  - 0107d9d: 081f 0124 016a 046b 02af 03b1 02bc 02cf  ...$.j.k........
+  - 0107dad: 02d1 02d4 0cd5 09d6 02d7 02da 01e0 05e1  ................
+  - 0107dbd: 02e7 04e8 02ee 20f0 04f8 02fa 03fb 010c  ...... .........
+  - 0107dcd: 273b 3e4e 4f8f 9e9e 9f7b 8b93 96a2 b2ba  ';>NO....{......
+  - 0107ddd: 86b1 0607 0936 3d3e 56f3 d0d1 0414 1836  .....6=>V......6
+  - 0107ded: 3756 577f aaae afbd 35e0 1287 898e 9e04  7VW.....5.......
+  - 0107dfd: 0d0e 1112 2931 343a 4546 494a 4e4f 6465  ....)14:EFIJNOde
+  - 0107e0d: 5cb6 b71b 1c07 080a 0b14 1736 393a a8a9  \..........69:..
+  - 0107e1d: d8d9 0937 9091 a807 0a3b 3e66 698f 9211  ...7.....;>fi...
+  - 0107e2d: 6f5f bfee ef5a 62f4 fcff 5354 9a9b 2e2f  o_...Zb...ST.../
+  - 0107e3d: 2728 559d a0a1 a3a4 a7a8 adba bcc4 060b  '(U.............
+  - 0107e4d: 0c15 1d3a 3f45 51a6 a7cc cda0 0719 1a22  ...:?EQ........"
+  - 0107e5d: 253e 3fe7 ecef ffc5 c604 2023 2526 2833  %>?....... #%&(3
+  - 0107e6d: 383a 484a 4c50 5355 5658 5a5c 5e60 6365  8:HJLPSUVXZ\^`ce
+  - 0107e7d: 666b 7378 7d7f 8aa4 aaaf b0c0 d0ae af6e  fksx}..........n
+  - 0107e8d: 6fbe 935e 227b 0503 042d 0366 0301 2f2e  o..^"{...-.f../.
+  - 0107e9d: 8082 1d03 310f 1c04 2409 1e05 2b05 4404  ....1...$...+.D.
+  - 0107ead: 0e2a 80aa 0624 0424 0428 0834 0b4e 4381  .*...$.$.(.4.NC.
+  - 0107ebd: 3709 160a 0818 3b45 3903 6308 0930 1605  7.....;E9.c..0..
+  - 0107ecd: 2103 1b05 0140 3804 4b05 2f04 0a07 0907  !....@8.K./.....
+  - 0107edd: 4020 2704 0c09 3603 3a05 1a07 040c 0750  @ '...6.:......P
+  - 0107eed: 4937 330d 3307 2e08 0a81 2652 4b2b 082a  I73.3.....&RK+.*
+  - 0107efd: 161a 261c 1417 094e 0424 0944 0d19 070a  ..&....N.$.D....
+  - 0107f0d: 0648 0827 0975 0b42 3e2a 063b 050a 0651  .H.'.u.B>*.;...Q
+  - 0107f1d: 0601 0510 0305 808b 621e 4808 0a80 a65e  ........b.H....^
+  - 0107f2d: 2245 0b0a 060d 133a 060a 362c 0417 80b9  "E.....:..6,....
+  - 0107f3d: 3c64 530c 4809 0a46 451b 4808 530d 4907  <dS.H..FE.H.S.I.
+  - 0107f4d: 0a80 f646 0a1d 0347 4937 030e 080a 0639  ...F...GI7.....9
+  - 0107f5d: 070a 8136 1907 3b03 1c56 010f 320d 839b  ...6..;..V..2...
+  - 0107f6d: 6675 0b80 c48a 4c63 0d84 3010 168f aa82  fu....Lc..0.....
+  - 0107f7d: 47a1 b982 3907 2a04 5c06 260a 460a 2805  G...9.*.\.&.F.(.
+  - 0107f8d: 1382 b05b 654b 0439 0711 4005 0b02 0e97  ...[eK.9..@.....
+  - 0107f9d: f808 84d6 2a09 a2e7 8133 0f01 1d06 0e04  ....*....3......
+  - 0107fad: 0881 8c89 046b 050d 0309 0710 9260 4709  .....k.......`G.
+  - 0107fbd: 743c 80f6 0a73 0870 1546 7a14 0c14 0c57  t<...s.p.Fz....W
+  - 0107fcd: 0919 8087 8147 0385 420f 1584 501f 0606  .....G..B...P...
+  - 0107fdd: 80d5 2b05 3e21 0170 2d03 1a04 0281 401f  ..+.>!.p-.....@.
+  - 0107fed: 113a 0501 81d0 2a82 e680 f729 4c04 0a04  .:....*....)L...
+  - 0107ffd: 0283 1144 4c3d 80c2 3c06 0104 5505 1b34  ...DL=..<...U..4
+  - 010800d: 0281 0e2c 0464 0c56 0a80 ae38 1d0d 2c04  ...,.d.V...8..,.
+  - 010801d: 0907 020e 0680 9a83 d804 1103 0d03 7704  ..............w.
+  - 010802d: 5f06 0c04 010f 0c04 3808 0a06 2808 224e  _.......8...(."N
+  - 010803d: 8154 0c1d 0309 0736 080e 0409 0709 0780  .T.....6........
+  - 010804d: cb25 0a84 0600 0103 0505 0606 0207 0608  .%..............
+  - 010805d: 0709 110a 1c0b 190c 1a0d 100e 0c0f 0410  ................
+  - 010806d: 0312 1213 0916 0117 0418 0119 031a 071b  ................
+  - 010807d: 011c 021f 1620 032b 032d 0b2e 0130 0331  ..... .+.-...0.1
+  - 010808d: 0232 01a7 02a9 02aa 04ab 08fa 02fb 05fd  .2..............
+  - 010809d: 02fe 03ff 09ad 7879 8b8d a230 5758 8b8c  ......xy...0WX..
+  - 01080ad: 901c dd0e 0f4b 4cfb fc2e 2f3f 5c5d 5fe2  .....KL.../?\]_.
+  - 01080bd: 848d 8e91 92a9 b1ba bbc5 c6c9 cade e4e5  ................
+  - 01080cd: ff00 0411 1229 3134 373a 3b3d 494a 5d84  .....)147:;=IJ].
+  - 01080dd: 8e92 a9b1 b4ba bbc6 cace cfe4 e500 040d  ................
+  - 01080ed: 0e11 1229 3134 3a3b 4546 494a 5e64 6584  ...)14:;EFIJ^de.
+  - 01080fd: 919b 9dc9 cecf 0d11 293a 3b45 4957 5b5c  ........):;EIW[\
+  - 010810d: 5e5f 6465 8d91 a9b4 babb c5c9 dfe4 e5f0  ^_de............
+  - 010811d: 0d11 4549 6465 8084 b2bc bebf d5d7 f0f1  ..EIde..........
+  - 010812d: 8385 8ba4 a6be bfc5 c7cf dadb 4898 bdcd  ............H...
+  - 010813d: c6ce cf49 4e4f 5759 5e5f 898e 8fb1 b6b7  ...INOWY^_......
+  - 010814d: bfc1 c6c7 d711 1617 5b5c f6f7 feff 806d  ........[\.....m
+  - 010815d: 71de df0e 1f6e 6f1c 1d5f 7d7e aeaf 7fbb  q....no.._}~....
+  - 010816d: bc16 171e 1f46 474e 4f58 5a5c 5e7e 7fb5  .....FGNOXZ\^~..
+  - 010817d: c5d4 d5dc f0f1 f572 738f 7475 9626 2e2f  .......rs.tu.&./
+  - 010818d: a7af b7bf c7cf d7df 9a40 9798 308f 1fd2  .........@..0...
+  - 010819d: d4ce ff4e 4f5a 5b07 080f 1027 2fee ef6e  ...NOZ[....'/..n
+  - 01081ad: 6f37 3d3f 4245 9091 5367 75c8 c9d0 d1d8  o7=?BE..Sgu.....
+  - 01081bd: d9e7 feff 0020 5f22 82df 0482 4408 1b04  ..... _"....D...
+  - 01081cd: 0611 81ac 0e80 ab05 1f09 811b 0319 0801  ................
+  - 01081dd: 042f 0434 0407 0301 0706 0711 0a50 0f12  ./.4.........P..
+  - 01081ed: 0755 0703 041c 0a09 0308 0307 0302 0303  .U..............
+  - 01081fd: 030c 0405 030b 0601 0e15 054e 071b 0757  ...........N...W
+  - 010820d: 0702 0617 0c50 0443 032d 0301 0411 060f  .....P.C.-......
+  - 010821d: 0c3a 041d 255f 206d 046a 2580 c805 82b0  .:..%_ m.j%.....
+  - 010822d: 031a 0682 fd03 5907 1609 1809 140c 140c  ......Y.........
+  - 010823d: 6a06 0a06 1a06 5907 2b05 460a 2c04 0c04  j.....Y.+.F.,...
+  - 010824d: 0103 310b 2c04 1a06 0b03 80ac 060a 062f  ..1.,........../
+  - 010825d: 314d 0380 a408 3c03 0f03 3c07 3808 2b05  1M....<...<.8.+.
+  - 010826d: 82ff 1118 082f 112d 0321 0f21 0f80 8c04  ...../.-.!.!....
+  - 010827d: 8297 190b 1588 9405 2f05 3b07 020e 1809  ......../.;.....
+  - 010828d: 80be 2274 0c80 d61a 0c05 80ff 0580 df0c  .."t............
+  - 010829d: f29d 0337 0981 5c14 80b8 0880 cb05 0a18  ...7..\.........
+  - 01082ad: 3b03 0a06 3808 4608 0c06 740b 1e03 5a04  ;...8.F...t...Z.
+  - 01082bd: 5909 8083 181c 0a16 094c 0480 8a06 aba4  Y........L......
+  - 01082cd: 0c17 0431 a104 81da 2607 0c05 0580 a610  ...1....&.......
+  - 01082dd: 81f5 0701 202a 064c 0480 8d04 80be 031b  .... *.L........
+  - 01082ed: 030f 0d6c 6962 7261 7279 2f63 6f72 652f  ...library/core/
+  - 01082fd: 7372 632f 756e 6963 6f64 652f 756e 6963  src/unicode/unic
+  - 010830d: 6f64 655f 6461 7461 2e72 73f0 8210 0028  ode_data.rs....(
+  - 010831d: 0000 0050 0000 0028 0000 00f0 8210 0028  ...P...(.......(
+  - 010832d: 0000 005c 0000 0016 0000 006c 6962 7261  ...\.......libra
+  - 010833d: 7279 2f63 6f72 652f 7372 632f 6573 6361  ry/core/src/esca
+  - 010834d: 7065 2e72 7300 0038 8310 001a 0000 0038  pe.rs..8.......8
+  - 010835d: 0000 000b 0000 005c 757b 0038 8310 001a  .......\u{.8....
+  - 010836d: 0000 0066 0000 0023 0000 0000 0300 0083  ...f...#........
+  - 010837d: 0420 0091 0560 005d 13a0 0012 1720 1f0c  . ...`.]..... ..
+  - 010838d: 2060 1fef 2ca0 2b2a 3020 2c6f a6e0 2c02   `..,.+*0 ,o..,.
+  - 010839d: a860 2d1e fb60 2e00 fe20 369e ff60 36fd  .`-..`... 6..`6.
+  - 01083ad: 01e1 3601 0a21 3724 0de1 37ab 0e61 392f  ..6..!7$..7..a9/
+  - 01083bd: 18a1 3930 1c61 48f3 1ea1 4c40 3461 50f0  ..90.aH...L@4aP.
+  - 01083cd: 6aa1 514f 6f21 529d bca1 5200 cf61 5365  j.QOo!R...R..aSe
+  - 01083dd: d1a1 5300 da21 5400 e0e1 55ae e261 57ec  ..S..!T...U..aW.
+  - 01083ed: e421 59d0 e8a1 5920 00ee 59f0 017f 5a00  .!Y...Y ..Y...Z.
+  - 01083fd: 7000 0700 2d01 0101 0201 0201 0148 0b30  p...-........H.0
+  - 010840d: 1510 0165 0702 0602 0201 0423 011e 1b5b  ...e.......#...[
+  - 010841d: 0b3a 0909 0118 0401 0901 0301 052b 033c  .:...........+.<
+  - 010842d: 082a 1801 2037 0101 0104 0804 0103 070a  .*.. 7..........
+  - 010843d: 021d 013a 0101 0102 0408 0109 010a 021a  ...:............
+  - 010844d: 0102 0239 0104 0204 0202 0303 011e 0203  ...9............
+  - 010845d: 010b 0239 0104 0501 0204 0114 0216 0601  ...9............
+  - 010846d: 013a 0101 0201 0408 0107 030a 021e 013b  .:.............;
+  - 010847d: 0101 010c 0109 0128 0103 0137 0101 0305  .......(...7....
+  - 010848d: 0301 0407 020b 021d 013a 0102 0102 0103  .........:......
+  - 010849d: 0105 0207 020b 021c 0239 0201 0102 0408  .........9......
+  - 01084ad: 0109 010a 021d 0148 0104 0102 0301 0108  .......H........
+  - 01084bd: 0151 0102 070c 0862 0102 090b 0749 021b  .Q.....b.....I..
+  - 01084cd: 0101 0101 0137 0e01 0501 0205 0b01 2409  .....7........$.
+  - 01084dd: 0166 0401 0601 0202 0219 0204 0310 040d  .f..............
+  - 01084ed: 0102 0206 010f 0100 0300 031d 021e 021e  ................
+  - 01084fd: 0240 0201 0708 0102 0b09 012d 0301 0175  .@.........-...u
+  - 010850d: 0222 0176 0304 0209 0106 03db 0202 013a  .".v...........:
+  - 010851d: 0101 0701 0101 0102 0806 0a02 0130 1f31  .............0.1
+  - 010852d: 0430 0701 0105 0128 090c 0220 0402 0201  .0.....(... ....
+  - 010853d: 0338 0101 0203 0101 033a 0802 0298 0301  .8.......:......
+  - 010854d: 0d01 0704 0106 0103 02c6 4000 01c3 2100  ..........@...!.
+  - 010855d: 038d 0160 2000 0669 0200 0401 0a20 0250  ...` ..i..... .P
+  - 010856d: 0200 0103 0104 0119 0205 0197 021a 120d  ................
+  - 010857d: 0126 0819 0b2e 0330 0102 0402 0227 0143  .&.....0.....'.C
+  - 010858d: 0602 0202 020c 0108 012f 0133 0101 0302  ........./.3....
+  - 010859d: 0205 0201 012a 0208 01ee 0102 0104 0100  .....*..........
+  - 01085ad: 0100 1010 1000 0200 01e2 0195 0500 0301  ................
+  - 01085bd: 0205 0428 0304 01a5 0200 0400 0250 0346  ...(.........P.F
+  - 01085cd: 0b31 047b 0136 0f29 0102 020a 0331 0402  .1.{.6.).....1..
+  - 01085dd: 0207 013d 0324 0501 083e 010c 0234 090a  ...=.$...>...4..
+  - 01085ed: 0402 015f 0302 0101 0206 0102 019d 0103  ..._............
+  - 01085fd: 0815 0239 0201 0101 0116 010e 0703 05c3  ...9............
+  - 010860d: 0802 0301 0117 0151 0102 0601 0102 0101  .......Q........
+  - 010861d: 0201 02eb 0102 0406 0201 021b 0255 0802  .............U..
+  - 010862d: 0101 026a 0101 0102 0601 0165 0302 0401  ...j.......e....
+  - 010863d: 0500 0901 02f5 010a 0201 0104 0190 0402  ................
+  - 010864d: 0204 0120 0a28 0602 0408 0109 0602 032e  ... .(..........
+  - 010865d: 0d01 0200 0701 0601 0152 1602 0701 0201  .........R......
+  - 010866d: 027a 0603 0101 0201 0701 0148 0203 0101  .z.........H....
+  - 010867d: 0100 020b 0234 0505 0101 0100 0106 0f00  .....4..........
+  - 010868d: 053b 0700 013f 0451 0100 0200 2e02 1700  .;...?.Q........
+  - 010869d: 0101 0304 0508 0802 071e 0494 0300 3704  ..............7.
+  - 01086ad: 3208 010e 0116 0501 0f00 0701 1102 0701  2...............
+  - 01086bd: 0201 0564 01a0 0700 013d 0400 0400 076d  ...d.....=.....m
+  - 01086cd: 0700 6080 f000 0026 0000 001d 0000 0026  ..`....&.......&
+  - 01086dd: 0000 0026 0000 0026 0000 00f0 7610 0016  ...&...&....v...
+  - 01086ed: 7710 0033 7710 0059 7710 007f 7710       w..3w..Yw...w.

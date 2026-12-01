@@ -1,0 +1,14 @@
+[
+  {
+    "file": "staking_params.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/staking/v1beta1/params",
+    "captured_at": "2026-10-30T19:31:29.290780+00:00",
+    "sha256": "a913a124544b51add7e7dcc61523913405408c8118505abe58df6b01b2d3ef77"
+  },
+  {
+    "file": "vote_operator.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/contract/terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk/raw/dm90ZV9vcGVyYXRvcg==",
+    "captured_at": "2026-10-30T19:31:29.788695+00:00",
+    "sha256": "209c38e04416834707014d1e1e7046ae3967be9808ad018f87bc2c0381e3e7ca"
+  }
+]

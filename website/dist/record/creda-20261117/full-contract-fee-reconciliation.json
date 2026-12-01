@@ -1,0 +1,110 @@
+{
+  "summary": {
+    "withdraw_reserve": {
+      "action_count": 15,
+      "matched_transaction_count": 15,
+      "matched_receipt_count": 142,
+      "amounts": [
+        {
+          "kind": "cw20",
+          "asset": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+          "amount_raw": "32451755"
+        },
+        {
+          "kind": "cw20",
+          "asset": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+          "amount_raw": "20881854"
+        },
+        {
+          "kind": "native",
+          "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
+          "amount_raw": "2354472016"
+        },
+        {
+          "kind": "native",
+          "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/46/bluechip/amplp",
+          "amount_raw": "235380165"
+        },
+        {
+          "kind": "native",
+          "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/52/single/amplp",
+          "amount_raw": "506591353"
+        },
+        {
+          "kind": "native",
+          "asset": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
+          "amount_raw": "9502447054443097"
+        },
+        {
+          "kind": "native",
+          "asset": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+          "amount_raw": "406029350"
+        },
+        {
+          "kind": "native",
+          "asset": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+          "amount_raw": "21977"
+        },
+        {
+          "kind": "native",
+          "asset": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+          "amount_raw": "5390925"
+        },
+        {
+          "kind": "native",
+          "asset": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C",
+          "amount_raw": "1165482237833337"
+        },
+        {
+          "kind": "native",
+          "asset": "uluna",
+          "amount_raw": "36999722387"
+        }
+      ]
+    },
+    "liquidate": {
+      "action_count": 63,
+      "matched_transaction_count": 63,
+      "matched_receipt_count": 63,
+      "amounts": [
+        {
+          "kind": "cw20",
+          "asset": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+          "amount_raw": "76665870"
+        },
+        {
+          "kind": "cw20",
+          "asset": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+          "amount_raw": "201543649"
+        },
+        {
+          "kind": "native",
+          "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
+          "amount_raw": "6275007"
+        },
+        {
+          "kind": "native",
+          "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/66/single/amplp",
+          "amount_raw": "535959"
+        },
+        {
+          "kind": "native",
+          "asset": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+          "amount_raw": "67"
+        },
+        {
+          "kind": "native",
+          "asset": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+          "amount_raw": "7948"
+        },
+        {
+          "kind": "native",
+          "asset": "uluna",
+          "amount_raw": "238924194"
+        }
+      ]
+    }
+  },
+  "unmatched": [],
+  "scope": "execute._contract_address='terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz' AND tx.height<=23748542"
+}

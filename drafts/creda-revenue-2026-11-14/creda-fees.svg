@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-labelledby="creda-fees-title creda-fees-desc" id="creda-fees-root"><title id="creda-fees-title">How Creda makes money</title><desc id="creda-fees-desc">At current balances and rates, selected deposit fees produce an estimated $2,279 a year and borrower-interest reserves produce $1,324 a year; identified PD treasury deposits do not pay the fixed deposit charge.</desc><rect x="0" y="0" width="1080" height="1080" rx="0" fill="#f5f5f5"/><g transform="scale(2)"><svg x="24" y="24" width="28" height="28" viewBox="0 0 1024 1024" aria-hidden="true">
+    <defs>
+      <style>#creda-fees-root { color: #2d3142; }
+      #creda-fees-root .diagram-container { width:100%;overflow-x:auto }
+      #creda-fees-root svg { min-width:0 }
+      #creda-fees-root .notes { padding:36px;overflow-wrap:anywhere;background:#fff }
+      #creda-fees-root a { color:#2e5aa8 }
+      #creda-fees-root .table-scroll { overflow-x:auto }
+      #creda-fees-root table { border-collapse:collapse;min-width:720px;width:100%;font-size:13px }
+      #creda-fees-root th, #creda-fees-root td { text-align:left;padding:9px;border-bottom:1px solid #ddd;vertical-align:top }
+      @media print {
+#creda-fees-root .diagram-container { overflow:visible }
+      #creda-fees-root .notes { font-size:12px }
+}</style>
+        <linearGradient id="creda-fees-arrowGradient"
+                        x1="0%"
+                        y1="0%"
+                        x2="100%"
+                        y2="100%">
+            <stop offset="0%"
+                  style="stop-color:#155DFC;stop-opacity:1" />
+            <stop offset="100%"
+                  style="stop-color:#a732ff;stop-opacity:1" />
+            <!-- <stop offset="100%"
+                  style="stop-color:oklch(60.8% 0.288 302.321);stop-opacity:1" /> -->
+        </linearGradient>
+    </defs>
+    <g transform="translate(0.000000,1024.000000) scale(10.24,-10.24)">
+        <path d="M0 50.5C0 32.9984 0 24.2475 3.40605 17.5628C6.40209 11.6827 11.1827 6.90209 17.0628 3.90605C23.7475 0.5 32.4984 0.5 50 0.5C67.5016 0.5 76.2525 0.5 82.9372 3.90605C88.8173 6.90209 93.5979 11.6827 96.594 17.5628C100 24.2475 100 32.9984 100 50.5C100 68.0016 100 76.7525 96.594 83.4372C93.5979 89.3173 88.8173 94.0979 82.9372 97.094C76.2525 100.5 67.5016 100.5 50 100.5C32.4984 100.5 23.7475 100.5 17.0628 97.094C11.1827 94.0979 6.40209 89.3173 3.40605 83.4372C0 76.7525 0 68.0016 0 50.5Z"
+              fill="url(#creda-fees-arrowGradient)" />
+    </g>
+    <g transform="translate(512.000000,512.000000) scale(0.150000,-0.150000) translate(-5120.000000,-5120.000000)"
+       stroke="none">
+        <path id="c1"
+              fill="white"
+              d="M4925 7279 c-536 -65 -1016 -313 -1343 -694 -269 -313 -440 -691&#xA;-497 -1098 -87 -617 83 -1209 481 -1678 41 -49 78 -89 82 -89 7 0 303 297 546&#xA;547 l99 102 -31 35 c-127 145 -231 380 -263 596 -16 112 -6 348 20 460 114&#xA;497 475 847 951 925 277 44 570 -20 805 -178 69 -47 210 -180 263 -249 20 -27&#xA;39 -48 43 -48 4 0 63 44 131 97 67 54 227 176 353 271 127 96 232 178 233 183&#xA;5 14 -127 166 -228 262 -300 286 -668 470 -1085 543 -100 18 -453 26 -560 13z" />
+        <path id="arrow"
+              fill="white"
+              d="M5260 5530 c-34 -34 -29 -46 77 -167 35 -40 63 -78 63 -84 0 -5 -5&#xA;-20 -12 -32 -6 -12 -374 -388 -817 -835 -443 -448 -807 -817 -809 -822 -7 -19&#xA;229 -202 363 -282 95 -57 281 -145 384 -182 l95 -33 210 215 c364 371 1247&#xA;1227 1270 1230 17 2 56 -30 159 -133 139 -138 162 -152 196 -121 14 13 16 81&#xA;13 640 l-2 626 -585 0 c-572 0 -585 0 -605 -20z" />
+        <path id="c2"
+              fill="white"
+              d="M5915 4112 c-82 -81 -321 -314 -530 -517 -549 -535 -559 -544 -554&#xA;-550 16 -16 190 -29 374 -29 168 1 233 5 325 22 365 67 701 223 975 454 122&#xA;103 232 216 220 226 -6 5 -57 47 -115 93 -58 46 -203 166 -322 266 -120 101&#xA;-219 183 -220 183 -2 0 -70 -67 -153 -148z" />
+    </g>
+</svg>
+<text x="60" y="42" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142" text-anchor="start">CREDA</text><text x="516" y="38" font-family="'Geist', system-ui, sans-serif" font-size="8" font-weight="500" fill="#4f5d75" text-anchor="end">INDEPENDENT ANALYSIS</text><text x="516" y="51" font-family="'Geist', system-ui, sans-serif" font-size="8" font-weight="400" fill="#4f5d75" text-anchor="end">14 NOVEMBER 2026</text><text x="24" y="88" font-family="'Instrument Serif', Georgia, serif" font-size="28" font-weight="400" fill="#2d3142" text-anchor="start">How Creda makes money</text><text x="24" y="110" font-family="'Geist', system-ui, sans-serif" font-size="12" font-weight="400" fill="#4f5d75" text-anchor="start">Annualised estimates at today’s balances and rates</text><line x1="24" x2="516" y1="126" y2="126" stroke="#bfc0c0" stroke-width=".5"/><text x="24" y="148" font-family="'Geist', system-ui, sans-serif" font-size="9" font-weight="600" fill="#bf4520" text-anchor="start">01  /  CHARGE ON SELECTED DEPOSITS</text><text x="24" y="184" font-family="'Geist', system-ui, sans-serif" font-size="28" font-weight="600" fill="#2d3142" text-anchor="start">$113,944</text><text x="222" y="184" font-family="'Geist', system-ui, sans-serif" font-size="16" font-weight="400" fill="#4f5d75" text-anchor="start">× 2% / year</text><text x="372" y="184" font-family="'Geist', system-ui, sans-serif" font-size="16" font-weight="400" fill="#4f5d75" text-anchor="start">=</text><text x="516" y="184" font-family="'Geist', system-ui, sans-serif" font-size="28" font-weight="600" fill="#bf4520" text-anchor="end">$2,279</text><text x="24" y="204" font-family="'Geist', system-ui, sans-serif" font-size="11" font-weight="400" fill="#4f5d75" text-anchor="start">LP collateral; charged even without borrowing</text><text x="516" y="204" font-family="'Geist', system-ui, sans-serif" font-size="12" font-weight="400" fill="#4f5d75" text-anchor="end">estimated fees / year</text><text x="24" y="226" font-family="'Geist', system-ui, sans-serif" font-size="11" font-weight="400" fill="#4f5d75" text-anchor="start">Total supplied: $385,872; only selected LP markets pay 2%.</text><line x1="24" x2="516" y1="242" y2="242" stroke="#bfc0c0" stroke-width=".5"/><text x="24" y="264" font-family="'Geist', system-ui, sans-serif" font-size="9" font-weight="600" fill="#4f5d75" text-anchor="start">02  /  SHARE OF BORROWER INTEREST</text><text x="24" y="300" font-family="'Geist', system-ui, sans-serif" font-size="28" font-weight="600" fill="#2d3142" text-anchor="start">$13,235</text><text x="222" y="300" font-family="'Geist', system-ui, sans-serif" font-size="16" font-weight="400" fill="#4f5d75" text-anchor="start">× 10% share</text><text x="372" y="300" font-family="'Geist', system-ui, sans-serif" font-size="16" font-weight="400" fill="#4f5d75" text-anchor="start">=</text><text x="516" y="300" font-family="'Geist', system-ui, sans-serif" font-size="28" font-weight="600" fill="#2d3142" text-anchor="end">$1,324</text><text x="24" y="320" font-family="'Geist', system-ui, sans-serif" font-size="12" font-weight="400" fill="#4f5d75" text-anchor="start">estimated borrower interest / year</text><text x="516" y="320" font-family="'Geist', system-ui, sans-serif" font-size="12" font-weight="400" fill="#4f5d75" text-anchor="end">estimated fees / year</text><text x="24" y="342" font-family="'Geist', system-ui, sans-serif" font-size="11" font-weight="400" fill="#4f5d75" text-anchor="start">$93,339 currently borrowed, at each market’s current rate.</text><rect x="24" y="362" width="492" height="12" rx="0" fill="#4f5d75"/><rect x="24" y="362" width="311.2382260825427" height="12" rx="0" fill="#bf4520"/><text x="24" y="398" font-family="'Geist', system-ui, sans-serif" font-size="16" font-weight="600" fill="#bf4520" text-anchor="start">63% from deposit charges</text><text x="516" y="398" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142" text-anchor="end">≈ $3,600 / year total</text><rect x="24" y="418" width="492" height="64" rx="4" fill="#ffffff"/><text x="36" y="442" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142" text-anchor="start">$102,792 in identified PD treasury deposits</text><text x="36" y="464" font-family="'Geist', system-ui, sans-serif" font-size="11" font-weight="400" fill="#4f5d75" text-anchor="start">26.6% of supply · Operations + Board · no fixed AUM fee</text><line x1="24" x2="516" y1="500" y2="500" stroke="#bfc0c0" stroke-width=".5"/><text x="24" y="514" font-family="'Geist', system-ui, sans-serif" font-size="8" font-weight="400" fill="#4f5d75" text-anchor="start">Estimates, not realised revenue. Balances, prices and rates held constant; liquidation income excluded.</text><text x="24" y="526" font-family="'Geist', system-ui, sans-serif" font-size="8" font-weight="400" fill="#4f5d75" text-anchor="start">Sources: Creda contract state, fee documentation and portfolio indexer · Snapshot: 14 Nov 2026</text></g></svg>

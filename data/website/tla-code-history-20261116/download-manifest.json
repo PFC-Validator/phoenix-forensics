@@ -1,0 +1,436 @@
+[
+  {
+    "file": "codes/3436.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/code/3436",
+    "captured_at": "2026-11-16T19:22:48.601725+00:00",
+    "ok": true,
+    "sha256": "7ce422bda65276ef537c29e5c7f2bed1e2315f716b9730f3fa4f8fb0fd71c2a3"
+  },
+  {
+    "file": "codes/3347.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/code/3347",
+    "captured_at": "2026-11-16T19:22:48.623711+00:00",
+    "ok": true,
+    "sha256": "7fdfb58f67d16dd1f11bdd9e8ef47adad8914a7d77a1a5380cb1079aa541e178"
+  },
+  {
+    "file": "codes/3120.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/code/3120",
+    "captured_at": "2026-11-16T19:22:49.091899+00:00",
+    "ok": true,
+    "sha256": "94dd8b0bafd78656636ca0e2a4ec731e6b0097a6af4ec809bfaede0a5864a683"
+  },
+  {
+    "file": "codes/3121.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/code/3121",
+    "captured_at": "2026-11-16T19:22:49.411654+00:00",
+    "ok": true,
+    "sha256": "b74e67b7e6b4c4dce46bdd096cd4e405eb752964ee8d69280804b9632986d08b"
+  },
+  {
+    "file": "codes/3494.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/code/3494",
+    "captured_at": "2026-11-16T19:22:50.106369+00:00",
+    "ok": true,
+    "sha256": "a6cd377207a6c13525c3b854634a6c26d1ecc5601de26afc9564b7dc5f39f34b"
+  },
+  {
+    "file": "codes/3585.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/code/3585",
+    "captured_at": "2026-11-16T19:22:50.705797+00:00",
+    "ok": true,
+    "sha256": "afa051ea5db524e0b463833991b5b3bfa62d6dfc763b2866077ed81f89692dd5"
+  },
+  {
+    "file": "codes/3694.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/code/3694",
+    "captured_at": "2026-11-16T19:22:51.246785+00:00",
+    "ok": true,
+    "sha256": "c892dca65656ca1bc89f19e5a277b13c2e79906a7b21382df80a7b4851be5205"
+  },
+  {
+    "file": "codes/3845.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/code/3845",
+    "captured_at": "2026-11-16T19:22:51.630590+00:00",
+    "ok": true,
+    "sha256": "b5140fe249d3ada869cf6e43c43e3bc531b6f1ae5219a855f4c5846232e14f5d"
+  },
+  {
+    "file": "codes/4033.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/code/4033",
+    "captured_at": "2026-11-16T19:22:52.126742+00:00",
+    "ok": true,
+    "sha256": "4bcacaf5e5bcb8b23bfb235e3371135b64f06d5809ba769467c8e3ccc5807154"
+  },
+  {
+    "file": "codes/4037.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/code/4037",
+    "captured_at": "2026-11-16T19:22:52.598398+00:00",
+    "ok": true,
+    "sha256": "71aa3e3df3d007c0dbe4d0820c25bbbd631fcb913d55f71788e508fdaa10ea10"
+  },
+  {
+    "file": "codes/4038.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/code/4038",
+    "captured_at": "2026-11-16T19:22:53.247238+00:00",
+    "ok": true,
+    "sha256": "946475bd0630d0038466c5f584afca04519ef15c7a214baa0b0f28ce2a51286a"
+  },
+  {
+    "file": "blocks/11558866.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/11558866",
+    "captured_at": "2026-11-16T19:22:53.837506+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/11558907.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/11558907",
+    "captured_at": "2026-11-16T19:22:53.838977+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/11558817.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/11558817",
+    "captured_at": "2026-11-16T19:22:54.334959+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/11558887.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/11558887",
+    "captured_at": "2026-11-16T19:22:54.838019+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/11558921.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/11558921",
+    "captured_at": "2026-11-16T19:22:55.337509+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/11558913.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/11558913",
+    "captured_at": "2026-11-16T19:22:55.835742+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/11558979.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/11558979",
+    "captured_at": "2026-11-16T19:22:56.335942+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/11558988.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/11558988",
+    "captured_at": "2026-11-16T19:22:56.834587+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/11558992.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/11558992",
+    "captured_at": "2026-11-16T19:22:57.338038+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/11558998.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/11558998",
+    "captured_at": "2026-11-16T19:22:57.836871+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/11559045.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/11559045",
+    "captured_at": "2026-11-16T19:22:58.335219+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/11845047.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/11845047",
+    "captured_at": "2026-11-16T19:22:58.836293+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/11894579.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/11894579",
+    "captured_at": "2026-11-16T19:22:59.336506+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12002487.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12002487",
+    "captured_at": "2026-11-16T19:22:59.836317+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12002947.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12002947",
+    "captured_at": "2026-11-16T19:23:00.336355+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12017044.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12017044",
+    "captured_at": "2026-11-16T19:23:00.834004+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12398038.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12398038",
+    "captured_at": "2026-11-16T19:23:01.337077+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12399144.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12399144",
+    "captured_at": "2026-11-16T19:23:01.836188+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12399223.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12399223",
+    "captured_at": "2026-11-16T19:23:02.336012+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12399246.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12399246",
+    "captured_at": "2026-11-16T19:23:02.835478+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12400087.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12400087",
+    "captured_at": "2026-11-16T19:23:03.336139+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12598536.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12598536",
+    "captured_at": "2026-11-16T19:23:03.836475+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12598577.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12598577",
+    "captured_at": "2026-11-16T19:23:04.336657+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12893378.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12893378",
+    "captured_at": "2026-11-16T19:23:04.835568+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12977248.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12977248",
+    "captured_at": "2026-11-16T19:23:05.335787+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12978012.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12978012",
+    "captured_at": "2026-11-16T19:23:05.837751+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12978214.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12978214",
+    "captured_at": "2026-11-16T19:23:06.338879+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12978392.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12978392",
+    "captured_at": "2026-11-16T19:23:06.836184+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12978431.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12978431",
+    "captured_at": "2026-11-16T19:23:07.337244+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12978574.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12978574",
+    "captured_at": "2026-11-16T19:23:07.836712+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12978767.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12978767",
+    "captured_at": "2026-11-16T19:23:08.335189+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12978840.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12978840",
+    "captured_at": "2026-11-16T19:23:08.836393+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12978964.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12978964",
+    "captured_at": "2026-11-16T19:23:09.336261+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12979117.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12979117",
+    "captured_at": "2026-11-16T19:23:09.836071+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12979180.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12979180",
+    "captured_at": "2026-11-16T19:23:10.335292+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/12997418.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/12997418",
+    "captured_at": "2026-11-16T19:23:10.834953+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/13139267.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/13139267",
+    "captured_at": "2026-11-16T19:23:11.335349+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/13140230.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/13140230",
+    "captured_at": "2026-11-16T19:23:11.834359+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/13583659.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/13583659",
+    "captured_at": "2026-11-16T19:23:12.335883+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/14033189.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/14033189",
+    "captured_at": "2026-11-16T19:23:12.834736+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/15151323.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/15151323",
+    "captured_at": "2026-11-16T19:23:13.337418+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/16992806.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/16992806",
+    "captured_at": "2026-11-16T19:23:13.836906+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/16993188.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/16993188",
+    "captured_at": "2026-11-16T19:23:14.337565+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/16993397.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/16993397",
+    "captured_at": "2026-11-16T19:23:14.835217+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/16993733.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/16993733",
+    "captured_at": "2026-11-16T19:23:15.336747+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/16994013.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/16994013",
+    "captured_at": "2026-11-16T19:23:15.835437+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/18258319.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/18258319",
+    "captured_at": "2026-11-16T19:23:16.336204+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/20637799.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/20637799",
+    "captured_at": "2026-11-16T19:23:16.834594+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/22952217.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/22952217",
+    "captured_at": "2026-11-16T19:23:17.341536+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/23112015.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/23112015",
+    "captured_at": "2026-11-16T19:23:17.836094+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/23112060.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/23112060",
+    "captured_at": "2026-11-16T19:23:18.335823+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  }
+]

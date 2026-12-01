@@ -1,7 +1,7 @@
 # Source and provenance
 
 - **Artifact:** `website/dist/record/history/manifest.json`
-- **SHA-256:** `ed414d96043157889820b807424a8f463a55a4693ff015897e9f25a9b422d7dc`
+- **SHA-256:** `541b24bce058cd198ff5b79d98f84f13bde60de4a0b1030e150b0d5c6249bea9`
 - **Artifact timestamp (UTC):** 2026-10-26T19:09:23.982500+00:00
 - **Classification:** Website history record or generated presentation
 - **Acquisition / transformation:** Existing website build/preservation pipeline; no independent re-download by this provenance script.

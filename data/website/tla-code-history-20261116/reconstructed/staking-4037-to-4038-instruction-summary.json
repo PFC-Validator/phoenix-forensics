@@ -1,0 +1,32 @@
+{
+  "method": "Aligned instruction lines; i32.const changes in linear-data address range excluded, as are data/global declarations. Not a semantic equivalence proof.",
+  "before_lines": 268314,
+  "after_lines": 268313,
+  "remaining_differences": [
+    {
+      "line": 38861,
+      "before": "i32.const 23",
+      "after": "i32.const 17"
+    },
+    {
+      "line": 38868,
+      "before": "i32.const 23",
+      "after": "i32.const 17"
+    },
+    {
+      "line": 38872,
+      "before": "i32.const 23",
+      "after": "i32.const 17"
+    },
+    {
+      "line": 38878,
+      "before": "i32.const 23",
+      "after": "i32.const 17"
+    },
+    {
+      "line": 39035,
+      "before": "i32.const 23",
+      "after": "i32.const 17"
+    }
+  ]
+}

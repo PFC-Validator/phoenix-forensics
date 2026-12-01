@@ -1,0 +1,142 @@
+
+POST 1 | terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8 | 2026-11-03T02:27:15.650Z | edited 2026-11-04T00:22:08.472Z
+  Phoenix Foundation: community selection of a fifth director and future appointments  
+ I propose that Terra governance select a fifth Phoenix Foundation director through open nominations and separate candidate votes. The result would be five equally weighted directors, with  at least three affirmative approvals required for Stewardship multisig decisions . 
+ I also propose making this election procedure the standing requirement for future director appointments, including replacements and interim appointments. 
+  Read the full proposal, including the exact election rules, candidate declaration and proposed bylaw amendment . 
+ This post summarizes that proposal for discussion. The linked document contains the full terms. 
+  What this changes  
+ The fifth director would have the same responsibilities and voting weight as the others. They would have no additional casting vote or unilateral authority. 
+ Three affirmative approvals would allow the fifth director to resolve a 2–2 split. The implementation must actually require three approvals: a percentage setting alone is insufficient when formal abstentions can reduce the voting denominator. Membership and voting-configuration changes must be tested together, including their effect on pending proposals. 
+  Proposal 4853  brought a dispute over the Stewardship’s composition to Terra governance. It was rejected. This proposal offers a community-selected fifth director without asking voters to decide the underlying allegations or declare an emergency. It makes no findings about current directors and grants no special investigative, disciplinary or removal powers. 
+   Authority under the existing bylaws 
+ The published bylaws already provide a route to expand the board: 
+ 
+  §2.2.2:  the initial four-director board can change size through Stewardship multisig membership changes. 
+  §2.2.3.2 and §2.4.2.2:  subsequent directors and multisig members are appointed through the corresponding multisig upgrade. 
+  §2.1 and §2.4.3.1:  candidates must satisfy eligibility, participation-agreement, identity-information and legal requirements. 
+  §3.1.3.2(c):  actions requiring the multisig must meet its signing threshold and be successfully executed. 
+  §3.2.1.3(d) and §3.2.1.4:  Schedule 3 records the signing threshold and must be updated after multisig changes. 
+ 
+  Read the published bylaws.  
+ The  founding discussion linked by approved proposal 4816  assigns ultimate decision or veto power over the Phoenix Directive to Terra stakers and validators through governance. Bylaw §1.4.1 refers to that Directive. This supports community selection; the legal appointment and multisig changes must still follow the applicable procedures. 
+   Nominations and eligibility 
+ Nominations for the fifth seat would open when the process proposal passes Terra governance and remain open for  14 days , followed by at least  seven days for public questions  before candidate voting. 
+ Candidates would publish their experience, availability, material relationships and conflicts, approach to the role, requested compensation or expenses, and acceptance of the nomination declaration in the full proposal. 
+  By nominating themselves or accepting a nomination, candidates commit to completing the required KYC/identity verification, signing the Multisig Participation Agreement and satisfying the same applicable director obligations as other stewards before taking office.  
+ The full eligibility checklist, secure submission route, initial decision-maker and independent review arrangement must be published before candidate voting. Identity documents and protected background-check information remain private. “Good character” means the specific bylaw and applicable legal requirements, not a subjective test of political alignment or agreement with existing directors. 
+ Candidates must provide requested documents within 14 days after receiving the complete requirements and secure submission route, subject to a documented reasonable extension. They receive at least seven days to answer an adverse assessment or correct a remediable omission. Delay caused by the Foundation or its reviewer is not candidate failure. 
+   How the election works 
+ 
+ One registered Terra governance proposal per candidate, plus an option to select none and reopen nominations. 
+ Voters may support more than one candidate. Each proposal must pass Terra’s normal governance requirements. 
+ The passing candidate with the greatest absolute YES voting power is provisionally selected, subject to eligibility and onboarding. 
+ A passing reopen-nominations option with at least as much YES voting power as the leading qualifying candidate means nominations reopen. They also reopen if no candidate qualifies. 
+ An exact tie triggers one runoff under the rules in the full proposal. 
+  If the leading candidate withdraws, refuses required KYC/onboarding or is finally found ineligible after the published review process, the next-highest qualifying candidate is considered.  Their own proposal must have passed, they must satisfy the same checks, and the reopening and tie rules apply again. Votes are not transferred. 
+ 
+ All ballots must use equal voting periods starting within one hour. The full proposal specifies registration, reruns, runoff outcomes and later disqualifications. Delegators must vote separately on each ballot where they want to override their validator. 
+   The Treasury pays the ballot deposits 
+  Candidates will not have to pay their own nomination-vote deposits.  The Phoenix Treasury would fund the required minimum for registered candidate ballots, the reopen-nominations option and authorized runoff or replacement ballots, including future elections under this procedure. 
+ Publish the ballot register, deposit amounts and total Treasury contribution before each batch, and complete the applicable approvals. All returned Treasury-funded deposits go back to the Treasury. Publish a reconciliation of deposits paid, returned and not returned. This text proposal does not itself transfer funds. 
+   Future appointments use the same process 
+ The full proposal includes exact additions to  §2.2.3.2 and §2.4.2.2  requiring public nominations and community selection for every subsequent director appointment, including vacancies, additional seats, and temporary or interim appointments. Multiple vacancies would be filled through separately identified, sequential elections. 
+ This leaves existing directors’ terms unchanged. It does not authorize additional seats or change the threshold for a different board configuration. It means even an urgent or temporary vacancy requires an election. 
+ The standing rule could be replaced, amended or waived only with express Terra governance approval in addition to the applicable §7.3 approvals.  Initial adoption must itself follow §7.3.  Passing a text vote does not establish that the bylaws have already been legally amended. The adoption record, effective date and updated bylaws must be published. 
+   Completing the appointment 
+ Within seven days of the process vote passing, the Foundation is asked to identify those responsible for onboarding, deposit funding and appointment, and the approvals required. Before candidate voting, identify the effective Charter, later bylaw amendments and any unresolved implementation requirements. 
+ After selection and completed onboarding, the Foundation is asked to execute the appointment and voting-configuration changes within seven days, then publish the transaction and updated Schedule 3. If a step remains outstanding, publish its specific basis and expected completion date through an authorized summary. 
+  YES would approve:  the fifth-director election, Treasury-funded ballot deposits, appointment with three affirmative approvals required out of five, and the exact standing-election amendment in the full proposal for adoption under §7.3. 
+  NO would oppose the proposal. ABSTAIN and NO WITH VETO retain their normal Terra governance effects.  
+ The separate-option voting approach draws on Osmosis’s 2022 bridge-selection process, adapted to retain ordinary Terra pass requirements. The full proposal links that precedent and sets out the differences. 
+   Full proposal and exact amendment text   
+
+
+POST 2 | vini | 2026-11-04T00:26:01.469Z | edited 2026-11-04T00:26:01.469Z
+  @terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8  Thank you for submit this proposal. Note that, I’ve fixed the markdown format for better readability. Proposal content were not modified. 
+ I do personally support this proposal and appreciate the initiative. 
+
+
+POST 3 | HighStakes | 2026-11-04T06:02:19.792Z | edited 2026-11-04T06:02:19.792Z
+ Solid proposal. Will support 
+
+
+POST 4 | 0xPhilipp | 2026-11-05T04:43:52.825Z | edited 2026-11-05T04:43:52.825Z
+  ERIS will vote NO WITH VETO (NWV), independently of our opinion on the merits of the proposed governance changes.  Our vote is based on fundamental concerns regarding legal compliance, due process, and the misuse of governance mechanisms. 
+ This proposal raises serious legal and governance concerns: 
+ 
+  Bylaw amendments:  Terra Governance cannot unilaterally amend the Phoenix Foundation’s Bylaws. Amendments must follow the Foundation’s governing documents and applicable Cayman Islands law. 
+  Director appointments:  A governance popularity vote does not constitute a legally valid appointment. Director appointments require the prescribed System Upgrade process and compliance with the Foundation’s legal framework. 
+  Treasury funds:  Governance approval alone does not authorize Treasury expenditure. Funding candidate proposal deposits requires the applicable Treasury approvals, and we oppose using community funds for this purpose. 
+  Accountability:  Adding a fifth Director risks shifting the existing deadlock in favor of one faction without resolving the underlying issues. An election cannot substitute for independent investigation and due process. 
+ 
+ We are also deeply concerned that this proposal originates from a validator whose previous conduct has included distributing material associated with doxxing and harassment. In that context, we question whether this initiative is genuinely intended to improve governance. 
+ We can see a legitimate role for Terra Governance in proposing or endorsing a shortlist of qualified candidates for consideration by the Foundation. However, community endorsement should remain advisory and cannot replace the required eligibility checks, independent legal review, and formal appointment procedures under the Foundation’s governing documents. Community participation and legal compliance are not mutually exclusive. 
+ There are serious allegations of misconduct and governance failures within PF that require independent legal assessment. The Foundation is already engaging its Supervisor for that purpose. 
+  Accountability must come before political maneuvering. A popularity contest is not a substitute for legal process, and on-chain voting power does not override the Foundation’s governing documents.  
+
+
+POST 5 | terra1529udnr992z5qc856t5ng0hx6ay4jxjry47mxx | 2026-11-05T07:11:23.281Z | edited 2026-11-05T07:11:23.281Z
+ I fully support the “No With Veto” (NWV) stance because I see this proposal not as an effort to improve governance, but as a thinly veiled attempt to hijack the Phoenix Foundation (PF) and loot the community treasury. By trying to force a fifth director through a rigged popularity contest and bypassing legal frameworks, these actors are attempting to monopolize control over the treasury keys. Using “decentralization” as a cover for a hostile takeover is completely unacceptable to me. I refuse to allow actors with a history of toxic behavior to bypass independent audits and drain community funds for their own benefit. I vote to protect our ecosystem’s assets and absolutely reject this blatant power grab. 
+
+
+POST 6 | cryptobull | 2026-11-05T13:08:04.971Z | edited 2026-11-05T13:08:04.971Z
+ I oppose this proposal. Not because accountability is bad. Because this specific mechanism makes accountability worse while dressing it up as reform. 
+ You want a fifth director selected by open governance vote. You want that to become the permanent rule for every future appointment. On paper it sounds clean. In practice it hands a new lever to the same validator blocs you claim to be checking. 
+  Here is the technical problem.  The current four-director structure with a three-of-four threshold forces broad agreement. A fifth seat creates a tie-breaking vote. That vote becomes the most valuable seat in the foundation. Whoever controls that seat controls every 2–2 split. You are not adding a check. You are adding a target. 
+ Ask yourself a simple question. If a coordinated group of large stakers can nominate and elect a director,  what stops them from electing someone who votes to redirect treasury flows toward validator incentives?  
+ The proposal says the fifth director has no extra powers. True. But a tie-breaking vote  is  extra power when every contested decision lands at 2–2. 
+ The proposal also makes this election procedure permanent. Every replacement. Every interim appointment. A fourteen-day nomination window. Seven days of public questions. A separate candidate vote. That is weeks of governance overhead for every seat change. During that window the foundation either operates short-handed or the remaining directors accumulate unilateral momentum. Neither outcome protects the treasury. 
+    Now look at what the treasury actually funds.  
+    
+ The Phoenix Directive under Philip has shipped real infrastructure on Terra. Creda Finance brought native lending markets back to the chain. Eris Protocol runs the Liquid Staking layer and the Terra Liquidity Alliance with roughly two million dollars in TVL on Terra2 alone. Votion Money built the voting aggregation layer on top of Liquidity Alliance. Solid Capa brought an over-collateralized stablecoin design to Terra. Network upgrades kept the chain operational through conditions that killed weaker ecosystems. 
+ These are not press releases. These are deployed contracts and live liquidity. The Eris 2027 roadmap is public and specifically commits to rebuilding the ERIS app, launching Estima DEX, and expanding Creda stablecoin rails on Terra. That is a team telling you where it will be in three years. That is what you want to fund. 
+  The proposal does not come with a roadmap. It comes with a process. Process without a product is how treasuries bleed out.  
+ Here is the part nobody wants to say directly. Governance fights are expensive. Every week spent debating director elections is a week the treasury is not compounding through ecosystem grants, liquidity incentives, and builder retention. Every validator who ties their vote to a political appointment is signaling that governance extraction pays better than chain growth. When that signal becomes loud enough, liquidity leaves. When liquidity leaves, validator revenue falls. The treasury does not collapse because someone spent too much on a grant. It collapses because the chain stops being worth building on. 
+ You can already see the pattern in the forum history. The A272 dispute consumed weeks of director attention and community energy over a removal attempt that failed. Now the response is another structural proposal that keeps the same fight alive in a different form. This is a loop. Break the loop by rejecting the premise. 
+ The people building on Terra are not asking for a fifth director. They are asking for stable governance, predictable treasury deployment, and a chain that ships upgrades. The Eris roadmap, the Creda lending market, the Votion aggregation layer, and the Solid stablecoin design all depend on that stability. A permanent election procedure for every director seat is the opposite of stability. 
+  So here is what I would do instead.  
+  Reject this proposal.  Keep the four-director structure and the three-of-four threshold. Demand published performance metrics from every funded team, not new governance layers. Hold validators accountable at the staking layer. If a validator pushes structural changes designed to settle personal scores rather than improve execution, unstake. Your delegation is the most direct accountability mechanism you have. Use it. 
+ Support the teams with public roadmaps and shipped code. The Eris 2027 roadmap is on the table. Creda is live. Votion is live. Solid is live. That is the evidence that matters. Do not trade execution for election theater. 
+    
+  NO WITH VETO  
+    
+
+
+POST 7 | Lorddonkeykong | 2026-11-05T13:42:36.634Z | edited 2026-11-05T13:42:36.634Z
+ NO with VETO. while I support bringing another qualified director that should not be decided by chain governance based on popularity. 
+
+
+POST 8 | terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8 | 2026-11-05T15:47:08.359Z | edited 2026-11-05T15:47:08.359Z
+ So much FUD here. 
+ This isn’t about Eris. no one is asking them to stop developing, or to stop doing anything. 
+If 0xPhillip decides to leave, that is his choice. 
+ This is about allowing for open voting. It doesn’t specify a person. it just suggests a process. The current mechanism is in stalemate. 2v2. 0xPhillip (not the PF, but 0xPhillip) tried to use the proper governance mechanism to put in a individual. (4853) and that wasn’t approved. 
+This is using a similar mechanism to show the chains preference on how new members should be elected. The bylaws direct the stewards to take the chain’s opinion into account. And yes, there is nothing in the prop that is enforcable, but like 4853, it gives direction to the stewards. 
+ btw you mention validator blocks. Do you realize there are 2 wallets that control a significant amount of ampLuna, and they were used to vote NWV on the prop. not smart contracts, not multi-sigs. 
+ 2 regular wallets. one if directly linked to 0xPhillip. The other is the protocol fee account of ampLUNA. you should start looking at the 0xPhillip block. 
+ I’ve gone into a bit more detail here -  https://phoenix-foundation-irregularities.pfc.zone/  
+
+
+POST 9 | cryptobull | 2026-11-05T17:58:47.104Z | edited 2026-11-05T17:58:47.104Z
+ This reads like my earlier post, so let me add something new instead of repeating myself. The proposer’s reply in this thread says “this isn’t about Eris” and “no one is asking them to stop developing.” That misses the point. I am not worried about Philip leaving. I am worried about what the election mechanism does to the foundation while the builders stay. 
+ Here is the technical angle nobody has addressed yet. The proposal says the fifth director has “no additional casting vote.” Look at the actual math. Five directors, three affirmative approvals required. A 2–2 split becomes 2–3 with one vote. That one vote carries the entire decision. Calling it “equal weighting” is technically true and strategically meaningless. The fifth seat is not a fifth opinion. It is the deciding opinion on every contested matter. The proposal creates a single point of failure and calls it decentralization. 
+ The proposer also says the current mechanism is in “stalemate” because of 2–2 votes. But look at the forum history. The board passed ten of eleven proposals between A273 and A283. One failed removal attempt is not a stalemate. It is a disagreement. You do not redesign the entire governance structure because one vote did not go your way. 
+ Now look at the permanent election requirement. Every vacancy, every interim appointment, every replacement triggers a fourteen-day nomination window, seven days of public questions, separate candidate ballots, and treasury-funded deposits. That is roughly three weeks of governance overhead per seat change. During that window the foundation either operates short-handed or the remaining directors accumulate momentum. Neither outcome protects the treasury. You are trading execution speed for election theater. 
+ Here is what the treasury actually funds. Philip’s team has shipped live infrastructure on Terra. Creda Finance brought native lending markets back to the chain. Eris Protocol runs the liquid staking layer and the Terra Liquidity Alliance. Votion Money built the voting aggregation layer on top of the alliance. Solid Capa brought an over-collateralized stablecoin design to Terra. The Eris 2027 roadmap is public and commits to rebuilding the ERIS app, launching Estima DEX, and expanding Creda stablecoin rails on Terra. That is a team telling you where it will be in three years. The proposal does not come with a roadmap. It comes with a process. Process without a product is how treasuries bleed out. 
+ The proposer mentions two wallets controlling a significant amount of ampLUNA and points to an “irregularities” site. I clicked it. It is a list of allegations, not a governance finding. If there is evidence of wrongful, take it through the supervisor mechanism. Do not bolt a permanent election procedure onto the foundation and call it accountability. Accountability requires evidence and adjudication. This proposal offers neither. It offers a popularity contest with treasury-funded deposits. 
+ You want to know who benefits from this? Validators who want a lever over treasury flows. Every validator who ties their vote to a political appointment is signaling that governance extraction pays better than chain growth. When that signal gets loud enough, liquidity leaves. When liquidity leaves, validator revenue falls. The treasury does not collapse because someone spent too much on a grant. It collapses because the chain stops being worth building on. 
+ So here is what I am doing. I am voting NO WITH VETO. I am keeping my delegation with validators who publish performance metrics instead of governance proposals. And I am watching which validators support this. If a validator pushes a structural change designed to settle a personal score rather than improve execution, I unstake. Your delegation is the most direct accountability mechanism you have. Use it. 
+ Support the teams with shipped code and public roadmaps. Creda is live. Eris is live. Votion is live. Solid is live. That is the evidence that matters. Do not trade execution for election theater. 
+
+
+POST 10 | Lorddonkeykong | 2026-11-05T20:47:43.476Z | edited 2026-11-05T20:47:43.476Z
+ Can you share any contributions to terra you have made since the chain relaunched after the crash? 
+
+
+POST 11 | MaxP | 2026-11-06T23:47:41.169Z | edited 2026-11-06T23:49:30.481Z
+ Sorry but can you explain to me how it would be possible to “hijack the [foundation+treasury]” with 2 out of the 3 of 5? 
+The likelihood of this happening is less than 2 of the existing 4 hijacking the whole thing if it were downgraded to a 2 of 3. 
+ As for the veto, any legal structure the foundation operates insid of does not dictate what chain governance can or cannot do. 
+If it truly is the case that the foundation is its own sovereign entity with the ultimate control over the network, which is not beholden to any other party(ies), you are opening yourself up to what I know for a fact is a legal nightmare. 
+ Decentralization is one of the pillars of this type of platform and one of the major reasons they are not held to the same level of scrutiny as traditional financial institutions or service providers. This is actually the main reason virtually every major L1 network is or eventually makes the split into 2 separate teams; usually something like “labs” and “foundation” (at least on paper, anyway). 

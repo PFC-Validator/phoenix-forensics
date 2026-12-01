@@ -1,0 +1,853 @@
+{
+  "tool": "WABT",
+  "version": "1.0.42",
+  "method": "Static wasm2wat and wasm2c; WAT assembled back and compared. No contract execution. Generated C is not original Rust source.",
+  "modules": [
+    {
+      "code_id": 3120,
+      "wasm_sha256": "b49ca398f084614b87a90d5cb63e44ea7466bafe24cafbcd8dfd066fff5c097f",
+      "binary_bytes": 402452,
+      "wat_roundtrip_exact_bytes": true,
+      "wat_roundtrip_all_noncustom_sections_equal": true,
+      "exports": [
+        [
+          "memory",
+          "memory",
+          "0"
+        ],
+        [
+          "query",
+          "func",
+          "131"
+        ],
+        [
+          "migrate",
+          "func",
+          "147"
+        ],
+        [
+          "execute",
+          "func",
+          "173"
+        ],
+        [
+          "instantiate",
+          "func",
+          "209"
+        ],
+        [
+          "reply",
+          "func",
+          "210"
+        ],
+        [
+          "interface_version_8",
+          "func",
+          "358"
+        ],
+        [
+          "allocate",
+          "func",
+          "359"
+        ],
+        [
+          "deallocate",
+          "func",
+          "360"
+        ],
+        [
+          "requires_stargate",
+          "func",
+          "358"
+        ],
+        [
+          "requires_iterator",
+          "func",
+          "358"
+        ],
+        [
+          "requires_cosmwasm_1_1",
+          "func",
+          "358"
+        ],
+        [
+          "__data_end",
+          "global",
+          "1"
+        ],
+        [
+          "__heap_base",
+          "global",
+          "2"
+        ]
+      ],
+      "has_sudo_export": false,
+      "custom_section_count": 0
+    },
+    {
+      "code_id": 3121,
+      "wasm_sha256": "99bebb1ea63e2eca916ea3a16e87ea3a2147126b8755b29530a766bd3142b06b",
+      "binary_bytes": 241551,
+      "wat_roundtrip_exact_bytes": true,
+      "wat_roundtrip_all_noncustom_sections_equal": true,
+      "exports": [
+        [
+          "memory",
+          "memory",
+          "0"
+        ],
+        [
+          "migrate",
+          "func",
+          "113"
+        ],
+        [
+          "instantiate",
+          "func",
+          "121"
+        ],
+        [
+          "query",
+          "func",
+          "122"
+        ],
+        [
+          "execute",
+          "func",
+          "151"
+        ],
+        [
+          "interface_version_8",
+          "func",
+          "258"
+        ],
+        [
+          "allocate",
+          "func",
+          "259"
+        ],
+        [
+          "deallocate",
+          "func",
+          "260"
+        ],
+        [
+          "requires_stargate",
+          "func",
+          "258"
+        ],
+        [
+          "requires_iterator",
+          "func",
+          "258"
+        ],
+        [
+          "requires_cosmwasm_1_1",
+          "func",
+          "258"
+        ],
+        [
+          "__data_end",
+          "global",
+          "1"
+        ],
+        [
+          "__heap_base",
+          "global",
+          "2"
+        ]
+      ],
+      "has_sudo_export": false,
+      "custom_section_count": 0
+    },
+    {
+      "code_id": 3347,
+      "wasm_sha256": "65caae5710378845a21477c4285fb28ef6e0fc9eef02350242b4fca6df2f54cd",
+      "binary_bytes": 636389,
+      "wat_roundtrip_exact_bytes": true,
+      "wat_roundtrip_all_noncustom_sections_equal": true,
+      "exports": [
+        [
+          "memory",
+          "memory",
+          "0"
+        ],
+        [
+          "reply",
+          "func",
+          "243"
+        ],
+        [
+          "query",
+          "func",
+          "244"
+        ],
+        [
+          "execute",
+          "func",
+          "258"
+        ],
+        [
+          "migrate",
+          "func",
+          "259"
+        ],
+        [
+          "instantiate",
+          "func",
+          "313"
+        ],
+        [
+          "interface_version_8",
+          "func",
+          "534"
+        ],
+        [
+          "allocate",
+          "func",
+          "535"
+        ],
+        [
+          "deallocate",
+          "func",
+          "536"
+        ],
+        [
+          "requires_stargate",
+          "func",
+          "534"
+        ],
+        [
+          "requires_iterator",
+          "func",
+          "534"
+        ],
+        [
+          "requires_cosmwasm_1_1",
+          "func",
+          "534"
+        ],
+        [
+          "__data_end",
+          "global",
+          "1"
+        ],
+        [
+          "__heap_base",
+          "global",
+          "2"
+        ]
+      ],
+      "has_sudo_export": false,
+      "custom_section_count": 0
+    },
+    {
+      "code_id": 3436,
+      "wasm_sha256": "3c7ccde810e6670e8453305b5db06cdc5939406f5fdeb5e748a9dd170a74cc7e",
+      "binary_bytes": 541858,
+      "wat_roundtrip_exact_bytes": true,
+      "wat_roundtrip_all_noncustom_sections_equal": true,
+      "exports": [
+        [
+          "memory",
+          "memory",
+          "0"
+        ],
+        [
+          "query",
+          "func",
+          "150"
+        ],
+        [
+          "instantiate",
+          "func",
+          "171"
+        ],
+        [
+          "execute",
+          "func",
+          "205"
+        ],
+        [
+          "migrate",
+          "func",
+          "258"
+        ],
+        [
+          "interface_version_8",
+          "func",
+          "502"
+        ],
+        [
+          "allocate",
+          "func",
+          "503"
+        ],
+        [
+          "deallocate",
+          "func",
+          "504"
+        ],
+        [
+          "requires_stargate",
+          "func",
+          "502"
+        ],
+        [
+          "requires_iterator",
+          "func",
+          "502"
+        ],
+        [
+          "requires_cosmwasm_1_1",
+          "func",
+          "502"
+        ],
+        [
+          "__data_end",
+          "global",
+          "1"
+        ],
+        [
+          "__heap_base",
+          "global",
+          "2"
+        ]
+      ],
+      "has_sudo_export": false,
+      "custom_section_count": 0
+    },
+    {
+      "code_id": 3494,
+      "wasm_sha256": "6042437ed4effd02e05de8048c5a67d7ff1ca6221a64c66d6f1ee58a80a4af31",
+      "binary_bytes": 384534,
+      "wat_roundtrip_exact_bytes": true,
+      "wat_roundtrip_all_noncustom_sections_equal": true,
+      "exports": [
+        [
+          "memory",
+          "memory",
+          "0"
+        ],
+        [
+          "instantiate",
+          "func",
+          "149"
+        ],
+        [
+          "execute",
+          "func",
+          "202"
+        ],
+        [
+          "query",
+          "func",
+          "216"
+        ],
+        [
+          "migrate",
+          "func",
+          "244"
+        ],
+        [
+          "interface_version_8",
+          "func",
+          "397"
+        ],
+        [
+          "allocate",
+          "func",
+          "398"
+        ],
+        [
+          "deallocate",
+          "func",
+          "399"
+        ],
+        [
+          "requires_stargate",
+          "func",
+          "397"
+        ],
+        [
+          "requires_iterator",
+          "func",
+          "397"
+        ],
+        [
+          "requires_cosmwasm_1_1",
+          "func",
+          "397"
+        ],
+        [
+          "__data_end",
+          "global",
+          "1"
+        ],
+        [
+          "__heap_base",
+          "global",
+          "2"
+        ]
+      ],
+      "has_sudo_export": false,
+      "custom_section_count": 0
+    },
+    {
+      "code_id": 3585,
+      "wasm_sha256": "6c5b718c9be35189e2fdc444f5a797a39f5ba009c80108f2e16f04dfff996f2c",
+      "binary_bytes": 578370,
+      "wat_roundtrip_exact_bytes": true,
+      "wat_roundtrip_all_noncustom_sections_equal": true,
+      "exports": [
+        [
+          "memory",
+          "memory",
+          "0"
+        ],
+        [
+          "instantiate",
+          "func",
+          "283"
+        ],
+        [
+          "execute",
+          "func",
+          "298"
+        ],
+        [
+          "migrate",
+          "func",
+          "321"
+        ],
+        [
+          "query",
+          "func",
+          "339"
+        ],
+        [
+          "interface_version_8",
+          "func",
+          "535"
+        ],
+        [
+          "allocate",
+          "func",
+          "536"
+        ],
+        [
+          "deallocate",
+          "func",
+          "537"
+        ],
+        [
+          "requires_stargate",
+          "func",
+          "535"
+        ],
+        [
+          "requires_iterator",
+          "func",
+          "535"
+        ],
+        [
+          "requires_cosmwasm_1_1",
+          "func",
+          "535"
+        ],
+        [
+          "__data_end",
+          "global",
+          "1"
+        ],
+        [
+          "__heap_base",
+          "global",
+          "2"
+        ]
+      ],
+      "has_sudo_export": false,
+      "custom_section_count": 0
+    },
+    {
+      "code_id": 3694,
+      "wasm_sha256": "35fb6b70d887e3b6081758a10bf98f9bfd7f93bfea42adbdfa0b41ea59d8d4bb",
+      "binary_bytes": 700677,
+      "wat_roundtrip_exact_bytes": true,
+      "wat_roundtrip_all_noncustom_sections_equal": true,
+      "exports": [
+        [
+          "memory",
+          "memory",
+          "0"
+        ],
+        [
+          "query",
+          "func",
+          "305"
+        ],
+        [
+          "migrate",
+          "func",
+          "323"
+        ],
+        [
+          "instantiate",
+          "func",
+          "364"
+        ],
+        [
+          "execute",
+          "func",
+          "408"
+        ],
+        [
+          "interface_version_8",
+          "func",
+          "627"
+        ],
+        [
+          "allocate",
+          "func",
+          "628"
+        ],
+        [
+          "deallocate",
+          "func",
+          "629"
+        ],
+        [
+          "requires_stargate",
+          "func",
+          "627"
+        ],
+        [
+          "requires_iterator",
+          "func",
+          "627"
+        ],
+        [
+          "requires_cosmwasm_1_1",
+          "func",
+          "627"
+        ],
+        [
+          "__data_end",
+          "global",
+          "1"
+        ],
+        [
+          "__heap_base",
+          "global",
+          "2"
+        ]
+      ],
+      "has_sudo_export": false,
+      "custom_section_count": 0
+    },
+    {
+      "code_id": 3845,
+      "wasm_sha256": "2ec66c22ad202992fc892c771ea46e707b7065a6d1b09e456974ce8fbdcb41b2",
+      "binary_bytes": 614707,
+      "wat_roundtrip_exact_bytes": true,
+      "wat_roundtrip_all_noncustom_sections_equal": true,
+      "exports": [
+        [
+          "memory",
+          "memory",
+          "0"
+        ],
+        [
+          "query",
+          "func",
+          "203"
+        ],
+        [
+          "execute",
+          "func",
+          "240"
+        ],
+        [
+          "instantiate",
+          "func",
+          "277"
+        ],
+        [
+          "migrate",
+          "func",
+          "297"
+        ],
+        [
+          "interface_version_8",
+          "func",
+          "521"
+        ],
+        [
+          "allocate",
+          "func",
+          "522"
+        ],
+        [
+          "deallocate",
+          "func",
+          "523"
+        ],
+        [
+          "requires_stargate",
+          "func",
+          "521"
+        ],
+        [
+          "requires_iterator",
+          "func",
+          "521"
+        ],
+        [
+          "requires_cosmwasm_1_1",
+          "func",
+          "521"
+        ],
+        [
+          "__data_end",
+          "global",
+          "1"
+        ],
+        [
+          "__heap_base",
+          "global",
+          "2"
+        ]
+      ],
+      "has_sudo_export": false,
+      "custom_section_count": 0
+    },
+    {
+      "code_id": 4033,
+      "wasm_sha256": "c31d867650725fda718f5b0821dea2238005885bdd774c7cd290fee8e804ece6",
+      "binary_bytes": 619932,
+      "wat_roundtrip_exact_bytes": true,
+      "wat_roundtrip_all_noncustom_sections_equal": true,
+      "exports": [
+        [
+          "memory",
+          "memory",
+          "0"
+        ],
+        [
+          "query",
+          "func",
+          "216"
+        ],
+        [
+          "execute",
+          "func",
+          "286"
+        ],
+        [
+          "migrate",
+          "func",
+          "353"
+        ],
+        [
+          "instantiate",
+          "func",
+          "365"
+        ],
+        [
+          "interface_version_8",
+          "func",
+          "552"
+        ],
+        [
+          "allocate",
+          "func",
+          "553"
+        ],
+        [
+          "deallocate",
+          "func",
+          "554"
+        ],
+        [
+          "requires_stargate",
+          "func",
+          "552"
+        ],
+        [
+          "requires_iterator",
+          "func",
+          "552"
+        ],
+        [
+          "requires_cosmwasm_1_1",
+          "func",
+          "552"
+        ],
+        [
+          "__data_end",
+          "global",
+          "1"
+        ],
+        [
+          "__heap_base",
+          "global",
+          "2"
+        ]
+      ],
+      "has_sudo_export": false,
+      "custom_section_count": 0
+    },
+    {
+      "code_id": 4037,
+      "wasm_sha256": "976b88dbc811edf7697de39f9ac700e2a10f8ca4ddb50b6f28b5640c6d41db62",
+      "binary_bytes": 623927,
+      "wat_roundtrip_exact_bytes": true,
+      "wat_roundtrip_all_noncustom_sections_equal": true,
+      "exports": [
+        [
+          "memory",
+          "memory",
+          "0"
+        ],
+        [
+          "instantiate",
+          "func",
+          "218"
+        ],
+        [
+          "execute",
+          "func",
+          "287"
+        ],
+        [
+          "migrate",
+          "func",
+          "354"
+        ],
+        [
+          "query",
+          "func",
+          "366"
+        ],
+        [
+          "interface_version_8",
+          "func",
+          "554"
+        ],
+        [
+          "allocate",
+          "func",
+          "555"
+        ],
+        [
+          "deallocate",
+          "func",
+          "556"
+        ],
+        [
+          "requires_stargate",
+          "func",
+          "554"
+        ],
+        [
+          "requires_iterator",
+          "func",
+          "554"
+        ],
+        [
+          "requires_cosmwasm_1_1",
+          "func",
+          "554"
+        ],
+        [
+          "__data_end",
+          "global",
+          "1"
+        ],
+        [
+          "__heap_base",
+          "global",
+          "2"
+        ]
+      ],
+      "has_sudo_export": false,
+      "custom_section_count": 0
+    },
+    {
+      "code_id": 4038,
+      "wasm_sha256": "814ad478aa883d23ba5effc9591ad683d31db329a645972001c0d426eeb31ee2",
+      "binary_bytes": 623917,
+      "wat_roundtrip_exact_bytes": true,
+      "wat_roundtrip_all_noncustom_sections_equal": true,
+      "exports": [
+        [
+          "memory",
+          "memory",
+          "0"
+        ],
+        [
+          "instantiate",
+          "func",
+          "218"
+        ],
+        [
+          "execute",
+          "func",
+          "287"
+        ],
+        [
+          "migrate",
+          "func",
+          "354"
+        ],
+        [
+          "query",
+          "func",
+          "366"
+        ],
+        [
+          "interface_version_8",
+          "func",
+          "554"
+        ],
+        [
+          "allocate",
+          "func",
+          "555"
+        ],
+        [
+          "deallocate",
+          "func",
+          "556"
+        ],
+        [
+          "requires_stargate",
+          "func",
+          "554"
+        ],
+        [
+          "requires_iterator",
+          "func",
+          "554"
+        ],
+        [
+          "requires_cosmwasm_1_1",
+          "func",
+          "554"
+        ],
+        [
+          "__data_end",
+          "global",
+          "1"
+        ],
+        [
+          "__heap_base",
+          "global",
+          "2"
+        ]
+      ],
+      "has_sudo_export": false,
+      "custom_section_count": 0
+    }
+  ]
+}

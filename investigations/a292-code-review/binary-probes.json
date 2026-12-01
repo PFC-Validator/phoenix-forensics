@@ -1,0 +1,638 @@
+{
+  "1257": {
+    "migration": {
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "new_contract_name",
+              "value": "eris-staking-hub"
+            },
+            {
+              "key": "new_contract_version",
+              "value": "1.5.0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "changed_keys": [],
+      "writes": [
+        [
+          "contract_info",
+          "{\"contract\":\"eris-staking-hub\",\"version\":\"1.5.0\"}"
+        ]
+      ]
+    },
+    "owner_timing_update": {
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "erishub/update_config"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "epoch_period": 259200,
+      "unbond_period": 1814400
+    },
+    "board_not_owner_update": {
+      "error": "Unauthorized: sender is not owner"
+    },
+    "epoch_period_zero": {
+      "ok": {
+        "messages": [],
+        "attributes": [
+          {
+            "key": "action",
+            "value": "erishub/update_config"
+          }
+        ],
+        "events": [],
+        "data": null
+      }
+    },
+    "epoch_period_max_u64": {
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "erishub/update_config"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "stored": 259200
+    },
+    "unbond_period_zero": {
+      "ok": {
+        "messages": [],
+        "attributes": [
+          {
+            "key": "action",
+            "value": "erishub/update_config"
+          }
+        ],
+        "events": [],
+        "data": null
+      }
+    },
+    "unbond_period_max_u64": {
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "erishub/update_config"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "stored": 1814400
+    },
+    "fee_0.1": {
+      "ok": {
+        "messages": [],
+        "attributes": [
+          {
+            "key": "action",
+            "value": "erishub/update_config"
+          }
+        ],
+        "events": [],
+        "data": null
+      }
+    },
+    "fee_0.11": {
+      "error": "Protocol_reward_fee greater than max"
+    },
+    "vote_owner": {
+      "error": "Unauthorized: sender is not vote operator"
+    },
+    "vote_board": {
+      "error": "Unauthorized: sender is not vote operator"
+    },
+    "vote_gauge": {
+      "ok": {
+        "messages": [
+          {
+            "id": 0,
+            "msg": {
+              "gov": {
+                "vote": {
+                  "proposal_id": 4853,
+                  "vote": "yes"
+                }
+              }
+            },
+            "gas_limit": null,
+            "reply_on": "never"
+          }
+        ],
+        "attributes": [
+          {
+            "key": "action",
+            "value": "erishub/vote"
+          }
+        ],
+        "events": [
+          {
+            "type": "erishub/voted",
+            "attributes": [
+              {
+                "key": "prop",
+                "value": "4853"
+              }
+            ]
+          }
+        ],
+        "data": null
+      }
+    },
+    "bond_10_into_5_95_target": {
+      "result": {
+        "ok": {
+          "messages": [
+            {
+              "id": 0,
+              "msg": {
+                "staking": {
+                  "delegate": {
+                    "validator": "val-a",
+                    "amount": {
+                      "denom": "uluna",
+                      "amount": "10"
+                    }
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            },
+            {
+              "id": 0,
+              "msg": {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+                    "msg": "eyJtaW50Ijp7InJlY2lwaWVudCI6InRlcnJhMWtlZmEyemdqbjQ1Y3RqMzJkM3RqZTVqZHd1czdweDZuMmtsZ3psIiwiYW1vdW50IjoiMTAifX0=",
+                    "funds": []
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            },
+            {
+              "id": 0,
+              "msg": {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+                    "msg": "eyJjYWxsYmFjayI6eyJjaGVja19yZWNlaXZlZF9jb2luIjp7InNuYXBzaG90Ijp7ImRlbm9tIjoidWx1bmEiLCJhbW91bnQiOiIwIn19fX0=",
+                    "funds": []
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            }
+          ],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "erishub/bond"
+            }
+          ],
+          "events": [
+            {
+              "type": "erishub/bonded",
+              "attributes": [
+                {
+                  "key": "receiver",
+                  "value": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl"
+                },
+                {
+                  "key": "uluna_bonded",
+                  "value": "10"
+                },
+                {
+                  "key": "ustake_minted",
+                  "value": "10"
+                }
+              ]
+            }
+          ],
+          "data": null
+        }
+      },
+      "chosen_validator": "val-a",
+      "mock_current_delegations": [
+        [
+          "val-a",
+          10
+        ],
+        [
+          "val-b",
+          90
+        ]
+      ],
+      "target_shares": [
+        5,
+        95
+      ]
+    },
+    "reconcile_received_7_expected_10": {
+      "ok": {
+        "messages": [],
+        "attributes": [
+          {
+            "key": "action",
+            "value": "erishub/reconcile"
+          }
+        ],
+        "events": [
+          {
+            "type": "erishub/reconciled",
+            "attributes": [
+              {
+                "key": "ids",
+                "value": "1"
+              },
+              {
+                "key": "uluna_deducted",
+                "value": "3"
+              }
+            ]
+          }
+        ],
+        "data": null
+      }
+    },
+    "reconcile_received_8_expected_10": {
+      "ok": {
+        "messages": [],
+        "attributes": [
+          {
+            "key": "action",
+            "value": "erishub/reconcile"
+          }
+        ],
+        "events": [
+          {
+            "type": "erishub/reconciled",
+            "attributes": [
+              {
+                "key": "ids",
+                "value": "1"
+              },
+              {
+                "key": "uluna_deducted",
+                "value": "2"
+              }
+            ]
+          }
+        ],
+        "data": null
+      }
+    },
+    "reconcile_received_10_expected_10": {
+      "ok": {
+        "messages": [],
+        "attributes": [
+          {
+            "key": "action",
+            "value": "erishub/reconcile"
+          }
+        ],
+        "events": [
+          {
+            "type": "erishub/reconciled",
+            "attributes": [
+              {
+                "key": "ids",
+                "value": "1"
+              },
+              {
+                "key": "uluna_deducted",
+                "value": "0"
+              }
+            ]
+          }
+        ],
+        "data": null
+      }
+    }
+  },
+  "2726": {
+    "migration": {
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "new_contract_name",
+              "value": "eris-staking-hub"
+            },
+            {
+              "key": "new_contract_version",
+              "value": "1.8.0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "changed_keys": [
+        "contract_info"
+      ],
+      "writes": [
+        [
+          "contract_info",
+          "{\"contract\":\"eris-staking-hub\",\"version\":\"1.8.0\"}"
+        ]
+      ]
+    },
+    "owner_timing_update": {
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "erishub/update_config"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "epoch_period": 1,
+      "unbond_period": 1
+    },
+    "board_not_owner_update": {
+      "error": "Unauthorized: sender is not owner"
+    },
+    "epoch_period_zero": {
+      "error": "epoch_period can't be zero"
+    },
+    "epoch_period_max_u64": {
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "erishub/update_config"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "stored": 18446744073709551615
+    },
+    "unbond_period_zero": {
+      "error": "unbond_period can't be zero"
+    },
+    "unbond_period_max_u64": {
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "erishub/update_config"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "stored": 18446744073709551615
+    },
+    "fee_0.1": {
+      "ok": {
+        "messages": [],
+        "attributes": [
+          {
+            "key": "action",
+            "value": "erishub/update_config"
+          }
+        ],
+        "events": [],
+        "data": null
+      }
+    },
+    "fee_0.11": {
+      "error": "Protocol_reward_fee greater than max"
+    },
+    "vote_owner": {
+      "error": "Unauthorized: sender is not vote operator"
+    },
+    "vote_board": {
+      "error": "Unauthorized: sender is not vote operator"
+    },
+    "vote_gauge": {
+      "ok": {
+        "messages": [
+          {
+            "id": 0,
+            "msg": {
+              "gov": {
+                "vote": {
+                  "proposal_id": 4853,
+                  "vote": "yes"
+                }
+              }
+            },
+            "gas_limit": null,
+            "reply_on": "never"
+          }
+        ],
+        "attributes": [
+          {
+            "key": "action",
+            "value": "erishub/vote"
+          }
+        ],
+        "events": [
+          {
+            "type": "erishub/voted",
+            "attributes": [
+              {
+                "key": "prop",
+                "value": "4853"
+              }
+            ]
+          }
+        ],
+        "data": null
+      }
+    },
+    "bond_10_into_5_95_target": {
+      "result": {
+        "ok": {
+          "messages": [
+            {
+              "id": 0,
+              "msg": {
+                "staking": {
+                  "delegate": {
+                    "validator": "val-b",
+                    "amount": {
+                      "denom": "uluna",
+                      "amount": "10"
+                    }
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            },
+            {
+              "id": 0,
+              "msg": {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+                    "msg": "eyJtaW50Ijp7InJlY2lwaWVudCI6InRlcnJhMWtlZmEyemdqbjQ1Y3RqMzJkM3RqZTVqZHd1czdweDZuMmtsZ3psIiwiYW1vdW50IjoiMTAifX0=",
+                    "funds": []
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            },
+            {
+              "id": 0,
+              "msg": {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+                    "msg": "eyJjYWxsYmFjayI6eyJjaGVja19yZWNlaXZlZF9jb2luIjp7InNuYXBzaG90Ijp7ImRlbm9tIjoidWx1bmEiLCJhbW91bnQiOiIwIn19fX0=",
+                    "funds": []
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            }
+          ],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "erishub/bond"
+            }
+          ],
+          "events": [
+            {
+              "type": "erishub/bonded",
+              "attributes": [
+                {
+                  "key": "receiver",
+                  "value": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl"
+                },
+                {
+                  "key": "uluna_bonded",
+                  "value": "10"
+                },
+                {
+                  "key": "ustake_minted",
+                  "value": "10"
+                }
+              ]
+            }
+          ],
+          "data": null
+        }
+      },
+      "chosen_validator": "val-b",
+      "mock_current_delegations": [
+        [
+          "val-a",
+          10
+        ],
+        [
+          "val-b",
+          90
+        ]
+      ],
+      "target_shares": [
+        5,
+        95
+      ]
+    },
+    "reconcile_received_7_expected_10": {
+      "error": "The reconciliation has too big of a balance difference between actual and expected balance. Actual: 7, Expected 10"
+    },
+    "reconcile_received_8_expected_10": {
+      "ok": {
+        "messages": [],
+        "attributes": [
+          {
+            "key": "action",
+            "value": "erishub/reconcile"
+          }
+        ],
+        "events": [
+          {
+            "type": "erishub/reconciled",
+            "attributes": [
+              {
+                "key": "ids",
+                "value": "1"
+              },
+              {
+                "key": "uluna_deducted",
+                "value": "2"
+              }
+            ]
+          }
+        ],
+        "data": null
+      }
+    },
+    "reconcile_received_10_expected_10": {
+      "ok": {
+        "messages": [],
+        "attributes": [
+          {
+            "key": "action",
+            "value": "erishub/reconcile"
+          }
+        ],
+        "events": [
+          {
+            "type": "erishub/reconciled",
+            "attributes": [
+              {
+                "key": "ids",
+                "value": "1"
+              },
+              {
+                "key": "uluna_deducted",
+                "value": "0"
+              }
+            ]
+          }
+        ],
+        "data": null
+      }
+    }
+  }
+}

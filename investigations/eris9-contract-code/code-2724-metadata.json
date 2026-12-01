@@ -1,0 +1,13 @@
+{
+  "source": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/code/2724",
+  "code_info": {
+    "code_id": "2724",
+    "creator": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+    "data_hash": "3D447C39BD379644E70CB8BB1FE08D2CAF05677D47C7C7F201B67D73259480A6",
+    "instantiate_permission": {
+      "permission": "Everybody",
+      "addresses": []
+    }
+  },
+  "download_sha256_matches_chain": true
+}

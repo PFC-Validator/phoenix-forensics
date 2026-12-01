@@ -1,7 +1,7 @@
 # Source and provenance
 
 - **Artifact:** `website/dist/record/sources/index.html`
-- **SHA-256:** `6bcafe2b03f9d1b96cf557f18b5904e4f2d0bdc56dbe951ad53168aa1980ec2f`
+- **SHA-256:** `a888d2a1e50aa15ed5e281d55174ce47965c253de143fe07156cb8b582acac0a`
 - **Artifact timestamp (UTC):** 2026-10-26T19:09:21.255176+00:00
 - **Classification:** Website record or generated presentation
 - **Acquisition / transformation:** Existing website build/preservation pipeline; no independent re-download by this provenance script.

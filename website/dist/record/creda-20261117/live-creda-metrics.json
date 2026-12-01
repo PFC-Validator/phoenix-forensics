@@ -1,0 +1,946 @@
+{
+  "source_url": "http://15.204.43.42:1317/cosmwasm/wasm/v1/contract/terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz/smart/eyJtZXRyaWNzIjp7fX0=",
+  "retrieved_at": "2026-11-17T18:21:23.879724+00:00",
+  "height": "23794862",
+  "response": {
+    "data": {
+      "total_supplied_usd": "398222.672291209056480732",
+      "total_borrowed_usd": "95667.519286765280551346",
+      "total_collateral_usd": "297566.618387044317115584",
+      "total_reserves_usd": "568.411990889569513821",
+      "assets": [
+        {
+          "info": {
+            "cw20": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+          },
+          "state": {
+            "info": {
+              "cw20": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct"
+            },
+            "proxy_addr": "terra1xz6l8cjp8w8ueagqejt997k26r7xt7kk5f3dr49kwl98unwervesmf39gz",
+            "vproxy_addr": "terra16pwqpach70se0rdqd8sffdam3ahcw4zuk2yvcfdl5f563ua0rkaq899rl8",
+            "ltv": "0.7",
+            "liquidation_threshold": "0.72",
+            "liquidation_penalty": "0.1",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "400000000000",
+            "supply_vtotal": "398671608518",
+            "collateral_vtotal": "398671608518",
+            "supply_index": "1.003332057843299208",
+            "borrow_cap": "400000000000",
+            "borrow_vtotal": "1005185",
+            "borrow_index": "1.012010768621616653",
+            "reserve_total": "324374.626398826870705173",
+            "borrow_rate_per_year": "0.000000317893134618",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": null,
+            "take_rate": null,
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "0"
+              },
+              {
+                "utilization": "0.8",
+                "rate": "0.1"
+              },
+              {
+                "utilization": "0.9",
+                "rate": "0.6"
+              },
+              {
+                "utilization": "1",
+                "rate": "1.5"
+              }
+            ]
+          },
+          "total_supplied": "400000005378",
+          "total_borrowed": "1017258",
+          "total_collateral": "400000005378",
+          "total_supplied_usd": "32366.1443151628044666",
+          "total_borrowed_usd": "0.0823117969777026",
+          "total_collateral_usd": "32366.1443151628044666",
+          "total_reserves": "324374",
+          "utilization": "0.000002543144965807",
+          "supply_apy": "0.000000000000727603",
+          "borrow_apy": "0.000000317893134618",
+          "borrow_index": "1.012010768621616653",
+          "supply_index": "1.003332057843299208",
+          "proxy_addr": "terra1xz6l8cjp8w8ueagqejt997k26r7xt7kk5f3dr49kwl98unwervesmf39gz",
+          "vproxy_addr": "terra16pwqpach70se0rdqd8sffdam3ahcw4zuk2yvcfdl5f563ua0rkaq899rl8",
+          "price": "0.0809153597",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        },
+        {
+          "info": {
+            "cw20": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490"
+          },
+          "state": {
+            "info": {
+              "cw20": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490"
+            },
+            "proxy_addr": "terra1dueg0x6e6xaztd4a9vkt95yvgxr0r2ashq9ndlvkvnvuudc5jg8s208jdr",
+            "vproxy_addr": "terra1p7qrurq00dk7tztfctmslx6cwrl6s7efv73xmaj5gpwe83sm5sesxeged7",
+            "ltv": "0.7",
+            "liquidation_threshold": "0.72",
+            "liquidation_penalty": "0.1",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "150000000000",
+            "supply_vtotal": "59002594561",
+            "collateral_vtotal": "59002594561",
+            "supply_index": "1.004418197841930141",
+            "borrow_cap": null,
+            "borrow_vtotal": "4328085103",
+            "borrow_index": "1.018828013860981999",
+            "reserve_total": "5006817.453609942723020571",
+            "borrow_rate_per_year": "0.009300814880350693",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": null,
+            "take_rate": null,
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "0"
+              },
+              {
+                "utilization": "0.8",
+                "rate": "0.1"
+              },
+              {
+                "utilization": "0.9",
+                "rate": "0.6"
+              },
+              {
+                "utilization": "1",
+                "rate": "1.5"
+              }
+            ]
+          },
+          "total_supplied": "59263279696",
+          "total_borrowed": "4409574349",
+          "total_collateral": "59263279696",
+          "total_supplied_usd": "6022.441660348850216",
+          "total_borrowed_usd": "448.1089200605901665",
+          "total_collateral_usd": "6022.441660348850216",
+          "total_reserves": "5006817",
+          "utilization": "0.074406519038763662",
+          "supply_apy": "0.000622837133523747",
+          "borrow_apy": "0.009300814880350693",
+          "borrow_index": "1.018828013860981999",
+          "supply_index": "1.004418197841930141",
+          "proxy_addr": "terra1dueg0x6e6xaztd4a9vkt95yvgxr0r2ashq9ndlvkvnvuudc5jg8s208jdr",
+          "vproxy_addr": "terra1p7qrurq00dk7tztfctmslx6cwrl6s7efv73xmaj5gpwe83sm5sesxeged7",
+          "price": "0.1016218085",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        },
+        {
+          "info": {
+            "native": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp"
+          },
+          "state": {
+            "info": {
+              "native": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp"
+            },
+            "proxy_addr": "terra1qfp5keg6ax6q8rw2qwhj5a54mjgykv96pf7g077xznrm77f7c9yslalaqs",
+            "vproxy_addr": "terra1trnjmu44me88x4t9uefkxqw4u7u6rpz2v3rjcdests8u9e6gdz8qghvzmd",
+            "ltv": "0.45",
+            "liquidation_threshold": "0.47",
+            "liquidation_penalty": "0.15",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "200000000000",
+            "supply_vtotal": "204167648395",
+            "collateral_vtotal": "204167648395",
+            "supply_index": "0.979587050801129932",
+            "borrow_cap": "0",
+            "borrow_vtotal": "0",
+            "borrow_index": "1",
+            "reserve_total": "523887540.881770022525901149",
+            "borrow_rate_per_year": "0",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": null,
+            "take_rate": {
+              "fixed": "0.02"
+            },
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "0"
+              },
+              {
+                "utilization": "0.8",
+                "rate": "0.1"
+              },
+              {
+                "utilization": "1",
+                "rate": "1"
+              }
+            ]
+          },
+          "total_supplied": "199999984560",
+          "total_borrowed": "0",
+          "total_collateral": "199999984560",
+          "total_supplied_usd": "45115.411197089986704",
+          "total_borrowed_usd": "0",
+          "total_collateral_usd": "45115.411197089986704",
+          "total_reserves": "523887540",
+          "utilization": "0",
+          "supply_apy": "0",
+          "borrow_apy": "0",
+          "borrow_index": "1",
+          "supply_index": "0.979587050801129932",
+          "proxy_addr": "terra1qfp5keg6ax6q8rw2qwhj5a54mjgykv96pf7g077xznrm77f7c9yslalaqs",
+          "vproxy_addr": "terra1trnjmu44me88x4t9uefkxqw4u7u6rpz2v3rjcdests8u9e6gdz8qghvzmd",
+          "price": "0.2255770734",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        },
+        {
+          "info": {
+            "native": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/46/bluechip/amplp"
+          },
+          "state": {
+            "info": {
+              "native": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/46/bluechip/amplp"
+            },
+            "proxy_addr": "terra1enx63sm580h7es982wvggxz02kz55lvvjzt6qvtjusk762566chshzrxrm",
+            "vproxy_addr": "terra1xh4rl84yedey4hfacaq229drq5wz5gd9lvrc93q2n8vfwzmp64ms70e96r",
+            "ltv": "0.45",
+            "liquidation_threshold": "0.47",
+            "liquidation_penalty": "0.15",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "0",
+            "supply_vtotal": "84678",
+            "collateral_vtotal": "84678",
+            "supply_index": "0.985509231431251601",
+            "borrow_cap": "0",
+            "borrow_vtotal": "0",
+            "borrow_index": "1",
+            "reserve_total": "431.40793433591393063",
+            "borrow_rate_per_year": "0",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": null,
+            "take_rate": {
+              "fixed": "0.02"
+            },
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "0"
+              },
+              {
+                "utilization": "0.8",
+                "rate": "0.1"
+              },
+              {
+                "utilization": "1",
+                "rate": "1"
+              }
+            ]
+          },
+          "total_supplied": "83450",
+          "total_borrowed": "0",
+          "total_collateral": "83450",
+          "total_supplied_usd": "0.27017147400116",
+          "total_borrowed_usd": "0",
+          "total_collateral_usd": "0.27017147400116",
+          "total_reserves": "431",
+          "utilization": "0",
+          "supply_apy": "0",
+          "borrow_apy": "0",
+          "borrow_index": "1",
+          "supply_index": "0.985509231431251601",
+          "proxy_addr": "terra1enx63sm580h7es982wvggxz02kz55lvvjzt6qvtjusk762566chshzrxrm",
+          "vproxy_addr": "terra1xh4rl84yedey4hfacaq229drq5wz5gd9lvrc93q2n8vfwzmp64ms70e96r",
+          "price": "3.2375251528",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        },
+        {
+          "info": {
+            "native": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/52/single/amplp"
+          },
+          "state": {
+            "info": {
+              "native": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/52/single/amplp"
+            },
+            "proxy_addr": "terra12xh3t92z5ma2mnn6y3k2tupwfasqclj799v6apr5f5jw58a8lcast6eg2r",
+            "vproxy_addr": "terra1p0x7zzpqcjdk0a5u50txu3y6mjhwtwre85nz7wn0xve0ugkvyynsrwn5fx",
+            "ltv": "0.45",
+            "liquidation_threshold": "0.47",
+            "liquidation_penalty": "0.15",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "0",
+            "supply_vtotal": "102600211",
+            "collateral_vtotal": "102600211",
+            "supply_index": "0.981476992307945936",
+            "borrow_cap": "0",
+            "borrow_vtotal": "0",
+            "borrow_index": "1",
+            "reserve_total": "805178.713476737255570359",
+            "borrow_rate_per_year": "0",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": null,
+            "take_rate": {
+              "fixed": "0.02"
+            },
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "0"
+              },
+              {
+                "utilization": "0.8",
+                "rate": "0.1"
+              },
+              {
+                "utilization": "1",
+                "rate": "1"
+              }
+            ]
+          },
+          "total_supplied": "100699746",
+          "total_borrowed": "0",
+          "total_collateral": "100699746",
+          "total_supplied_usd": "238.4322647168073276",
+          "total_borrowed_usd": "0",
+          "total_collateral_usd": "238.4322647168073276",
+          "total_reserves": "805178",
+          "utilization": "0",
+          "supply_apy": "0",
+          "borrow_apy": "0",
+          "borrow_index": "1",
+          "supply_index": "0.981476992307945936",
+          "proxy_addr": "terra12xh3t92z5ma2mnn6y3k2tupwfasqclj799v6apr5f5jw58a8lcast6eg2r",
+          "vproxy_addr": "terra1p0x7zzpqcjdk0a5u50txu3y6mjhwtwre85nz7wn0xve0ugkvyynsrwn5fx",
+          "price": "2.3677543806",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        },
+        {
+          "info": {
+            "native": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/65/bluechip/amplp"
+          },
+          "state": {
+            "info": {
+              "native": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/65/bluechip/amplp"
+            },
+            "proxy_addr": "terra1mze7u6qm7d79cuu8rfm7ne994l7jzlrp382ueelgrhwcwhvlg6jq92yjwp",
+            "vproxy_addr": "terra16zhd8gahy7d6ve5fm4ljfaqm4a6c6v40upnnzxzu4ev25p8nk48sstfh3v",
+            "ltv": "0.45",
+            "liquidation_threshold": "0.47",
+            "liquidation_penalty": "0.15",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "60000000000",
+            "supply_vtotal": "30456986905",
+            "collateral_vtotal": "30456986905",
+            "supply_index": "0.997222056813161163",
+            "borrow_cap": "0",
+            "borrow_vtotal": "0",
+            "borrow_index": "1",
+            "reserve_total": "84510026.772283683019955895",
+            "borrow_rate_per_year": "0",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": null,
+            "take_rate": {
+              "fixed": "0.02"
+            },
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "0"
+              },
+              {
+                "utilization": "0.8",
+                "rate": "0.1"
+              },
+              {
+                "utilization": "1",
+                "rate": "1"
+              }
+            ]
+          },
+          "total_supplied": "30372379125",
+          "total_borrowed": "0",
+          "total_collateral": "30372379125",
+          "total_supplied_usd": "65077.5588447998058375",
+          "total_borrowed_usd": "0",
+          "total_collateral_usd": "65077.5588447998058375",
+          "total_reserves": "84510026",
+          "utilization": "0",
+          "supply_apy": "0",
+          "borrow_apy": "0",
+          "borrow_index": "1",
+          "supply_index": "0.997222056813161163",
+          "proxy_addr": "terra1mze7u6qm7d79cuu8rfm7ne994l7jzlrp382ueelgrhwcwhvlg6jq92yjwp",
+          "vproxy_addr": "terra16zhd8gahy7d6ve5fm4ljfaqm4a6c6v40upnnzxzu4ev25p8nk48sstfh3v",
+          "price": "2.1426559499",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        },
+        {
+          "info": {
+            "native": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/66/single/amplp"
+          },
+          "state": {
+            "info": {
+              "native": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/66/single/amplp"
+            },
+            "proxy_addr": "terra1l45wq6utsjtydn9ek7medz3j49ldec2wjjdr3qldkas5vused9fq8xdffd",
+            "vproxy_addr": "terra1jlvxxpqkvzmx67gg6g5wpnffp0yly87phc68ls8gxvu357gahhxsuujll2",
+            "ltv": "0.45",
+            "liquidation_threshold": "0.47",
+            "liquidation_penalty": "0.15",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "0",
+            "supply_vtotal": "84",
+            "collateral_vtotal": "84",
+            "supply_index": "0.997222157619879709",
+            "borrow_cap": "0",
+            "borrow_vtotal": "0",
+            "borrow_index": "1",
+            "reserve_total": "23938182.986047743090169826",
+            "borrow_rate_per_year": "0",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": null,
+            "take_rate": {
+              "fixed": "0.02"
+            },
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "0"
+              },
+              {
+                "utilization": "0.8",
+                "rate": "0.1"
+              },
+              {
+                "utilization": "1",
+                "rate": "1"
+              }
+            ]
+          },
+          "total_supplied": "83",
+          "total_borrowed": "0",
+          "total_collateral": "83",
+          "total_supplied_usd": "0.0001749059484886",
+          "total_borrowed_usd": "0",
+          "total_collateral_usd": "0.0001749059484886",
+          "total_reserves": "23938182",
+          "utilization": "0",
+          "supply_apy": "0",
+          "borrow_apy": "0",
+          "borrow_index": "1",
+          "supply_index": "0.997222157619879709",
+          "proxy_addr": "terra1l45wq6utsjtydn9ek7medz3j49ldec2wjjdr3qldkas5vused9fq8xdffd",
+          "vproxy_addr": "terra1jlvxxpqkvzmx67gg6g5wpnffp0yly87phc68ls8gxvu357gahhxsuujll2",
+          "price": "2.1073005842",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        },
+        {
+          "info": {
+            "native": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62"
+          },
+          "state": {
+            "info": {
+              "native": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62"
+            },
+            "proxy_addr": "terra1uaeurwsl8va4jnzdpptwxvpaqjtxfxcu33re7vknpanayw6hdejsxn5fwc",
+            "vproxy_addr": "terra1jvz2m6fwhmgx9h26ltu9dr43cea4xjn4nwc7ygh4eeed79uf37zszaxpk4",
+            "ltv": "0.7",
+            "liquidation_threshold": "0.72",
+            "liquidation_penalty": "0.1",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "4000000000000000000",
+            "supply_vtotal": "1056910604691776369",
+            "collateral_vtotal": "1042585914154307726",
+            "supply_index": "1.036181665534987622",
+            "borrow_cap": null,
+            "borrow_vtotal": "273818517",
+            "borrow_index": "1.076734156177334663",
+            "reserve_total": "104544565495545.416455210712395558",
+            "borrow_rate_per_year": "0.000000000067303423",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": null,
+            "take_rate": null,
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "0"
+              },
+              {
+                "utilization": "0.8",
+                "rate": "0.2"
+              },
+              {
+                "utilization": "1",
+                "rate": "1"
+              }
+            ]
+          },
+          "total_supplied": "1095151390691115740",
+          "total_borrowed": "294829749",
+          "total_collateral": "1080308408991728205",
+          "total_supplied_usd": "4205.458766801977226432",
+          "total_borrowed_usd": "0.000001132167080446",
+          "total_collateral_usd": "4148.460667686403501284",
+          "total_reserves": "104544565495545",
+          "utilization": "0.000000000269213691",
+          "supply_apy": "0",
+          "borrow_apy": "0.000000000067303423",
+          "borrow_index": "1.076734156177334663",
+          "supply_index": "1.036181665534987622",
+          "proxy_addr": "terra1uaeurwsl8va4jnzdpptwxvpaqjtxfxcu33re7vknpanayw6hdejsxn5fwc",
+          "vproxy_addr": "terra1jvz2m6fwhmgx9h26ltu9dr43cea4xjn4nwc7ygh4eeed79uf37zszaxpk4",
+          "price": "3840.0706994017",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        },
+        {
+          "info": {
+            "native": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB"
+          },
+          "state": {
+            "info": {
+              "native": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB"
+            },
+            "proxy_addr": "terra1hf6eu7cyf470d3udzcymrmy4j2mk4e2z5tpf4y8jnekm7yf2lvysy602nm",
+            "vproxy_addr": "terra17tqkdsdu4kwf5v67v7htl36clqcx5n3ycxm4v4s848458jfjzhtq6pap53",
+            "ltv": "0.7",
+            "liquidation_threshold": "0.72",
+            "liquidation_penalty": "0.1",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "0",
+            "supply_vtotal": "127733485",
+            "collateral_vtotal": "127733485",
+            "supply_index": "1.070690748108416395",
+            "borrow_cap": "0",
+            "borrow_vtotal": "91164561",
+            "borrow_index": "1.11698612411967912",
+            "reserve_total": "4996034.158331297178079489",
+            "borrow_rate_per_year": "1",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": null,
+            "take_rate": null,
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "1"
+              },
+              {
+                "utilization": "1",
+                "rate": "1"
+              }
+            ]
+          },
+          "total_supplied": "136763060",
+          "total_borrowed": "101829549",
+          "total_collateral": "136763060",
+          "total_supplied_usd": "136.71806495326",
+          "total_borrowed_usd": "101.796047078379",
+          "total_collateral_usd": "136.71806495326",
+          "total_reserves": "4996034",
+          "utilization": "0.744569103674632609",
+          "supply_apy": "0.670112193307169348",
+          "borrow_apy": "1",
+          "borrow_index": "1.11698612411967912",
+          "supply_index": "1.070690748108416395",
+          "proxy_addr": "terra1hf6eu7cyf470d3udzcymrmy4j2mk4e2z5tpf4y8jnekm7yf2lvysy602nm",
+          "vproxy_addr": "terra17tqkdsdu4kwf5v67v7htl36clqcx5n3ycxm4v4s848458jfjzhtq6pap53",
+          "price": "0.999671",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        },
+        {
+          "info": {
+            "native": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB"
+          },
+          "state": {
+            "info": {
+              "native": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB"
+            },
+            "proxy_addr": "terra1x7n08j4sp5272gcq48d6vdylyav0t23p895e7g2wahnzpqzqhmcqjey3ev",
+            "vproxy_addr": "terra1jjvy4s4tyw3ym6s3wk896up6jthvha9vtwaetah3z33sd788lttswhrcpc",
+            "ltv": "0.7",
+            "liquidation_threshold": "0.72",
+            "liquidation_penalty": "0.1",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "400000000",
+            "supply_vtotal": "117479059",
+            "collateral_vtotal": "117479059",
+            "supply_index": "1.00194293989977068",
+            "borrow_cap": "300000000",
+            "borrow_vtotal": "13359667",
+            "borrow_index": "1.016915776593778382",
+            "reserve_total": "1572.92478747159818062",
+            "borrow_rate_per_year": "0.02885474085974153",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": null,
+            "take_rate": null,
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "0"
+              },
+              {
+                "utilization": "0.8",
+                "rate": "0.2"
+              },
+              {
+                "utilization": "1",
+                "rate": "1"
+              }
+            ]
+          },
+          "total_supplied": "117707313",
+          "total_borrowed": "13585656",
+          "total_collateral": "117707313",
+          "total_supplied_usd": "78777.97337151",
+          "total_borrowed_usd": "9092.47199112",
+          "total_collateral_usd": "78777.97337151",
+          "total_reserves": "1572",
+          "utilization": "0.11541896296621774",
+          "supply_apy": "0.002997345840021285",
+          "borrow_apy": "0.02885474085974153",
+          "borrow_index": "1.016915776593778382",
+          "supply_index": "1.00194293989977068",
+          "proxy_addr": "terra1x7n08j4sp5272gcq48d6vdylyav0t23p895e7g2wahnzpqzqhmcqjey3ev",
+          "vproxy_addr": "terra1jjvy4s4tyw3ym6s3wk896up6jthvha9vtwaetah3z33sd788lttswhrcpc",
+          "price": "66927",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        },
+        {
+          "info": {
+            "native": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1"
+          },
+          "state": {
+            "info": {
+              "native": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1"
+            },
+            "proxy_addr": "terra1ff3473fjsstf6kgde2hsywnswr6p83qy6x34x6emxhdky4a49vhqnn3n7u",
+            "vproxy_addr": "terra1dvk2j23wfp2asp7thmdsuxsw5lhxdvpurlvyvjudfrj8uypve6uqws2e8g",
+            "ltv": "0.7",
+            "liquidation_threshold": "0.72",
+            "liquidation_penalty": "0.1",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "20000000000",
+            "supply_vtotal": "6200158237",
+            "collateral_vtotal": "6200158237",
+            "supply_index": "1.037723919977437781",
+            "borrow_cap": null,
+            "borrow_vtotal": "285536487",
+            "borrow_index": "1.066052470148349127",
+            "reserve_total": "4230787.982067480126010836",
+            "borrow_rate_per_year": "0.022891184266857495",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": null,
+            "take_rate": null,
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "0.02"
+              },
+              {
+                "utilization": "0.9",
+                "rate": "0.075"
+              },
+              {
+                "utilization": "1",
+                "rate": "1"
+              }
+            ]
+          },
+          "total_supplied": "6434052510",
+          "total_borrowed": "304396877",
+          "total_collateral": "6434052510",
+          "total_supplied_usd": "6989.556658251509934",
+          "total_borrowed_usd": "330.6779382169381618",
+          "total_collateral_usd": "6989.556658251509934",
+          "total_reserves": "4230787",
+          "utilization": "0.047310287960332484",
+          "supply_apy": "0.000974689667476254",
+          "borrow_apy": "0.022891184266857495",
+          "borrow_index": "1.066052470148349127",
+          "supply_index": "1.037723919977437781",
+          "proxy_addr": "terra1ff3473fjsstf6kgde2hsywnswr6p83qy6x34x6emxhdky4a49vhqnn3n7u",
+          "vproxy_addr": "terra1dvk2j23wfp2asp7thmdsuxsw5lhxdvpurlvyvjudfrj8uypve6uqws2e8g",
+          "price": "1.0863381434",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        },
+        {
+          "info": {
+            "native": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C"
+          },
+          "state": {
+            "info": {
+              "native": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C"
+            },
+            "proxy_addr": "terra15x4ct4x6p2ewjphqghe3tcwkhhl8a87wvnpl7m6qarzpkqcc2q5qrsv4lh",
+            "vproxy_addr": "terra1axq73vhhyx0sgwsqedyjecjtp94xj6vhuexg7zgmrr5ml6ugahpsasahtf",
+            "ltv": "0.7",
+            "liquidation_threshold": "0.72",
+            "liquidation_penalty": "0.1",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "0",
+            "supply_vtotal": "0",
+            "collateral_vtotal": "0",
+            "supply_index": "1.051259878993242925",
+            "borrow_cap": "0",
+            "borrow_vtotal": "0",
+            "borrow_index": "1.073133570456382259",
+            "reserve_total": "0.548294020600454395",
+            "borrow_rate_per_year": "0",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": null,
+            "take_rate": null,
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "0"
+              },
+              {
+                "utilization": "0.8",
+                "rate": "0.2"
+              },
+              {
+                "utilization": "1",
+                "rate": "1"
+              }
+            ]
+          },
+          "total_supplied": "0",
+          "total_borrowed": "0",
+          "total_collateral": "0",
+          "total_supplied_usd": "0",
+          "total_borrowed_usd": "0",
+          "total_collateral_usd": "0",
+          "total_reserves": "0",
+          "utilization": "0",
+          "supply_apy": "0",
+          "borrow_apy": "0",
+          "borrow_index": "1.073133570456382259",
+          "supply_index": "1.051259878993242925",
+          "proxy_addr": "terra15x4ct4x6p2ewjphqghe3tcwkhhl8a87wvnpl7m6qarzpkqcc2q5qrsv4lh",
+          "vproxy_addr": "terra1axq73vhhyx0sgwsqedyjecjtp94xj6vhuexg7zgmrr5ml6ugahpsasahtf",
+          "price": "2305.0773333333",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        },
+        {
+          "info": {
+            "native": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B"
+          },
+          "state": {
+            "info": {
+              "native": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B"
+            },
+            "proxy_addr": "terra1kqlnp3928cx3tct8qklzc5aw30fgpvp68at3v9my4jsx95s50w4sds54xt",
+            "vproxy_addr": "terra1eu2q29k5nnvwzjf6x89rzccevd442304793xp7xqt4f9t9kz6c8qczfd65",
+            "ltv": "0.7",
+            "liquidation_threshold": "0.72",
+            "liquidation_penalty": "0.1",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "50000000000",
+            "supply_vtotal": "36242549406",
+            "collateral_vtotal": "36237555719",
+            "supply_index": "1.002097969273841223",
+            "borrow_cap": "30000000000",
+            "borrow_vtotal": "6466009931",
+            "borrow_index": "1.005544751134337931",
+            "reserve_total": "4210563.47539717308445334",
+            "borrow_rate_per_year": "0.030940294908198934",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": null,
+            "take_rate": null,
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "0.02"
+              },
+              {
+                "utilization": "0.9",
+                "rate": "0.075"
+              },
+              {
+                "utilization": "1",
+                "rate": "1"
+              }
+            ]
+          },
+          "total_supplied": "36318585161",
+          "total_borrowed": "6501862346",
+          "total_collateral": "36313580997",
+          "total_supplied_usd": "36306.636346482031",
+          "total_borrowed_usd": "6499.723233288166",
+          "total_collateral_usd": "36301.633828851987",
+          "total_reserves": "4210563",
+          "utilization": "0.179023007564234558",
+          "supply_apy": "0.00498512218445113",
+          "borrow_apy": "0.030940294908198934",
+          "borrow_index": "1.005544751134337931",
+          "supply_index": "1.002097969273841223",
+          "proxy_addr": "terra1kqlnp3928cx3tct8qklzc5aw30fgpvp68at3v9my4jsx95s50w4sds54xt",
+          "vproxy_addr": "terra1eu2q29k5nnvwzjf6x89rzccevd442304793xp7xqt4f9t9kz6c8qczfd65",
+          "price": "0.999671",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        },
+        {
+          "info": {
+            "native": "uluna"
+          },
+          "state": {
+            "info": {
+              "native": "uluna"
+            },
+            "proxy_addr": "terra1eufv46cqaaey64f6cjdxgcdjmzw0xsasuw7cyjqawp0pj4jw5gtsgdcqlt",
+            "vproxy_addr": "terra1e5455umzz9e72vpltrvyf6rnnrzygzupqer5dkwufjfmrurrz3rq43nnh5",
+            "ltv": "0.7",
+            "liquidation_threshold": "0.72",
+            "liquidation_penalty": "0.1",
+            "paused_apr": false,
+            "disable_borrow": false,
+            "disable_supply": false,
+            "disable_withdraw": false,
+            "disable_liquidate": false,
+            "can_be_collateral": true,
+            "supply_cap": "4000000000000",
+            "supply_vtotal": "3201757822927",
+            "collateral_vtotal": "582942571232",
+            "supply_index": "1.168765723932417812",
+            "borrow_cap": null,
+            "borrow_vtotal": "1913594683654",
+            "borrow_index": "1.259232595615189856",
+            "reserve_total": "6116387950.090935932331933962",
+            "borrow_rate_per_year": "0.160982984803194451",
+            "last_update_nanos": 1794939677689305875,
+            "reserve_factor": {
+              "fixed": "0.2"
+            },
+            "take_rate": null,
+            "isolation": null,
+            "borrow_rates": [
+              {
+                "utilization": "0",
+                "rate": "0"
+              },
+              {
+                "utilization": "0.8",
+                "rate": "0.2"
+              },
+              {
+                "utilization": "0.9",
+                "rate": "0.6"
+              },
+              {
+                "utilization": "1",
+                "rate": "1.5"
+              }
+            ]
+          },
+          "total_supplied": "3742104799769",
+          "total_borrowed": "2409660800453",
+          "total_collateral": "681323296276",
+          "total_supplied_usd": "122986.07045471207412",
+          "total_borrowed_usd": "79194.65884407206244",
+          "total_collateral_usd": "22392.01716729295248",
+          "total_reserves": "6116387950",
+          "utilization": "0.643931939212859104",
+          "supply_apy": "0.082929668467676184",
+          "borrow_apy": "0.160982984803194451",
+          "borrow_index": "1.259232595615189856",
+          "supply_index": "1.168765723932417812",
+          "proxy_addr": "terra1eufv46cqaaey64f6cjdxgcdjmzw0xsasuw7cyjqawp0pj4jw5gtsgdcqlt",
+          "vproxy_addr": "terra1e5455umzz9e72vpltrvyf6rnnrzygzupqer5dkwufjfmrurrz3rq43nnh5",
+          "price": "0.03286548",
+          "price_healthy": true,
+          "user_wallet_balance": null
+        }
+      ],
+      "portfolio": null
+    }
+  }
+}

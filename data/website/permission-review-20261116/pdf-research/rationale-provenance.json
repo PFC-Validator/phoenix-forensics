@@ -1,0 +1,15 @@
+{
+  "captured_at": "2026-11-16T19:55:58.176254+00:00",
+  "source_url": "https://raw.githubusercontent.com/phoenix-directive/core/e68dd029990a4cf347157f2426cabba4d9eb5c30/app/ante/blacklist/blacklist.go",
+  "sha256": "27a395339e854fe79c83264a1370bb69ded2af19b70f6717c35159fe0dd9d7be",
+  "matches": [
+    {
+      "line": 483,
+      "text": "\"terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz\": true, // attacker"
+    }
+  ],
+  "other_sources": {
+    "core-pr31-files.json": "https://api.github.com/repos/phoenix-directive/core/pulls/31/files?per_page=100",
+    "proposal4852.json": "https://terra-rest.publicnode.com/cosmos/gov/v1/proposals/4852"
+  }
+}

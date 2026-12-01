@@ -10,6 +10,8 @@ Start with `REPORT.md`, then `PAYMENTS.md` for the ownership, validator-transfer
 
 ## Contents
 
+[Treasury OTC sales through 1 December 2026](data/treasury/otc_20261201/README.md) reconciles the sale proposals, ballots, fills, subsequent transfers and Binance price benchmarks against source records. Run `python3 analysis/verify_treasury_otc.py` to check the supplement offline.
+
 - `data/`: raw chain/forum records and CSV voting histories.
 - `repos/`: exact source code and governance documents reviewed.
 - `downloads/packaged_ledger.json`: preserved authority-use ledger and transaction locators.

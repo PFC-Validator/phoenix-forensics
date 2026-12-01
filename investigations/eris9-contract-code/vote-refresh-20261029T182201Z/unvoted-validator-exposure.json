@@ -1,0 +1,470 @@
+[
+  {
+    "name": "Allnodes",
+    "operator": "terravaloper120ppepaj2lh5vreadx42wnjjznh55vvktp78wk",
+    "account": "terra120ppepaj2lh5vreadx42wnjjznh55vvktwj679",
+    "native_stake_luna": "20009738.044115",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "20009738.044115"
+  },
+  {
+    "name": "KuCoin LUNA Node",
+    "operator": "terravaloper1gdvfugy7vt9vk8evntwe54knsqyncmpjzyhljt",
+    "account": "terra1gdvfugy7vt9vk8evntwe54knsqyncmpjztmzzc",
+    "native_stake_luna": "16335260.20561",
+    "amp_luna": "0",
+    "amp_percent": "0E+5",
+    "other_native_stake_luna": "16335260.20561"
+  },
+  {
+    "name": "VegasNode",
+    "operator": "terravaloper1zan8943qgnkdnrxcpg3krhagpsll7acdpr7kqj",
+    "account": "terra1zan8943qgnkdnrxcpg3krhagpsll7acdpvjtsp",
+    "native_stake_luna": "15753256.767569",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "15753256.767569"
+  },
+  {
+    "name": "Terrascope",
+    "operator": "terravaloper1jt8pcx4sesgztjkjsvjjqtvyfgcehqx09u4exq",
+    "account": "terra1jt8pcx4sesgztjkjsvjjqtvyfgcehqx09neykn",
+    "native_stake_luna": "6694590.222038",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "6694590.222038"
+  },
+  {
+    "name": "Pro-Nodes75",
+    "operator": "terravaloper1puzp2yjqps43x7nse33svljc550xjz35jxg432",
+    "account": "terra1puzp2yjqps43x7nse33svljc550xjz35jfygpe",
+    "native_stake_luna": "4395426.795013",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "4395426.795013"
+  },
+  {
+    "name": "0base.vc",
+    "operator": "terravaloper1plxp55happ379eevsnk2xeuwzsrldsmqduyu36",
+    "account": "terra1plxp55happ379eevsnk2xeuwzsrldsmqdngppf",
+    "native_stake_luna": "3876376.214346",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "3876376.214346"
+  },
+  {
+    "name": "Aardvark",
+    "operator": "terravaloper1wzvgc8j840qtsfsa55kuf9cypqwa2tqnkrduqx",
+    "account": "terra1wzvgc8j840qtsfsa55kuf9cypqwa2tqnkvpps4",
+    "native_stake_luna": "3410200.197253",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "3410200.197253"
+  },
+  {
+    "name": "Centauri Alpha",
+    "operator": "terravaloper1fs8g3mlg3f4f4yrckvwk7dk4lt3nv4gtx2uqwj",
+    "account": "terra1fs8g3mlg3f4f4yrckvwk7dk4lt3nv4gtx9sa7p",
+    "native_stake_luna": "2890565.06988",
+    "amp_luna": "0",
+    "amp_percent": "0E+5",
+    "other_native_stake_luna": "2890565.06988"
+  },
+  {
+    "name": "Core Dev (Engineering@Terra)",
+    "operator": "terravaloper14rftkw37eltf74degzajq4s5phg23vjlu9h9as",
+    "account": "terra14rftkw37eltf74degzajq4s5phg23vjlu2mcdr",
+    "native_stake_luna": "2616919.559738",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "2616919.559738"
+  },
+  {
+    "name": "Coinage x DAIC",
+    "operator": "terravaloper17kh8ngu3s74epwympaxrp4ukahm5rvtf5zc8ma",
+    "account": "terra17kh8ngu3s74epwympaxrp4ukahm5rvtf5d56tw",
+    "native_stake_luna": "2430025.468959",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "2430025.468959"
+  },
+  {
+    "name": "Orion - Auto-Compound",
+    "operator": "terravaloper1dvl464gpzxwru4a97q6pzqv7n7rcnxwlyspnau",
+    "account": "terra1dvl464gpzxwru4a97q6pzqv7n7rcnxwlyldwd0",
+    "native_stake_luna": "2401582.224963",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "2401582.224963"
+  },
+  {
+    "name": "ISS",
+    "operator": "terravaloper17q3y0exn6ndxkf78rcvj70gp7mrezmdx4z54xu",
+    "account": "terra17q3y0exn6ndxkf78rcvj70gp7mrezmdx4dcgk0",
+    "native_stake_luna": "2394162.945164",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "2394162.945164"
+  },
+  {
+    "name": "owlstake",
+    "operator": "terravaloper1lg8zwpjvyx4pqy0j5ue2kf08edkuwy6l0j7f0h",
+    "account": "terra1lg8zwpjvyx4pqy0j5ue2kf08edkuwy6l0aj5ly",
+    "native_stake_luna": "2115744.543099",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "2115744.543099"
+  },
+  {
+    "name": "Secure Secrets",
+    "operator": "terravaloper1wzu2j73nvccghywtghku5ch59f67jykw58na64",
+    "account": "terra1wzu2j73nvccghywtghku5ch59f67jykw5glq2x",
+    "native_stake_luna": "1832365.493421",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "1832365.493421"
+  },
+  {
+    "name": "Y",
+    "operator": "terravaloper18pmvpy25zc7x0u8ppefuyyl2zaafe2wut0nm5e",
+    "account": "terra18pmvpy25zc7x0u8ppefuyyl2zaafe2wutqlxy2",
+    "native_stake_luna": "1799426.063524",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "1799426.063524"
+  },
+  {
+    "name": "Luna Whale",
+    "operator": "terravaloper1znh6eq79l3z5l7ctnrjr2d8ksaght25lku6mlw",
+    "account": "terra1znh6eq79l3z5l7ctnrjr2d8ksaght25lknkx0a",
+    "native_stake_luna": "1730165.14571",
+    "amp_luna": "0",
+    "amp_percent": "0E+5",
+    "other_native_stake_luna": "1730165.14571"
+  },
+  {
+    "name": "Futura Meridian",
+    "operator": "terravaloper1t3zvwaz7v3epg3f33waxajv4nj95mt8ma9yc7g",
+    "account": "terra1t3zvwaz7v3epg3f33waxajv4nj95mt8ma2g9wm",
+    "native_stake_luna": "1667951.689714",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "1667951.689714"
+  },
+  {
+    "name": "Easy 2 Stake",
+    "operator": "terravaloper1kgn6zznfq2xwrw3hrh7qtqjwu98es7vt8azjl3",
+    "account": "terra1kgn6zznfq2xwrw3hrh7qtqjwu98es7vt8jw00z",
+    "native_stake_luna": "1586322.770144",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "1586322.770144"
+  },
+  {
+    "name": "Talis Protocol",
+    "operator": "terravaloper1vjr8z6g38f39j23y55pdektc3l2uqc9y02f9k5",
+    "account": "terra1vjr8z6g38f39j23y55pdektc3l2uqc9y099cx8",
+    "native_stake_luna": "1574824.554948",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "1574824.554948"
+  },
+  {
+    "name": "LUNA REWARDS",
+    "operator": "terravaloper1hy8lzd38kp0t8662r2vnxsc4ezs3l74506jx02",
+    "account": "terra1hy8lzd38kp0t8662r2vnxsc4ezs3l745047mle",
+    "native_stake_luna": "1540747.96701",
+    "amp_luna": "0",
+    "amp_percent": "0E+5",
+    "other_native_stake_luna": "1540747.96701"
+  },
+  {
+    "name": "Solva (CryptoCrew)",
+    "operator": "terravaloper199fjq4rnfvz24cktl8cervx8h8e90rukmgdv5x",
+    "account": "terra199fjq4rnfvz24cktl8cervx8h8e90rukm8p3y4",
+    "native_stake_luna": "1488901.643425",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "1488901.643425"
+  },
+  {
+    "name": " AutoStake \ud83d\udee1\ufe0f Slash Protected",
+    "operator": "terravaloper1yy5379nk24xffpq4egw7ue4ad3j7l79ma2enmz",
+    "account": "terra1yy5379nk24xffpq4egw7ue4ad3j7l79ma94wt3",
+    "native_stake_luna": "1349852.697103",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "1349852.697103"
+  },
+  {
+    "name": "Nodeplus",
+    "operator": "terravaloper1kcsunyhnhmnc0afrrynd7qfzykmhm3w5ely6fh",
+    "account": "terra1kcsunyhnhmnc0afrrynd7qfzykmhm3w5esg8ey",
+    "native_stake_luna": "1286870.714861",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "1286870.714861"
+  },
+  {
+    "name": "FreshSTAKING",
+    "operator": "terravaloper1ygwhuksjq3nymd9n8kmceaxd3vxv97u7ja33aj",
+    "account": "terra1ygwhuksjq3nymd9n8kmceaxd3vxv97u7jjavdp",
+    "native_stake_luna": "1191974.580486",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "1191974.580486"
+  },
+  {
+    "name": "Autism Staking",
+    "operator": "terravaloper10mmhvx5nrnuye2x9zhe02jcg0hfzzzjlwc0sxw",
+    "account": "terra10mmhvx5nrnuye2x9zhe02jcg0hfzzzjlwhrdka",
+    "native_stake_luna": "1186776.016847",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "1186776.016847"
+  },
+  {
+    "name": "stakingcabin",
+    "operator": "terravaloper1jveyrzquwrt0txanmhg7jdhf2q4ry28k2esps4",
+    "account": "terra1jveyrzquwrt0txanmhg7jdhf2q4ry28k2kuuqx",
+    "native_stake_luna": "1103769.143472",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "1103769.143472"
+  },
+  {
+    "name": "moonshot",
+    "operator": "terravaloper1l9mchtvqgvpyskgtemsrkjn0e57a7wm6c863uj",
+    "account": "terra1l9mchtvqgvpyskgtemsrkjn0e57a7wm6cgkvvp",
+    "native_stake_luna": "1071845.021674",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "1071845.021674"
+  },
+  {
+    "name": "MissionControl",
+    "operator": "terravaloper1sextn6xd46edrc02tf6d2fysmqw62qu7ng3kkm",
+    "account": "terra1sextn6xd46edrc02tf6d2fysmqw62qu7n8atxg",
+    "native_stake_luna": "1014437.20863",
+    "amp_luna": "0",
+    "amp_percent": "0E+5",
+    "other_native_stake_luna": "1014437.20863"
+  },
+  {
+    "name": "\ud83d\ude4f uGaenn \u26c5",
+    "operator": "terravaloper1cl8j3r09vmlxf5zsq4xms7td8x2qcfml8637yf",
+    "account": "terra1cl8j3r09vmlxf5zsq4xms7td8x2qcfml84ar56",
+    "native_stake_luna": "951965.641644",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "951965.641644"
+  },
+  {
+    "name": "Interstake One",
+    "operator": "terravaloper15389y60f0rk596tm38qewqycr8ztt8hshsf2mk",
+    "account": "terra15389y60f0rk596tm38qewqycr8ztt8hshl9ht9",
+    "native_stake_luna": "894102.834705",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "894102.834705"
+  },
+  {
+    "name": "AuraStake",
+    "operator": "terravaloper1ulwqct0df2xuuaqzcq4yax3msdqgew6ehhcl7r",
+    "account": "terra1ulwqct0df2xuuaqzcq4yax3msdqgew6ehc5zws",
+    "native_stake_luna": "710693.651615",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "710693.651615"
+  },
+  {
+    "name": "Wave",
+    "operator": "terravaloper1g50t9cxzhu0edk2r5lagmujupt722mhefxvzzy",
+    "account": "terra1g50t9cxzhu0edk2r5lagmujupt722mheffqljh",
+    "native_stake_luna": "710183.966931",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "710183.966931"
+  },
+  {
+    "name": "Stakeflow",
+    "operator": "terravaloper1tfy452kxfcsa2353nenltade9esj7ffrc38gwn",
+    "account": "terra1tfy452kxfcsa2353nenltade9esj7ffrc7t47q",
+    "native_stake_luna": "707431.638691",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "707431.638691"
+  },
+  {
+    "name": "Staker Space",
+    "operator": "terravaloper1jncrqd24wtcdpes9y89qsh0jn5c8sayn92302l",
+    "account": "terra1jncrqd24wtcdpes9y89qsh0jn5c8sayn99aj6v",
+    "native_stake_luna": "681318.578579",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "681318.578579"
+  },
+  {
+    "name": "SafePoint",
+    "operator": "terravaloper1wuqf6xq54n5n4hus2wn849ttx02xznvj0ewmxp",
+    "account": "terra1wuqf6xq54n5n4hus2wn849ttx02xznvj0kzxkj",
+    "native_stake_luna": "680653.643231",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "680653.643231"
+  },
+  {
+    "name": "StakeSabai",
+    "operator": "terravaloper1g0deaesmwy2qg9zupynx6ychspe60lquu3eyze",
+    "account": "terra1g0deaesmwy2qg9zupynx6ychspe60lquu74ej2",
+    "native_stake_luna": "672586.736715",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "672586.736715"
+  },
+  {
+    "name": "Enigma",
+    "operator": "terravaloper1u8lglu36g5x6shp2xyd35hcs45x9cvmj6tmvd8",
+    "account": "terra1u8lglu36g5x6shp2xyd35hcs45x9cvmj6yh3a5",
+    "native_stake_luna": "668785.28629",
+    "amp_luna": "0",
+    "amp_percent": "0E+5",
+    "other_native_stake_luna": "668785.28629"
+  },
+  {
+    "name": "OneStar",
+    "operator": "terravaloper1yt7hhu4xpwe2dqg6euda5t3pvx0mhsmvap548h",
+    "account": "terra1yt7hhu4xpwe2dqg6euda5t3pvx0mhsmvawcghy",
+    "native_stake_luna": "659890.250198",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "659890.250198"
+  },
+  {
+    "name": "8moon",
+    "operator": "terravaloper1uv45luc5fzq66u9enmnv44k8c7j2zuge5kr60r",
+    "account": "terra1uv45luc5fzq66u9enmnv44k8c7j2zuge5e08ls",
+    "native_stake_luna": "659510.122351",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "659510.122351"
+  },
+  {
+    "name": "Luna Station 88",
+    "operator": "terravaloper1ccwgk6gvgtm556gxe0v79p48nrgsey05w3fle4",
+    "account": "terra1ccwgk6gvgtm556gxe0v79p48nrgsey05w79zfx",
+    "native_stake_luna": "647526.467999",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "647526.467999"
+  },
+  {
+    "name": "Inotel",
+    "operator": "terravaloper10qz4hfudfnllkgvhnm7k40dewg27nhxz3yn895",
+    "account": "terra10qz4hfudfnllkgvhnm7k40dewg27nhxz3tl648",
+    "native_stake_luna": "632571.063439",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "632571.063439"
+  },
+  {
+    "name": "Sapient Nodes",
+    "operator": "terravaloper12y453v20w2dlv2y0vlepf88ng0r6sfsz6k7qm4",
+    "account": "terra12y453v20w2dlv2y0vlepf88ng0r6sfsz6ejatx",
+    "native_stake_luna": "613820.503917",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "613820.503917"
+  },
+  {
+    "name": "RuneTerra",
+    "operator": "terravaloper1ettjrqla8cpmx0wvdurjynn7776gurx5yp9pe4",
+    "account": "terra1ettjrqla8cpmx0wvdurjynn7776gurx5ywfufx",
+    "native_stake_luna": "575006.230905",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "575006.230905"
+  },
+  {
+    "name": "Defi Suffrage",
+    "operator": "terravaloper1w6pd8at32vh8r2kz8me8c6535sfwhjzkuennrf",
+    "account": "terra1w6pd8at32vh8r2kz8me8c6535sfwhjzkuklwn6",
+    "native_stake_luna": "541257.515254",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "541257.515254"
+  },
+  {
+    "name": "Lunatic Validator",
+    "operator": "terravaloper1s0wcr80ud0xd5zwkwg7wkue4wegmtae2tsxsg2",
+    "account": "terra1s0wcr80ud0xd5zwkwg7wkue4wegmtae2tl2dce",
+    "native_stake_luna": "500409.511296",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "500409.511296"
+  },
+  {
+    "name": "Noderunners",
+    "operator": "terravaloper17utc33x2x8qxqxhynch45lfa8ecwhawjugsuw5",
+    "account": "terra17utc33x2x8qxqxhynch45lfa8ecwhawju8up78",
+    "native_stake_luna": "500367.088878",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "500367.088878"
+  },
+  {
+    "name": "BIG Labs",
+    "operator": "terravaloper1mnfavz2tcq6shdfph5azt7gwt6va2s6weqdnkq",
+    "account": "terra1mnfavz2tcq6shdfph5azt7gwt6va2s6we0pwxn",
+    "native_stake_luna": "485748.418205",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "485748.418205"
+  },
+  {
+    "name": "Long Live Luna",
+    "operator": "terravaloper1arm3fzjp7qv8e5gyhraeykcpjte6wh562yre97",
+    "account": "terra1arm3fzjp7qv8e5gyhraeykcpjte6wh562t0y4d",
+    "native_stake_luna": "449162.357636",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "449162.357636"
+  },
+  {
+    "name": "Crypto Plant",
+    "operator": "terravaloper1zq2zstc4f6n7xcr343f9dgqun3dd07kycefdfr",
+    "account": "terra1zq2zstc4f6n7xcr343f9dgqun3dd07kyck9ses",
+    "native_stake_luna": "416459.089284",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "416459.089284"
+  },
+  {
+    "name": "hhhhhhhhhhhhhhh",
+    "operator": "terravaloper1jw2ceerdcmejfqrtwmmw75jd0uvp7peh8dn3kh",
+    "account": "terra1jw2ceerdcmejfqrtwmmw75jd0uvp7peh8zlvxy",
+    "native_stake_luna": "2460.696006",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "2460.696006"
+  },
+  {
+    "name": "Aeris",
+    "operator": "terravaloper1ev3kdmq8tgqx4e86gxnyyfsq7uwvvx7y0fts50",
+    "account": "terra1ev3kdmq8tgqx4e86gxnyyfsq7uwvvx7y0x8dyu",
+    "native_stake_luna": "130.988647",
+    "amp_luna": "0",
+    "amp_percent": "0E+6",
+    "other_native_stake_luna": "130.988647"
+  },
+  {
+    "name": "cosmosrescue",
+    "operator": "terravaloper1htey4gcdcass29vn4dwjcuq58mrvv8ra5pjz4k",
+    "account": "terra1htey4gcdcass29vn4dwjcuq58mrvv8ra5w7l99",
+    "native_stake_luna": "8326361.191817",
+    "amp_luna": "3749579.152397",
+    "amp_percent": "45.03262669030043810815323326",
+    "other_native_stake_luna": "4576782.039420"
+  }
+]

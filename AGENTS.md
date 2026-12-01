@@ -24,7 +24,7 @@ For requests to update the public website, follow `website/DEPLOYMENT.md`. Reuse
 
 Never add the owner's name, account identifier, email, local filesystem paths, screenshots containing account details, credentials, tokens, Git authentication configuration, or chat/session metadata to the website or distributable build inputs. Use relative paths and the public custom domain in documentation and metadata. Do not copy `.git`, `.openai`, `.env*`, cache files or private deployment configuration into distributable assets. Keep original-source HTML out of the public directory.
 
-Use `0xphilipp` in authored page copy and diagrams. Do not add surnames, identity-disclosure sections or links whose purpose is personal identification. Raw transaction data may retain relevant original public labels. Preserve the privacy/editorial transformations in the build; do not restore omitted material by copying the original site over the published output.
+Use `0xPhilipp` in authored page copy and diagrams. Do not add surnames, identity-disclosure sections or links whose purpose is personal identification. Raw transaction data may retain relevant original public labels. Preserve the privacy/editorial transformations in the build; do not restore omitted material by copying the original site over the published output.
 
 ## Evidence and editorial standards
 

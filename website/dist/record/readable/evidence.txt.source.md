@@ -1,7 +1,7 @@
 # Source and provenance
 
 - **Artifact:** `website/dist/record/readable/evidence.txt`
-- **SHA-256:** `1ad462c555b93f4db549c60a1ea295a1df6f6352e5a29eea5e92c739b5184bf4`
+- **SHA-256:** `799b91429c5b77cc37264bad05e49bd4d811d5cc55e4576643c6c94cb72a20d3`
 - **Artifact timestamp (UTC):** 2026-10-26T19:09:23.964341+00:00
 - **Classification:** Derived dataset
 - **Acquisition / transformation:** Local transformation using `website publication pipeline`.

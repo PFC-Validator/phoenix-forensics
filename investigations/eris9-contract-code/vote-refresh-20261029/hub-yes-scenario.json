@@ -1,0 +1,16 @@
+{
+  "current_luna": {
+    "yes_count": "29318784.566802",
+    "abstain_count": "85937244.943285",
+    "no_count": "37906297.21153",
+    "no_with_veto_count": "29995194.503178"
+  },
+  "hub_bonded_luna": "32242689.817828",
+  "hub_yes_luna": {
+    "yes_count": "61561474.384630",
+    "abstain_count": "53694555.125457",
+    "no_count": "37906297.21153",
+    "no_with_veto_count": "29995194.503178"
+  },
+  "method": "Replace the hub current full ABSTAIN ballot with full YES, using its bonded native LUNA delegations. Total turnout remains constant. Sequential snapshot; excludes synthetic Alliance weight."
+}

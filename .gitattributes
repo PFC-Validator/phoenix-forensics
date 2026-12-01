@@ -5,4 +5,5 @@ repos/** -text
 website/dist/record/** -text
 website/dist/fonts/** -text whitespace=cr-at-eol
 website/source-records/original-pages/** -text
+website/source-records/creda-20261117/*.csv -text
 *.csv whitespace=cr-at-eol

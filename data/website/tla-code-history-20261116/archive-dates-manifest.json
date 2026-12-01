@@ -1,0 +1,394 @@
+[
+  {
+    "file": "blocks/archive-11558907.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/11558907",
+    "captured_at": "2026-11-16T19:26:49.564097+00:00",
+    "ok": true,
+    "sha256": "f2f0bafb4b26e0b1e687b4aed122708c7adeaa7c80651c2109cb5cfeed2c7f31"
+  },
+  {
+    "file": "blocks/archive-11558887.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/11558887",
+    "captured_at": "2026-11-16T19:26:49.561818+00:00",
+    "ok": true,
+    "sha256": "9bbcdb0714e20a03d70e4c861d16c82afda36d98e7777aa543285035ed48be0b"
+  },
+  {
+    "file": "blocks/archive-11558866.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/11558866",
+    "captured_at": "2026-11-16T19:26:49.575170+00:00",
+    "ok": true,
+    "sha256": "578856991358d5262e7a190f54e11edb7c2993f0756fd9c50045f6b24989a6e4"
+  },
+  {
+    "file": "blocks/archive-11558817.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/11558817",
+    "captured_at": "2026-11-16T19:26:49.583492+00:00",
+    "ok": true,
+    "sha256": "0b37733473a1291f72e0577292cb4adf38eb811c8f726f71c5a96976d11e5bca"
+  },
+  {
+    "file": "blocks/archive-11558921.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/11558921",
+    "captured_at": "2026-11-16T19:26:49.844781+00:00",
+    "ok": true,
+    "sha256": "a8f8613b4cb67c27bf0076f942a1ae1fff1fd0dfdcbfba8fd943179dae40921a"
+  },
+  {
+    "file": "blocks/archive-11558913.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/11558913",
+    "captured_at": "2026-11-16T19:26:49.863868+00:00",
+    "ok": true,
+    "sha256": "8c57862589e1ed632f4d4a50dba3c1efa2819542150d218c5e20e7c911acbbfd"
+  },
+  {
+    "file": "blocks/archive-11558979.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/11558979",
+    "captured_at": "2026-11-16T19:26:49.873935+00:00",
+    "ok": true,
+    "sha256": "1bacefcb2569aaba17b396e87a5c423b5a7b652cda946c7ff4e6a54a11134803"
+  },
+  {
+    "file": "blocks/archive-11558988.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/11558988",
+    "captured_at": "2026-11-16T19:26:49.900241+00:00",
+    "ok": true,
+    "sha256": "f5fa17070416d800e04015c247ea5c9bf75fb67a62bab03bb8bd0da567fbfa94"
+  },
+  {
+    "file": "blocks/archive-11558992.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/11558992",
+    "captured_at": "2026-11-16T19:26:50.174450+00:00",
+    "ok": true,
+    "sha256": "6673fdd475cbe98444c6f3da1ad54456b61df2aee0431face8aab1a338341e99"
+  },
+  {
+    "file": "blocks/archive-11559045.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/11559045",
+    "captured_at": "2026-11-16T19:26:50.201059+00:00",
+    "ok": true,
+    "sha256": "5a7aba84ea6992999f064445dd3cea0dbd7b260cd6f751af65b3394cc121a9fb"
+  },
+  {
+    "file": "blocks/archive-11558998.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/11558998",
+    "captured_at": "2026-11-16T19:26:50.215240+00:00",
+    "ok": true,
+    "sha256": "1e9acf5ed37bbe9aaa502f7a7ba17be32f5be5808e54d2aad0ec696a593123cd"
+  },
+  {
+    "file": "blocks/archive-11845047.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/11845047",
+    "captured_at": "2026-11-16T19:26:50.224777+00:00",
+    "ok": true,
+    "sha256": "83ca6217b7171995390f32d5fb85933eb40b44996f5dc69b1e3cd2bd3ff72261"
+  },
+  {
+    "file": "blocks/archive-11894579.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/11894579",
+    "captured_at": "2026-11-16T19:26:50.515302+00:00",
+    "ok": true,
+    "sha256": "70fac55f4aea2835fed875a251bfa8d9289983ffe4a4e514e5b7d499eae0c61a"
+  },
+  {
+    "file": "blocks/archive-12002947.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12002947",
+    "captured_at": "2026-11-16T19:26:50.526052+00:00",
+    "ok": true,
+    "sha256": "4ae70c8887e8dd7f4c98a0f3f90cf7b143cefe3b54931106f6935182ced54b22"
+  },
+  {
+    "file": "blocks/archive-12002487.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12002487",
+    "captured_at": "2026-11-16T19:26:50.559770+00:00",
+    "ok": true,
+    "sha256": "1fe706751a4fa97e38ba4da628d03ffa45da065393578adb7421410a58413dd2"
+  },
+  {
+    "file": "blocks/archive-12017044.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12017044",
+    "captured_at": "2026-11-16T19:26:50.571553+00:00",
+    "ok": true,
+    "sha256": "071bffca2c3b2104020f09f2c308f7684f397ceacffff3cb57d261c20fc5ffaf"
+  },
+  {
+    "file": "blocks/archive-12399144.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12399144",
+    "captured_at": "2026-11-16T19:26:50.837953+00:00",
+    "ok": true,
+    "sha256": "89490a8d3e87b15335a828ab2ba631a97f780a4c9897448a5d2e0fb2f969dd63"
+  },
+  {
+    "file": "blocks/archive-12398038.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12398038",
+    "captured_at": "2026-11-16T19:26:50.836072+00:00",
+    "ok": true,
+    "sha256": "853382623062858d8cf26a3dd904f32b1ae2af4d93bc4106f2de0b7c6eacd128"
+  },
+  {
+    "file": "blocks/archive-12399246.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12399246",
+    "captured_at": "2026-11-16T19:26:50.858314+00:00",
+    "ok": true,
+    "sha256": "cbe021ad229a801c3453916b269619e93c81462b127a0aea372a9e6c191020eb"
+  },
+  {
+    "file": "blocks/archive-12399223.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12399223",
+    "captured_at": "2026-11-16T19:26:50.872654+00:00",
+    "ok": true,
+    "sha256": "f20919f155d4230b9f64af8cf40b004bff93f5e97a5bd48716f1da8d08366930"
+  },
+  {
+    "file": "blocks/archive-12400087.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12400087",
+    "captured_at": "2026-11-16T19:26:51.156082+00:00",
+    "ok": true,
+    "sha256": "5814bb01c0cab5c44d09ca7a04292e92ef988613da7e83a79b866f24cc5721f3"
+  },
+  {
+    "file": "blocks/archive-12893378.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12893378",
+    "captured_at": "2026-11-16T19:26:51.208620+00:00",
+    "ok": true,
+    "sha256": "2d8c2bc1969acf2b02914784c903ff9125d68c5f1cfdec6a9cf95eb0a0aa0b34"
+  },
+  {
+    "file": "blocks/archive-12598536.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12598536",
+    "captured_at": "2026-11-16T19:26:51.236773+00:00",
+    "ok": true,
+    "sha256": "1c74f079466329c0fd52b61e64cfbfba45c3c06320bd8ca84398c56bf38cf63f"
+  },
+  {
+    "file": "blocks/archive-12598577.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12598577",
+    "captured_at": "2026-11-16T19:26:51.241339+00:00",
+    "ok": true,
+    "sha256": "c6b63b1d6b310e101fcfa7378acd9707a858e6529a177ee669e93c792c5a880d"
+  },
+  {
+    "file": "transactions/archive-3249921D1F2F79E7AED5DBFE70413395BC4EF7B13BC7216C2A736665B85A190A.json",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs/3249921D1F2F79E7AED5DBFE70413395BC4EF7B13BC7216C2A736665B85A190A",
+    "captured_at": "2026-11-16T19:26:51.363295+00:00",
+    "ok": true,
+    "sha256": "0ea7fa7096ddd3a556c5299f1be65f73a4c024475fcbf6a482df6340a3db198a"
+  },
+  {
+    "file": "blocks/archive-12977248.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12977248",
+    "captured_at": "2026-11-16T19:26:51.465385+00:00",
+    "ok": true,
+    "sha256": "28c6b164d477a89c86bcf2f88f8497f8038b2d957a8589a9b6ad7f45ad578f27"
+  },
+  {
+    "file": "blocks/archive-12978214.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12978214",
+    "captured_at": "2026-11-16T19:26:51.521065+00:00",
+    "ok": true,
+    "sha256": "8ddd220700b06573639ecc18e95b7cc706ca3c83bdf08159063660f58e689460"
+  },
+  {
+    "file": "blocks/archive-12978012.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12978012",
+    "captured_at": "2026-11-16T19:26:51.532046+00:00",
+    "ok": true,
+    "sha256": "987f47a3934dbca9514f8ff0ac22c7e59e351ba5da6e5cf225a096c6b6e6048e"
+  },
+  {
+    "file": "blocks/archive-12978392.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12978392",
+    "captured_at": "2026-11-16T19:26:51.642678+00:00",
+    "ok": true,
+    "sha256": "b76294a3d08ec4f3017079ec36a301c8304e9b15e1d88b18f0b7c1c418f81f74"
+  },
+  {
+    "file": "blocks/archive-12978431.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12978431",
+    "captured_at": "2026-11-16T19:26:51.820984+00:00",
+    "ok": true,
+    "sha256": "d001dcaf48f1dc8f8e7a3c0eb344c3ffd86db4f892fcd76cca3ec2fbda50293b"
+  },
+  {
+    "file": "blocks/archive-12978767.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12978767",
+    "captured_at": "2026-11-16T19:26:51.827218+00:00",
+    "ok": true,
+    "sha256": "d4f3e5bcde876dec6c4fd4b32b5bd1d99d6f10f9e01b6bfcdc282278338cf75f"
+  },
+  {
+    "file": "blocks/archive-12978574.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12978574",
+    "captured_at": "2026-11-16T19:26:51.837456+00:00",
+    "ok": true,
+    "sha256": "e85bf738b4080a1abf59edb049781b8f66fe3fbf5e2210356dc9b78956401d76"
+  },
+  {
+    "file": "blocks/archive-12978840.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12978840",
+    "captured_at": "2026-11-16T19:26:51.977742+00:00",
+    "ok": true,
+    "sha256": "16d43e1549fc57e9bfae42b4e01abc97a6f7692cf5a3c8fe26b55903e6af49a7"
+  },
+  {
+    "file": "blocks/archive-12979180.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12979180",
+    "captured_at": "2026-11-16T19:26:52.121622+00:00",
+    "ok": true,
+    "sha256": "42e794b4972e7e8c6cc4ec522ea57aeaf4daa1d15e73883a644cfe44d70c6ff8"
+  },
+  {
+    "file": "blocks/archive-12978964.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12978964",
+    "captured_at": "2026-11-16T19:26:52.122068+00:00",
+    "ok": true,
+    "sha256": "924162b2594f9e76c24a3a95e8be3f7b7069d4c41f422ad8f3457520e984521e"
+  },
+  {
+    "file": "blocks/archive-12979117.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12979117",
+    "captured_at": "2026-11-16T19:26:52.226899+00:00",
+    "ok": true,
+    "sha256": "9281171fbcbd65cc4595b03543bb9323028be06775ce2d8509a983c9225483be"
+  },
+  {
+    "file": "blocks/archive-12997418.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/12997418",
+    "captured_at": "2026-11-16T19:26:52.287748+00:00",
+    "ok": true,
+    "sha256": "7beabb7ba4b015ba37a1194811b2d8b23c11425b231022f5e4c81fceac65d5ea"
+  },
+  {
+    "file": "blocks/archive-13139267.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/13139267",
+    "captured_at": "2026-11-16T19:26:52.430780+00:00",
+    "ok": true,
+    "sha256": "037f85eba86569f41ce6ad8091845c5f760e437157b73035ddbe028d78807d2c"
+  },
+  {
+    "file": "blocks/archive-13140230.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/13140230",
+    "captured_at": "2026-11-16T19:26:52.474170+00:00",
+    "ok": true,
+    "sha256": "df5bca061a7a20cafda9bea01e7bc2b36484fe9ff79a48164932fd2a118d8d19"
+  },
+  {
+    "file": "blocks/archive-13583659.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/13583659",
+    "captured_at": "2026-11-16T19:26:52.519619+00:00",
+    "ok": true,
+    "sha256": "e4018be88cee1e9cabcd8ecd3d7cee84d714e3e914b934a02f36b34db1503786"
+  },
+  {
+    "file": "blocks/archive-14033189.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/14033189",
+    "captured_at": "2026-11-16T19:26:52.592862+00:00",
+    "ok": true,
+    "sha256": "b3353a5f016d659d3d0087dd4954e7a24b0f115253ee989c9b892ec30baeb948"
+  },
+  {
+    "file": "blocks/archive-15151323.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/15151323",
+    "captured_at": "2026-11-16T19:26:52.758526+00:00",
+    "ok": true,
+    "sha256": "d5915ba44fb436c045dc729a8f0ff0e95e751ddb102e0597498dcc331c17afd8"
+  },
+  {
+    "file": "blocks/archive-16992806.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/16992806",
+    "captured_at": "2026-11-16T19:26:52.767728+00:00",
+    "ok": true,
+    "sha256": "725c79096e0e335e2dc1cf6c73699cd77e1aa1dd41029219366828d9e5d79295"
+  },
+  {
+    "file": "blocks/archive-16993188.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/16993188",
+    "captured_at": "2026-11-16T19:26:52.816017+00:00",
+    "ok": true,
+    "sha256": "8cf930c3b12a2b647cd428343356d9a74bc55fd1bf77fb2119ce64ae4b5fbfe5"
+  },
+  {
+    "file": "blocks/archive-16993397.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/16993397",
+    "captured_at": "2026-11-16T19:26:52.906388+00:00",
+    "ok": true,
+    "sha256": "8cb7c5b1163583ffbac9dbbdefc9e69e04190fee1c39931c4a1fc08feefb110b"
+  },
+  {
+    "file": "blocks/archive-16994013.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/16994013",
+    "captured_at": "2026-11-16T19:26:53.055889+00:00",
+    "ok": true,
+    "sha256": "d61d1d59bb4a5e359c4fddd059c86e7381e19bb11034911bf9ab1271518c871e"
+  },
+  {
+    "file": "blocks/archive-16993733.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/16993733",
+    "captured_at": "2026-11-16T19:26:53.060092+00:00",
+    "ok": true,
+    "sha256": "bb386d2f2f33b9a5d334273579a06679b72c88d4ddf3ad435e6dd30b7ee63d5c"
+  },
+  {
+    "file": "blocks/archive-18258319.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/18258319",
+    "captured_at": "2026-11-16T19:26:53.127404+00:00",
+    "ok": true,
+    "sha256": "b1cb35fe7c1386a8cfd4255680e9bf24dbe46cbd71de1df840f485362ab17789"
+  },
+  {
+    "file": "blocks/archive-20637799.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/20637799",
+    "captured_at": "2026-11-16T19:26:53.205998+00:00",
+    "ok": true,
+    "sha256": "061284198bf6cff29acd67cb19bb957d7d93e529f88c478be3274db2fb4368ab"
+  },
+  {
+    "file": "blocks/archive-23112015.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/23112015",
+    "captured_at": "2026-11-16T19:26:53.363799+00:00",
+    "ok": true,
+    "sha256": "dac46193c7a6e9b405d99ec32a5ee6441a0d96af93778074b8c307c9578b733e"
+  },
+  {
+    "file": "blocks/archive-22952217.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/22952217",
+    "captured_at": "2026-11-16T19:26:53.371318+00:00",
+    "ok": true,
+    "sha256": "d98e8e0b9450a440a142db15047f24e9422d35bc1d5046cc61cd11f47e22db19"
+  },
+  {
+    "file": "blocks/archive-23112060.json",
+    "url": "http://15.204.43.42:1317/cosmos/base/tendermint/v1beta1/blocks/23112060",
+    "captured_at": "2026-11-16T19:26:53.415422+00:00",
+    "ok": true,
+    "sha256": "0071de6bf80738b65afb325d50727f0673d1ec321b630c1f26eb3f7ec4011746"
+  },
+  {
+    "file": "transactions/archive-8EDB8C8956B7BEB632A25E3F6BE7B452A035FEF752DB846657E4AC0E3E84A4DC.json",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs/8EDB8C8956B7BEB632A25E3F6BE7B452A035FEF752DB846657E4AC0E3E84A4DC",
+    "captured_at": "2026-11-16T19:26:53.543057+00:00",
+    "ok": true,
+    "sha256": "acf749e549eb0a0177bad59c1b4fb678ec6296d4f5a899440eda11a03e0c0d32"
+  },
+  {
+    "file": "transactions/archive-D5111F8A8519102A8CB324352513ABC377C0D82D9DEEDAF7FB5355566D7E7A4C.json",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs/D5111F8A8519102A8CB324352513ABC377C0D82D9DEEDAF7FB5355566D7E7A4C",
+    "captured_at": "2026-11-16T19:26:53.545837+00:00",
+    "ok": true,
+    "sha256": "0307bd91e4a8a30f2561032c88902d905557d47956c34b891279fcbe650f4917"
+  },
+  {
+    "file": "transactions/archive-BB874B99728FDB9401DFD9FEF22B0D06C72E1C7D8E82A35029FACA40FDB88560.json",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs/BB874B99728FDB9401DFD9FEF22B0D06C72E1C7D8E82A35029FACA40FDB88560",
+    "captured_at": "2026-11-16T19:26:53.581112+00:00",
+    "ok": true,
+    "sha256": "011bd81c7105706f7c99a64fe59d901127f2b9cca62492026e9c6bf2af677393"
+  },
+  {
+    "file": "transactions/archive-CBE71F2320913B42DFC32CB9FBBDECCE714C06F639B15AB7814ACC1ABBE8A99C.json",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs/CBE71F2320913B42DFC32CB9FBBDECCE714C06F639B15AB7814ACC1ABBE8A99C",
+    "captured_at": "2026-11-16T19:26:53.744844+00:00",
+    "ok": true,
+    "sha256": "d1648065119ecd7dc976902e091b667e2ee0578ae4a25e9b93bd8ebb663af5c4"
+  }
+]

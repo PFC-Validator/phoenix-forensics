@@ -1,0 +1,414 @@
+{
+  "borrower": "terra1yct7ls8kw3x2ucm66rxg7mgtyvw7kr5v4t4xsx",
+  "search_through_block": 23991672,
+  "index_queries": {
+    "roar-in": {
+      "query": "wasm._contract_address='terra1lxx40s29qvkrcj8fsa3yzyehy7w50umdvvnls2r830rys6lu2zns63eelv' AND wasm.to='terra1yct7ls8kw3x2ucm66rxg7mgtyvw7kr5v4t4xsx' AND tx.height<=23991672",
+      "total": 190
+    },
+    "roar-out": {
+      "query": "wasm._contract_address='terra1lxx40s29qvkrcj8fsa3yzyehy7w50umdvvnls2r830rys6lu2zns63eelv' AND wasm.from='terra1yct7ls8kw3x2ucm66rxg7mgtyvw7kr5v4t4xsx' AND tx.height<=23991672",
+      "total": 107
+    },
+    "stake": {
+      "query": "wasm._contract_address='terra1xuqh84yz35h70p3ppt76dz5kgwwtwmsv34pg0gw6ld4ntptgjcrqe2e70t' AND wasm.from='terra1yct7ls8kw3x2ucm66rxg7mgtyvw7kr5v4t4xsx' AND tx.height<=23991672",
+      "total": 6
+    }
+  },
+  "matched_transactions": 297,
+  "first_roar_claim": {
+    "hash": "7532591A7BB9333F4B178C29B439CF3F9C9E00D26C6F2C89823593DF41D5EEB6",
+    "height": 4426136,
+    "time_utc": "2023-03-31T11:41:13Z",
+    "roar_received": "100000000",
+    "contract": "terra1mt59l2qkznq9g00u8nh0dlt7caaesavgcgp0z6ssq2h5kzsekzxsga60de"
+  },
+  "first_direct_transfer_in": {
+    "hash": "D55ADAA789FB106D33872EBDBEE5E6ED1B983F54FC877471FB81BB7CF7DD5195",
+    "height": 4426252,
+    "time_utc": "2023-03-31T11:52:43Z",
+    "roar_received": "100000000"
+  },
+  "legacy_lion_dao_stake": {
+    "hash": "4F833F7548E81055C3633938742AB75AEDC710CB30F8A4DE63CAB00DFD9D098E",
+    "height": 4426422,
+    "time_utc": "2023-03-31T12:09:37Z",
+    "roar_staked": "200000000",
+    "contract": "terra17c6ts8grcfrgquhj3haclg44le8s7qkx6l2yx33acguxhpf000xqhnl3je"
+  },
+  "early_eris_liquidity_deposit": {
+    "hash": "11CD7D99E322AE1F8FDF41728BFE7A71C8C9F88767BF0DB44C0A1A7C42152494",
+    "height": 6717083,
+    "time_utc": "2023-09-06T20:48:20Z",
+    "roar_deposited": "112556889.24",
+    "luna_deposited": "245.067068"
+  },
+  "purchases": {
+    "4A458": {
+      "hash": "4A45803886E9742F7C35D60C4306AC284B26279F66456499D5C4ECD691D1D021",
+      "height": 7581419,
+      "time_utc": "2023-11-05T20:40:29Z",
+      "venue": "TFM",
+      "roar_received": "513063688.104210",
+      "entry_contract": "terra19hz374h6ruwtzrnm8ytkae782uv79h9yt9tuytgvt94t26c4793qnfg7vn",
+      "attached_funds_base": [
+        {
+          "denom": "ibc/36A02FFC4E74DF4F64305130C3DFA1B06BEAC775648927AA44467C76A77AB8DB",
+          "amount": "21915209707"
+        }
+      ],
+      "pool_swap_legs_into_roar": [
+        {
+          "pool": "terra1g8clplgv3ah405qjrf9yhkgur9zqlqayt8ftrvkuzsm5am7pr9ls7s26rx",
+          "asset_in": "ibc/36A02FFC4E74DF4F64305130C3DFA1B06BEAC775648927AA44467C76A77AB8DB",
+          "base_amount_in": "21104345304",
+          "roar_base_amount_out": "494100235866057"
+        },
+        {
+          "pool": "terra1w55xc6gcgn4yxm8rpcyju4u95ff5maatxurwzwy5uryeufe925mqahnggj",
+          "asset_in": "terra1lalvk0r6nhruel7fvzdppk3tup3mh5j4d4eadrqzfhle4zrf52as58hh9t",
+          "base_amount_in": "670973484221807",
+          "roar_base_amount_out": "7441370433836"
+        },
+        {
+          "pool": "terra18wwlt7quzxxxnq3we3vjlmsmzwz2klr3xz3ks3paer2jkm0t837qhqk88r",
+          "asset_in": "terra10se906awphtccf4vd83m0ulpmpt9v4msuakmpy0pwvmtxmup3kdq25rayn",
+          "base_amount_in": "219158956384819491",
+          "roar_base_amount_out": "3863077313961"
+        },
+        {
+          "pool": "terra1p2789fvpgkdxpmwggqqeas7enw5k3j8gru67asw8f9u2aczxp0esqndtfc",
+          "asset_in": "terra1xp9hrhthzddnl7j5du83gqqr4wmdjm5t0guzg9jp6jwrtpukwfjsjgy4f3",
+          "base_amount_in": "1084001092",
+          "roar_base_amount_out": "5127637845660"
+        },
+        {
+          "pool": "terra18wwlt7quzxxxnq3we3vjlmsmzwz2klr3xz3ks3paer2jkm0t837qhqk88r",
+          "asset_in": "terra10se906awphtccf4vd83m0ulpmpt9v4msuakmpy0pwvmtxmup3kdq25rayn",
+          "base_amount_in": "144637764233148092",
+          "roar_base_amount_out": "2531366644696"
+        }
+      ]
+    },
+    "7632FE": {
+      "hash": "7632FE6F858BE747E5525E0FE202184AFCEA72AC6D89BE671B7F372371ABAC95",
+      "height": 7592592,
+      "time_utc": "2023-11-06T15:10:35Z",
+      "venue": "TFM",
+      "roar_received": "1024936029.640534",
+      "entry_contract": "terra19hz374h6ruwtzrnm8ytkae782uv79h9yt9tuytgvt94t26c4793qnfg7vn",
+      "attached_funds_base": [
+        {
+          "denom": "ibc/B3504E092456BA618CC28AC671A71FB08C6CA0FD0BE7C8A5B5A3E2DD933CC9E4",
+          "amount": "1500000000"
+        }
+      ],
+      "pool_swap_legs_into_roar": [
+        {
+          "pool": "terra1g8clplgv3ah405qjrf9yhkgur9zqlqayt8ftrvkuzsm5am7pr9ls7s26rx",
+          "asset_in": "ibc/36A02FFC4E74DF4F64305130C3DFA1B06BEAC775648927AA44467C76A77AB8DB",
+          "base_amount_in": "16182096139",
+          "roar_base_amount_out": "375170641340785"
+        },
+        {
+          "pool": "terra189v2ewgfx5wdhje6geefdtxefeemujplk8qw2wx3x5hdswn95l8qf4n2r0",
+          "asset_in": "uluna",
+          "base_amount_in": "438476317",
+          "roar_base_amount_out": "150769015533824"
+        },
+        {
+          "pool": "terra1g8clplgv3ah405qjrf9yhkgur9zqlqayt8ftrvkuzsm5am7pr9ls7s26rx",
+          "asset_in": "ibc/36A02FFC4E74DF4F64305130C3DFA1B06BEAC775648927AA44467C76A77AB8DB",
+          "base_amount_in": "17699235900",
+          "roar_base_amount_out": "396094477035017"
+        },
+        {
+          "pool": "terra18wwlt7quzxxxnq3we3vjlmsmzwz2klr3xz3ks3paer2jkm0t837qhqk88r",
+          "asset_in": "terra10se906awphtccf4vd83m0ulpmpt9v4msuakmpy0pwvmtxmup3kdq25rayn",
+          "base_amount_in": "1072542198661803070",
+          "roar_base_amount_out": "19064362342408"
+        },
+        {
+          "pool": "terra189v2ewgfx5wdhje6geefdtxefeemujplk8qw2wx3x5hdswn95l8qf4n2r0",
+          "asset_in": "uluna",
+          "base_amount_in": "56680437",
+          "roar_base_amount_out": "19237189567635"
+        },
+        {
+          "pool": "terra1w55xc6gcgn4yxm8rpcyju4u95ff5maatxurwzwy5uryeufe925mqahnggj",
+          "asset_in": "terra1lalvk0r6nhruel7fvzdppk3tup3mh5j4d4eadrqzfhle4zrf52as58hh9t",
+          "base_amount_in": "1834312138314546",
+          "roar_base_amount_out": "20480162847076"
+        },
+        {
+          "pool": "terra1g8clplgv3ah405qjrf9yhkgur9zqlqayt8ftrvkuzsm5am7pr9ls7s26rx",
+          "asset_in": "ibc/36A02FFC4E74DF4F64305130C3DFA1B06BEAC775648927AA44467C76A77AB8DB",
+          "base_amount_in": "733018287",
+          "roar_base_amount_out": "16094968652206"
+        },
+        {
+          "pool": "terra1p2789fvpgkdxpmwggqqeas7enw5k3j8gru67asw8f9u2aczxp0esqndtfc",
+          "asset_in": "terra1xp9hrhthzddnl7j5du83gqqr4wmdjm5t0guzg9jp6jwrtpukwfjsjgy4f3",
+          "base_amount_in": "2665186801",
+          "roar_base_amount_out": "14431540207656"
+        },
+        {
+          "pool": "terra189v2ewgfx5wdhje6geefdtxefeemujplk8qw2wx3x5hdswn95l8qf4n2r0",
+          "asset_in": "uluna",
+          "base_amount_in": "20028587",
+          "roar_base_amount_out": "6783654628755"
+        },
+        {
+          "pool": "terra18wwlt7quzxxxnq3we3vjlmsmzwz2klr3xz3ks3paer2jkm0t837qhqk88r",
+          "asset_in": "terra10se906awphtccf4vd83m0ulpmpt9v4msuakmpy0pwvmtxmup3kdq25rayn",
+          "base_amount_in": "308437203245736330",
+          "roar_base_amount_out": "5335541469539"
+        },
+        {
+          "pool": "terra1g8clplgv3ah405qjrf9yhkgur9zqlqayt8ftrvkuzsm5am7pr9ls7s26rx",
+          "asset_in": "ibc/36A02FFC4E74DF4F64305130C3DFA1B06BEAC775648927AA44467C76A77AB8DB",
+          "base_amount_in": "67207561",
+          "roar_base_amount_out": "1474476015633"
+        }
+      ]
+    },
+    "9DBD07": {
+      "hash": "9DBD07AA59760500F5FA3A177A98116F011A15F06D77E455F8A1C66515847355",
+      "height": 18465459,
+      "time_utc": "2025-11-25T09:27:29Z",
+      "venue": "Skip \u2192 Astroport",
+      "roar_received": "5191356045.007684",
+      "entry_contract": "terra13jfx06k2zpajtxymdgq2r6mrezzx3ngrhzfe24gdh9mqs8x67lmspee8lp",
+      "attached_funds_base": [
+        {
+          "denom": "uluna",
+          "amount": "10000000000"
+        }
+      ],
+      "pool_swap_legs_into_roar": [
+        {
+          "pool": "terra189v2ewgfx5wdhje6geefdtxefeemujplk8qw2wx3x5hdswn95l8qf4n2r0",
+          "asset_in": "uluna",
+          "base_amount_in": "10000000000",
+          "roar_base_amount_out": "5191356045007684"
+        }
+      ]
+    },
+    "30F197": {
+      "hash": "30F197D08B821FCEA030E6558FBC237ABE975F06A76AE0EABCE6C97160A4413B",
+      "height": 18465488,
+      "time_utc": "2025-11-25T09:30:23Z",
+      "venue": "Skip \u2192 Astroport",
+      "roar_received": "4458096657.105002",
+      "entry_contract": "terra13jfx06k2zpajtxymdgq2r6mrezzx3ngrhzfe24gdh9mqs8x67lmspee8lp",
+      "attached_funds_base": [
+        {
+          "denom": "uluna",
+          "amount": "10000000000"
+        }
+      ],
+      "pool_swap_legs_into_roar": [
+        {
+          "pool": "terra189v2ewgfx5wdhje6geefdtxefeemujplk8qw2wx3x5hdswn95l8qf4n2r0",
+          "asset_in": "uluna",
+          "base_amount_in": "10000000000",
+          "roar_base_amount_out": "4458096657105002"
+        }
+      ]
+    },
+    "D9D074": {
+      "hash": "D9D07418EE8C73505D282837B6656A801A00140E94093B799C0F68866241383D",
+      "height": 22706231,
+      "time_utc": "2026-09-05T22:12:52Z",
+      "venue": "Skip \u2192 Astroport",
+      "roar_received": "1744892863.097408",
+      "entry_contract": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "attached_funds_base": [],
+      "pool_swap_legs_into_roar": [
+        {
+          "pool": "terra189v2ewgfx5wdhje6geefdtxefeemujplk8qw2wx3x5hdswn95l8qf4n2r0",
+          "asset_in": "uluna",
+          "base_amount_in": "9230986686",
+          "roar_base_amount_out": "1744892863097408"
+        }
+      ]
+    },
+    "449FFF": {
+      "hash": "449FFF8623C4F0C13E577B56FBBCC961111EB67C6FE1D41AD987159A9D51683F",
+      "height": 23768684,
+      "time_utc": "2026-11-16T00:20:21Z",
+      "venue": "Skip \u2192 Astroport",
+      "roar_received": "2155512790.932439",
+      "entry_contract": "terra13jfx06k2zpajtxymdgq2r6mrezzx3ngrhzfe24gdh9mqs8x67lmspee8lp",
+      "attached_funds_base": [
+        {
+          "denom": "uluna",
+          "amount": "15000000000"
+        }
+      ],
+      "pool_swap_legs_into_roar": [
+        {
+          "pool": "terra189v2ewgfx5wdhje6geefdtxefeemujplk8qw2wx3x5hdswn95l8qf4n2r0",
+          "asset_in": "uluna",
+          "base_amount_in": "15000000000",
+          "roar_base_amount_out": "2155512790932439"
+        }
+      ]
+    },
+    "D7F75F": {
+      "hash": "D7F75F453A823BFFC816C576EAC5FA77F6C85AA144D2E9B1D1630B6562E7EFC4",
+      "height": 23942018,
+      "time_utc": "2026-11-27T14:43:54Z",
+      "venue": "Skip \u2192 Astroport",
+      "roar_received": "1502221025.466782",
+      "entry_contract": "terra13jfx06k2zpajtxymdgq2r6mrezzx3ngrhzfe24gdh9mqs8x67lmspee8lp",
+      "attached_funds_base": [
+        {
+          "denom": "uluna",
+          "amount": "10000000000"
+        }
+      ],
+      "pool_swap_legs_into_roar": [
+        {
+          "pool": "terra189v2ewgfx5wdhje6geefdtxefeemujplk8qw2wx3x5hdswn95l8qf4n2r0",
+          "asset_in": "uluna",
+          "base_amount_in": "10000000000",
+          "roar_base_amount_out": "1502221025466782"
+        }
+      ]
+    },
+    "327CD7": {
+      "hash": "327CD74E8AA14D2AA328D853F5167A824764842DB766DC3BF2AC583177497064",
+      "height": 23942029,
+      "time_utc": "2026-11-27T14:44:59Z",
+      "venue": "Skip \u2192 Astroport",
+      "roar_received": "730685809.457946",
+      "entry_contract": "terra13jfx06k2zpajtxymdgq2r6mrezzx3ngrhzfe24gdh9mqs8x67lmspee8lp",
+      "attached_funds_base": [
+        {
+          "denom": "uluna",
+          "amount": "5000000000"
+        }
+      ],
+      "pool_swap_legs_into_roar": [
+        {
+          "pool": "terra189v2ewgfx5wdhje6geefdtxefeemujplk8qw2wx3x5hdswn95l8qf4n2r0",
+          "asset_in": "uluna",
+          "base_amount_in": "5000000000",
+          "roar_base_amount_out": "730685809457946"
+        }
+      ]
+    },
+    "974614": {
+      "hash": "974614A993D74EAB3DE1E430A3C4C3B08DDECA586502A93EAE5FC52B295EA88B",
+      "height": 23972455,
+      "time_utc": "2026-11-29T15:35:42Z",
+      "venue": "Skip \u2192 Astroport",
+      "roar_received": "1338990699.587567",
+      "entry_contract": "terra13jfx06k2zpajtxymdgq2r6mrezzx3ngrhzfe24gdh9mqs8x67lmspee8lp",
+      "attached_funds_base": [
+        {
+          "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+          "amount": "300000000"
+        }
+      ],
+      "pool_swap_legs_into_roar": [
+        {
+          "pool": "terra189v2ewgfx5wdhje6geefdtxefeemujplk8qw2wx3x5hdswn95l8qf4n2r0",
+          "asset_in": "uluna",
+          "base_amount_in": "9875415019",
+          "roar_base_amount_out": "1338990699587567"
+        }
+      ]
+    }
+  },
+  "november_2025_luna_liquidity_withdrawal": {
+    "hash": "FF5A385862F7144167677E8141ADC9FDE6B470ACED79EAA1726A7641B99387DF",
+    "height": 18465448,
+    "time_utc": "2025-11-25T09:26:26Z",
+    "luna_received": "90580.271566"
+  },
+  "first_indexed_creda_borrow": {
+    "hash": "FB83CDBB5806BABCAFFD58BFC08A75AD86DC8382299892708A1BD78659E88360",
+    "height": 18825537,
+    "time_utc": "2025-12-19T17:57:42Z",
+    "luna": "55000"
+  },
+  "august_2026_rewards_claim": {
+    "hash": "372D95C2F31314D1DDE8FF760728B27EEEF01A0558B1A0384171CE80415DEC8D",
+    "height": 22454304,
+    "time_utc": "2026-08-20T04:29:02Z",
+    "roar_received": "50711981.289206"
+  },
+  "september_2026_liquidity_withdrawal": {
+    "hash": "A6B30E4F871C76C906EA90E3EC1912446088608F6B234E75085225E293DC4FB0",
+    "height": 22952080,
+    "time_utc": "2026-09-22T10:00:35Z",
+    "roar_returned": "41273801111.210133"
+  },
+  "september_2026_liquidity_redeposit": {
+    "hash": "C7B15F60A0577232012F4509BDC418A76E09D5F140F5AAB20A0F3E6D26CD2F8B",
+    "height": 22954837,
+    "time_utc": "2026-09-22T14:27:07Z",
+    "roar_deposited": "41273801111"
+  },
+  "current_staking_tranches": [
+    {
+      "hash": "8F99A49B2CE4250084C8843930F5C612D99BCB6EC520BEC0C0E8A6E4F3CAA06E",
+      "height": 22454335,
+      "time_utc": "2026-08-20T04:32:01Z",
+      "action": "stake",
+      "roar": "40711981.289208"
+    },
+    {
+      "hash": "55DEFA5CDD270F3DA7E35FA833CC7AF82E304BA6A8A8DB6F1DEE9C4B4D83B67F",
+      "height": 22706237,
+      "time_utc": "2026-09-05T22:13:25Z",
+      "action": "stake",
+      "roar": "1840007586.624311"
+    },
+    {
+      "hash": "CE808E21B54A0900B441CCE4C471B5313FE6BC22426CA0FEAE281DCF5EA3888C",
+      "height": 23768697,
+      "time_utc": "2026-11-16T00:21:37Z",
+      "action": "stake",
+      "roar": "2155512791.142572"
+    },
+    {
+      "hash": "D7923C9A77F649C0E4232CA709C0DE99C6EED4239FDE5E6E568D1B89ABD59BFC",
+      "height": 23942023,
+      "time_utc": "2026-11-27T14:44:24Z",
+      "action": "stake",
+      "roar": "1502221025.466782"
+    },
+    {
+      "hash": "D268332C94676D7D61D788560D86445DF107B967447EC4BAE5F5BF30CA1C4B88",
+      "height": 23942032,
+      "time_utc": "2026-11-27T14:45:17Z",
+      "action": "stake",
+      "roar": "730685809.457946"
+    },
+    {
+      "hash": "1F7901E8B70D26C498E1E5AC9046720A409635C88547E7EFE6CFF4861C45F055",
+      "height": 23972458,
+      "time_utc": "2026-11-29T15:36:00Z",
+      "action": "stake",
+      "roar": "1338990699.587567"
+    }
+  ],
+  "current_staking_balance_roar": "7608129893.568386",
+  "denom_traces": {
+    "36A02FFC4E74DF4F64305130C3DFA1B06BEAC775648927AA44467C76A77AB8DB": {
+      "path": "transfer/channel-86",
+      "base_denom": "uwhale"
+    },
+    "B3504E092456BA618CC28AC671A71FB08C6CA0FD0BE7C8A5B5A3E2DD933CC9E4": {
+      "path": "transfer/channel-6",
+      "base_denom": "uusdc"
+    },
+    "E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B": {
+      "path": "transfer/channel-255",
+      "base_denom": "erc20:0xa00C59fF5a080D2b954d0c75e46E22a0c371235a"
+    }
+  }
+}

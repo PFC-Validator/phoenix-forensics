@@ -1,0 +1,387 @@
+[
+  {
+    "file": "blocks/publicnode-11558817.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/11558817",
+    "captured_at": "2026-11-16T19:23:56.827477+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-11558866.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/11558866",
+    "captured_at": "2026-11-16T19:23:56.862485+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-11558887.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/11558887",
+    "captured_at": "2026-11-16T19:23:56.941001+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-11558913.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/11558913",
+    "captured_at": "2026-11-16T19:23:57.022403+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-11558907.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/11558907",
+    "captured_at": "2026-11-16T19:23:57.024293+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-11558921.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/11558921",
+    "captured_at": "2026-11-16T19:23:57.117173+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-11558979.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/11558979",
+    "captured_at": "2026-11-16T19:23:57.130010+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-11558988.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/11558988",
+    "captured_at": "2026-11-16T19:23:57.195310+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-11558992.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/11558992",
+    "captured_at": "2026-11-16T19:23:57.231975+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-11559045.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/11559045",
+    "captured_at": "2026-11-16T19:23:57.311022+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-11845047.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/11845047",
+    "captured_at": "2026-11-16T19:23:57.382024+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-11558998.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/11558998",
+    "captured_at": "2026-11-16T19:23:57.386013+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-11894579.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/11894579",
+    "captured_at": "2026-11-16T19:23:57.412514+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12002487.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12002487",
+    "captured_at": "2026-11-16T19:23:57.502608+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12002947.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12002947",
+    "captured_at": "2026-11-16T19:23:57.592834+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12398038.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12398038",
+    "captured_at": "2026-11-16T19:23:57.597697+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12017044.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12017044",
+    "captured_at": "2026-11-16T19:23:57.601140+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12399144.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12399144",
+    "captured_at": "2026-11-16T19:23:57.756891+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12399223.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12399223",
+    "captured_at": "2026-11-16T19:23:57.780613+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12399246.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12399246",
+    "captured_at": "2026-11-16T19:23:57.783694+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12400087.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12400087",
+    "captured_at": "2026-11-16T19:23:57.817518+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12893378.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12893378",
+    "captured_at": "2026-11-16T19:23:57.993253+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12977248.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12977248",
+    "captured_at": "2026-11-16T19:23:58.010932+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12598536.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12598536",
+    "captured_at": "2026-11-16T19:23:58.017534+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12598577.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12598577",
+    "captured_at": "2026-11-16T19:23:58.071858+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12978392.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12978392",
+    "captured_at": "2026-11-16T19:23:58.255588+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12978012.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12978012",
+    "captured_at": "2026-11-16T19:23:58.296771+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12978431.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12978431",
+    "captured_at": "2026-11-16T19:23:58.324755+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12978214.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12978214",
+    "captured_at": "2026-11-16T19:23:58.355967+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12978574.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12978574",
+    "captured_at": "2026-11-16T19:23:58.460066+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12978767.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12978767",
+    "captured_at": "2026-11-16T19:23:58.490859+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12978840.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12978840",
+    "captured_at": "2026-11-16T19:23:58.539898+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12978964.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12978964",
+    "captured_at": "2026-11-16T19:23:58.544305+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12979117.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12979117",
+    "captured_at": "2026-11-16T19:23:58.638666+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12979180.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12979180",
+    "captured_at": "2026-11-16T19:23:58.673392+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-13139267.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/13139267",
+    "captured_at": "2026-11-16T19:23:58.746733+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-12997418.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/12997418",
+    "captured_at": "2026-11-16T19:23:58.754901+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-13140230.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/13140230",
+    "captured_at": "2026-11-16T19:23:58.842165+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-13583659.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/13583659",
+    "captured_at": "2026-11-16T19:23:58.875457+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-15151323.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/15151323",
+    "captured_at": "2026-11-16T19:23:58.925528+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-14033189.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/14033189",
+    "captured_at": "2026-11-16T19:23:58.957431+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-16992806.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/16992806",
+    "captured_at": "2026-11-16T19:23:59.032730+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-16993397.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/16993397",
+    "captured_at": "2026-11-16T19:23:59.091489+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-16993188.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/16993188",
+    "captured_at": "2026-11-16T19:23:59.095937+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-16994013.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/16994013",
+    "captured_at": "2026-11-16T19:23:59.219260+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-16993733.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/16993733",
+    "captured_at": "2026-11-16T19:23:59.235473+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-18258319.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/18258319",
+    "captured_at": "2026-11-16T19:23:59.295568+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-20637799.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/20637799",
+    "captured_at": "2026-11-16T19:23:59.297758+00:00",
+    "ok": false,
+    "error": "curl: (56) The requested URL returned error: 500\n"
+  },
+  {
+    "file": "blocks/publicnode-22952217.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/22952217",
+    "captured_at": "2026-11-16T19:23:59.482772+00:00",
+    "ok": true,
+    "sha256": "d98e8e0b9450a440a142db15047f24e9422d35bc1d5046cc61cd11f47e22db19"
+  },
+  {
+    "file": "blocks/publicnode-23112060.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/23112060",
+    "captured_at": "2026-11-16T19:23:59.533640+00:00",
+    "ok": true,
+    "sha256": "0071de6bf80738b65afb325d50727f0673d1ec321b630c1f26eb3f7ec4011746"
+  },
+  {
+    "file": "blocks/publicnode-23112015.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/base/tendermint/v1beta1/blocks/23112015",
+    "captured_at": "2026-11-16T19:23:59.558448+00:00",
+    "ok": true,
+    "sha256": "dac46193c7a6e9b405d99ec32a5ee6441a0d96af93778074b8c307c9578b733e"
+  },
+  {
+    "file": "transactions/8EDB8C8956B7BEB632A25E3F6BE7B452A035FEF752DB846657E4AC0E3E84A4DC.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/8EDB8C8956B7BEB632A25E3F6BE7B452A035FEF752DB846657E4AC0E3E84A4DC",
+    "captured_at": "2026-11-16T19:23:59.674626+00:00",
+    "ok": true,
+    "sha256": "acf749e549eb0a0177bad59c1b4fb678ec6296d4f5a899440eda11a03e0c0d32"
+  },
+  {
+    "file": "transactions/D5111F8A8519102A8CB324352513ABC377C0D82D9DEEDAF7FB5355566D7E7A4C.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/D5111F8A8519102A8CB324352513ABC377C0D82D9DEEDAF7FB5355566D7E7A4C",
+    "captured_at": "2026-11-16T19:23:59.767605+00:00",
+    "ok": true,
+    "sha256": "0307bd91e4a8a30f2561032c88902d905557d47956c34b891279fcbe650f4917"
+  },
+  {
+    "file": "transactions/BB874B99728FDB9401DFD9FEF22B0D06C72E1C7D8E82A35029FACA40FDB88560.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/BB874B99728FDB9401DFD9FEF22B0D06C72E1C7D8E82A35029FACA40FDB88560",
+    "captured_at": "2026-11-16T19:23:59.784491+00:00",
+    "ok": true,
+    "sha256": "011bd81c7105706f7c99a64fe59d901127f2b9cca62492026e9c6bf2af677393"
+  },
+  {
+    "file": "transactions/CBE71F2320913B42DFC32CB9FBBDECCE714C06F639B15AB7814ACC1ABBE8A99C.json",
+    "url": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/CBE71F2320913B42DFC32CB9FBBDECCE714C06F639B15AB7814ACC1ABBE8A99C",
+    "captured_at": "2026-11-16T19:23:59.984977+00:00",
+    "ok": true,
+    "sha256": "d1648065119ecd7dc976902e091b667e2ee0578ae4a25e9b93bd8ebb663af5c4"
+  }
+]

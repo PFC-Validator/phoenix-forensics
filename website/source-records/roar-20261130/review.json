@@ -1,0 +1,135 @@
+{
+  "chain_id": "phoenix-1",
+  "window": {
+    "first_block": 23065620,
+    "first_block_utc": "2026-09-30T00:00:04.525638368Z",
+    "last_block": 23991672,
+    "last_block_utc": "2026-11-30T22:38:32.964850993Z"
+  },
+  "contracts": {
+    "roar_token": "terra1lxx40s29qvkrcj8fsa3yzyehy7w50umdvvnls2r830rys6lu2zns63eelv",
+    "roar_staking": "terra1xuqh84yz35h70p3ppt76dz5kgwwtwmsv34pg0gw6ld4ntptgjcrqe2e70t",
+    "lion_proposals": "terra1qj7n3vgttdel0pgynzmneh6k82mzu80tk6gk5qjp6rs0uksvuxlq9eu6cm",
+    "creda_portfolio": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+    "astroport_pair": "terra189v2ewgfx5wdhje6geefdtxefeemujplk8qw2wx3x5hdswn95l8qf4n2r0",
+    "amproar_vote_operator": "terra1gtuvt6eh4m67tvd2dnfqhgks9ec6ff08c5vlup"
+  },
+  "counts": {
+    "roar_transactions": 2850,
+    "stake_transactions": 127,
+    "creda_transactions": 2845,
+    "proposal_a_transactions": 43,
+    "proposal_b_transactions": 0,
+    "roar_swap_legs": 3101,
+    "transactions_with_roar_swap_legs": 1894,
+    "creda_borrow_events": 324,
+    "creda_direct_roar_or_amproar_borrows": 0
+  },
+  "credit_trace": {
+    "borrower": "terra1yct7ls8kw3x2ucm66rxg7mgtyvw7kr5v4t4xsx",
+    "borrow": {
+      "hash": "C6624E5115DDFB1AAF35C265C1E9E420E6E3879D452659B2D0A0AF757E5EC55C",
+      "height": 23768677,
+      "time_utc": "2026-11-16T00:19:42Z",
+      "luna": "15000"
+    },
+    "swap": {
+      "hash": "449FFF8623C4F0C13E577B56FBBCC961111EB67C6FE1D41AD987159A9D51683F",
+      "height": 23768684,
+      "time_utc": "2026-11-16T00:20:21Z",
+      "roar": "2155512790.932439"
+    },
+    "stake": {
+      "hash": "CE808E21B54A0900B441CCE4C471B5313FE6BC22426CA0FEAE281DCF5EA3888C",
+      "height": 23768697,
+      "time_utc": "2026-11-16T00:21:37Z",
+      "roar": "2155512791.142572",
+      "power_before": "1880719567.913519",
+      "power_after": "4036232359.056091"
+    },
+    "incentives_opened": {
+      "hash": "66AF1FD0252E079C07300AAF1AFB397592542465420438537982A5DCB10861CE",
+      "height": 23768882,
+      "time_utc": "2026-11-16T00:39:24Z"
+    },
+    "a37_opened": {
+      "hash": "F2983D76221718D37CDAD4142185CD40C9999D4D67FDED0E8B5D35A20B99B204",
+      "height": 23798957,
+      "time_utc": "2026-11-18T01:00:21Z"
+    },
+    "a37_ballot": {
+      "hash": "F3958E1E36D47B487F74510AD2D85517DD86DF9069631B19F86D80A3BB67122A",
+      "height": 23801831,
+      "time_utc": "2026-11-18T05:36:46Z",
+      "vote": "no",
+      "power": "4036232359.056091"
+    },
+    "native_4856_no": {
+      "hash": "D2F79211A4AB1363E32508BD7362372710FA5D616F426B29D57A02D070554230",
+      "height": 23832361,
+      "time_utc": "2026-11-20T06:42:25Z"
+    }
+  },
+  "sponsorship": {
+    "proposer": "terra1xzf6rm7hwa095g43jpjt27qj9682jhun4kadg7",
+    "fee_granter": "terra1yct7ls8kw3x2ucm66rxg7mgtyvw7kr5v4t4xsx",
+    "fee_grant_uses": 243,
+    "transfer_70000_luna": "689528D138481AD75D70F8CE0DD99F48B9332AF5A88B8DE8C32CC5AC1E79A1E1",
+    "transfer_2000_luna": "74AC366D0572867248F72E82B28F4AB650A65750D278516EE1107D94229B7378",
+    "a35_execution": "853FF2049476B11AF5AF40701E70C1B6D6AB9B5BE08E7E52AC0BF0A2DD92D978",
+    "a36_execution": "6F41E1727BFA541C266D96F9681F8FDD02C4699D3D8A22B23C117D7B39584162",
+    "incentives_roar_each": "3500000000"
+  },
+  "historical_concentration": {
+    "a32_veto": {
+      "hash": "58EC27A538A8856C86AD939BAA546145384774AD4BC5F843CFB95C36A5698982",
+      "height": 23411775,
+      "time_utc": "2026-10-23T03:36:26Z"
+    },
+    "a33_ryan_ballot": {
+      "hash": "F2AF959329FDFB3C50B96A4560B7DD1A79B2E32CF5132CF85B3195B457BAC57A",
+      "height": 23434183,
+      "time_utc": "2026-10-24T15:28:25Z"
+    },
+    "a33_native_yes": {
+      "hash": "4B356AF4C770CDD9729FDC39451C086BA188EF5A82EB7F1D0FCBE2AF28C5A0D2",
+      "height": 23442701,
+      "time_utc": "2026-10-25T05:06:13Z"
+    },
+    "ryan_2024_stake": {
+      "hash": "E219BCB1685CD322E7C89D74BDEBE535D72524CEB44AF3EB1CACB16DAC91F6EA",
+      "height": 12587921,
+      "time_utc": "2024-10-20T15:26:06Z"
+    },
+    "thinktank_wallet_transfer": {
+      "hash": "1D67ECAB44A5CC61825A210D051E1282A095A60B74DF614D4AD26CD38CDA556F",
+      "height": 23402770,
+      "time_utc": "2026-10-22T13:11:30Z",
+      "roar": "513657706.575846"
+    },
+    "ryan_a33_power": "60002000000",
+    "hub_share_min_percent": "56.86",
+    "hub_share_max_percent": "57.98",
+    "council_veto_yes": 4,
+    "council_veto_eligible": 5
+  },
+  "native_proposals": {
+    "4853": {
+      "status": "PROPOSAL_STATUS_REJECTED",
+      "voting_end_utc": "2026-10-31T03:40:11.691077293Z"
+    },
+    "4856": {
+      "status": "PROPOSAL_STATUS_PASSED",
+      "voting_end_utc": "2026-11-24T14:24:37.688877709Z"
+    },
+    "4857": {
+      "status": "PROPOSAL_STATUS_PASSED",
+      "voting_end_utc": "2026-11-24T14:25:58.963411012Z"
+    }
+  },
+  "a37_tally": {
+    "a37_yes": "3577956585.865161",
+    "a37_no": "4250033667.588506",
+    "a37_no_minus_purchased_roar": "2094520876.656067"
+  }
+}

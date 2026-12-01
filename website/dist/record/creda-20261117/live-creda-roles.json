@@ -1,0 +1,25 @@
+{
+  "source_url": "http://15.204.43.42:1317/cosmwasm/wasm/v1/contract/terra1skhnhcj653zfkqzd4txcashg0qu4v0vnpckeztgmsm46cqn33lhsxyej6c/smart/eyJhbGxfYWRkcmVzc2VzIjp7fX0=",
+  "retrieved_at": "2026-11-17T18:21:23.790423+00:00",
+  "height": "23794862",
+  "response": {
+    "data": [
+      [
+        "AT_ORACLE",
+        "terra1wj56ld9e9tuuw6qqr8m5ac8h953te65jcxz7c0dgekrud8lxwjgqryuwg3"
+      ],
+      [
+        "AT_PORTFOLIO",
+        "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz"
+      ],
+      [
+        "AT_RESERVE_CONTROLLER",
+        "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa"
+      ],
+      [
+        "AT_ZAPPER",
+        "terra1qdjsxsv96aagrdxz83gwtjk8qvf2mrg4y8y3dqjxg556lm79pg5qdgmaxl"
+      ]
+    ]
+  }
+}

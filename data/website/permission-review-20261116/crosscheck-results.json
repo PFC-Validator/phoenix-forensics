@@ -1,0 +1,38 @@
+{
+  "registry_state_equal": true,
+  "transactions": [
+    {
+      "hash": "EDC654FA72CA8BA3921596AD93648C55DA676BCDD427FE1475DA3B853CA56230",
+      "matching_fields": [
+        "height",
+        "txhash",
+        "code",
+        "timestamp",
+        "tx"
+      ],
+      "equal": true
+    },
+    {
+      "hash": "5E62BA4B9B02940D22154FDB1B521D6D02DE93A56BB17671A4E53DC2FD733DAE",
+      "matching_fields": [
+        "height",
+        "txhash",
+        "code",
+        "timestamp",
+        "tx"
+      ],
+      "equal": true
+    },
+    {
+      "hash": "7545CEEB62C382CAFBB018BD7BD9A60A37772929182D5804140AAC0A54CA3650",
+      "matching_fields": [
+        "height",
+        "txhash",
+        "code",
+        "timestamp",
+        "tx"
+      ],
+      "equal": true
+    }
+  ]
+}

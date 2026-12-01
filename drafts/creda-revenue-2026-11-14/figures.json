@@ -1,0 +1,18 @@
+{
+  "snapshot_utc": "2026-11-14T16:05:27.957866+00:00",
+  "supply_usd": 385872.2195226446,
+  "debt_usd": 93338.69000533046,
+  "fee_bearing_aum_usd": 113944.23699665527,
+  "annual_deposit_fee_estimate_usd": 2278.8847399331053,
+  "annual_borrow_interest_estimate_usd": 13235.36807572226,
+  "annual_protocol_interest_estimate_usd": 1323.536807572226,
+  "annual_combined_estimate_usd": 3602.4215475053315,
+  "deposit_share_of_estimate": 0.632598020492973,
+  "identified_pd_deposits_usd": 102791.86226192968,
+  "pd_deposits_fixed_take_rate_fee": 0,
+  "active_portfolio_addresses_30d": 50,
+  "active_contract_portfolios_30d": 5,
+  "contract_action_rows_30d": 1183,
+  "all_qualifying_action_rows_30d": 2217,
+  "not_realised_revenue": true
+}

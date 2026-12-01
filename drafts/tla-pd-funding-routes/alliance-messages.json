@@ -1,0 +1,17 @@
+{
+  "messages": [
+    {
+      "@type": "/alliance.alliance.MsgUpdateAlliance",
+      "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+      "denom": "factory/terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5/vt",
+      "reward_weight": "0.000000000000000000",
+      "take_rate": "0.000000000000000000",
+      "reward_change_rate": "1.000000000000000000",
+      "reward_change_interval": "0s",
+      "reward_weight_range": {
+        "min": "0.000000000000000000",
+        "max": "0.000000000000000000"
+      }
+    }
+  ]
+}

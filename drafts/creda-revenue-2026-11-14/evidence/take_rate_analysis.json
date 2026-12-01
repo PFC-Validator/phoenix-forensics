@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-14",
+  "assets": [
+    {
+      "asset": "ampLUNA",
+      "denom": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "supply_usd": 31814.94323055886,
+      "borrow_usd": 198.92453192934533,
+      "take_rate": 0,
+      "reserve_factor": 0.1,
+      "borrow_apr": 0.00078156878410463,
+      "annualized_supply_fee_usd": 0.0,
+      "annualized_interest_share_usd": 0.01554732045486011
+    },
+    {
+      "asset": "arbLUNA",
+      "denom": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+      "supply_usd": 5966.753836634283,
+      "borrow_usd": 1005.7870218145107,
+      "take_rate": 0,
+      "reserve_factor": 0.1,
+      "borrow_apr": 0.021070649331050746,
+      "annualized_supply_fee_usd": 0.0,
+      "annualized_interest_share_usd": 2.119258563837544
+    },
+    {
+      "asset": "LUNA-ampLUNA",
+      "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
+      "supply_usd": 44169.804001628945,
+      "borrow_usd": 0.0,
+      "take_rate": 0.02,
+      "reserve_factor": 0.1,
+      "borrow_apr": 0.0,
+      "annualized_supply_fee_usd": 883.3960800325789,
+      "annualized_interest_share_usd": 0.0
+    },
+    {
+      "asset": "USDC.n-EURE",
+      "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/46/bluechip/amplp",
+      "supply_usd": 0.27011213910223,
+      "borrow_usd": 0.0,
+      "take_rate": 0.02,
+      "reserve_factor": 0.1,
+      "borrow_apr": 0.0,
+      "annualized_supply_fee_usd": 0.0054022427820446,
+      "annualized_interest_share_usd": 0.0
+    },
+    {
+      "asset": "USDC.n-USDT",
+      "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/52/single/amplp",
+      "supply_usd": 238.2689468835867,
+      "borrow_usd": 0.0,
+      "take_rate": 0.02,
+      "reserve_factor": 0.1,
+      "borrow_apr": 0.0,
+      "annualized_supply_fee_usd": 4.765378937671734,
+      "annualized_interest_share_usd": 0.0
+    },
+    {
+      "asset": "USDC.inj-EURE",
+      "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/65/bluechip/amplp",
+      "supply_usd": 64993.2463006324,
+      "borrow_usd": 0.0,
+      "take_rate": 0.02,
+      "reserve_factor": 0.1,
+      "borrow_apr": 0.0,
+      "annualized_supply_fee_usd": 1299.864926012648,
+      "annualized_interest_share_usd": 0.0
+    },
+    {
+      "asset": "USDC.inj-USDT",
+      "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/66/single/amplp",
+      "supply_usd": 4542.647635371221,
+      "borrow_usd": 0.0,
+      "take_rate": 0.02,
+      "reserve_factor": 0.1,
+      "borrow_apr": 0.0,
+      "annualized_supply_fee_usd": 90.85295270742444,
+      "annualized_interest_share_usd": 0.0
+    },
+    {
+      "asset": "PAXG.ATOM",
+      "denom": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
+      "supply_usd": 2560.3842375649883,
+      "borrow_usd": 1.123183762674e-06,
+      "take_rate": 0,
+      "reserve_factor": 0.1,
+      "borrow_apr": 1.09669454e-10,
+      "annualized_supply_fee_usd": 0.0,
+      "annualized_interest_share_usd": 1.2317894999412316e-17
+    },
+    {
+      "asset": "USDC",
+      "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+      "supply_usd": 251.544930530328,
+      "borrow_usd": 183.592425282768,
+      "take_rate": 0,
+      "reserve_factor": 0.1,
+      "borrow_apr": 0.06460251725988912,
+      "annualized_supply_fee_usd": 0.0,
+      "annualized_interest_share_usd": 1.1860532823114924
+    },
+    {
+      "asset": "wBTC",
+      "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+      "supply_usd": 77763.427089684,
+      "borrow_usd": 6116.877923016,
+      "take_rate": 0,
+      "reserve_factor": 0.1,
+      "borrow_apr": 0.01966502235360533,
+      "annualized_supply_fee_usd": 0.0,
+      "annualized_interest_share_usd": 12.028854109038459
+    },
+    {
+      "asset": "EURe",
+      "denom": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+      "supply_usd": 6983.920101995804,
+      "borrow_usd": 498.8756083685645,
+      "take_rate": 0,
+      "reserve_factor": 0.1,
+      "borrow_apr": 0.02436529088397138,
+      "annualized_supply_fee_usd": 0.0,
+      "annualized_interest_share_usd": 1.2155249312818261
+    },
+    {
+      "asset": "wstETH",
+      "denom": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C",
+      "supply_usd": 0.0,
+      "borrow_usd": 0.0,
+      "take_rate": 0,
+      "reserve_factor": 0.1,
+      "borrow_apr": 0.0,
+      "annualized_supply_fee_usd": 0.0,
+      "annualized_interest_share_usd": 0.0
+    },
+    {
+      "asset": "USDC.inj",
+      "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+      "supply_usd": 29912.71797251124,
+      "borrow_usd": 8128.929536826336,
+      "take_rate": 0,
+      "reserve_factor": 0.1,
+      "borrow_apr": 0.03660724768092913,
+      "annualized_supply_fee_usd": 0.0,
+      "annualized_interest_share_usd": 29.757773693542216
+    },
+    {
+      "asset": "LUNA",
+      "denom": "uluna",
+      "supply_usd": 116674.29112650984,
+      "borrow_usd": 77205.70295696975,
+      "take_rate": 0,
+      "reserve_factor": 0.1,
+      "borrow_apr": 0.16542998078569518,
+      "annualized_supply_fee_usd": 0.0,
+      "annualized_interest_share_usd": 1277.2137956717597
+    }
+  ],
+  "annualized_supply_fees_usd": 2278.8847399331053,
+  "annualized_share_of_borrow_interest_usd": 1323.536807572226,
+  "annualized_both_usd": 3602.4215475053315,
+  "supply_fee_share_of_two_streams": 0.632598020492973,
+  "all_supplied_assets_at_2_percent_hypothetical_usd": 7717.444390452892,
+  "default_reserve_curve": {
+    "curve": [
+      {
+        "utilization": "0",
+        "rate": "0.1"
+      },
+      {
+        "utilization": "0.8",
+        "rate": "0.1"
+      },
+      {
+        "utilization": "0.9",
+        "rate": "0.2"
+      },
+      {
+        "utilization": "1",
+        "rate": "0.25"
+      }
+    ]
+  },
+  "limitations": [
+    "Estimates hold token balances, USD prices, utilization and rates constant for one year. Not realized revenue, guaranteed APY or a complete revenue account.",
+    "Liquidation income and other fees excluded.",
+    "USD price and data capture differences apply.",
+    "Null per-asset reserve factor uses the global default; null take rate means no deposit take rate per app logic."
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "file": "registry-list-ASSET_STAKING_FIX.json",
+    "query": {
+      "address_list": "ASSET_STAKING_FIX"
+    },
+    "url": "https://terra-rest.publicnode.com/cosmwasm/wasm/v1/contract/terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa/smart/eyJhZGRyZXNzX2xpc3QiOiJBU1NFVF9TVEFLSU5HX0ZJWCJ9",
+    "captured_at": "2026-11-16T19:27:25.153519+00:00",
+    "sha256": "8fe32e407a1038ee38753b70e5374b3a46d6ae9d5f16cd5b73c53abaca8f5ed0"
+  },
+  {
+    "file": "registry-list-ASSET_STAKING_BLACKLIST.json",
+    "query": {
+      "address_list": "ASSET_STAKING_BLACKLIST"
+    },
+    "url": "https://terra-rest.publicnode.com/cosmwasm/wasm/v1/contract/terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa/smart/eyJhZGRyZXNzX2xpc3QiOiJBU1NFVF9TVEFLSU5HX0JMQUNLTElTVCJ9",
+    "captured_at": "2026-11-16T19:27:25.427582+00:00",
+    "sha256": "bbfb913626982c29abcee301dfa4ab4e5bb67babc196e4ddfc3a25030c7ba765"
+  }
+]

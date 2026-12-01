@@ -42,14 +42,19 @@ for manifest in DIST.rglob('SHA256SUMS.txt'):
 required=['index.html','voting/index.html','stakeholders/index.html','treasury/index.html','governance/index.html','evidence/index.html','privacy/index.html']
 for rel in required:
     if not (DIST/rel).is_file(): errors.append(f'dist/{rel}: required rebuilt page missing')
-home=(DIST/'index.html').read_text()
+report=(DIST/'index.html').read_text()
+for needle in ['Where Terra’s rewards go if 4858 passes', '23,927,363', 'Compare all 100 active validators', 'See all 21 funded positions', 'href="/downloads/proposal-4858.pdf"', 'href="/briefing/"']:
+    if needle not in report: errors.append(f'4858 homepage missing {needle}')
+if not (DIST/'downloads/proposal-4858.pdf').read_bytes().startswith(b'%PDF-'):
+    errors.append('4858 download is not a PDF')
+briefing=(DIST/'briefing/index.html').read_text()
 voting=(DIST/'voting/index.html').read_text()
 stakeholders=(DIST/'stakeholders/index.html').read_text()
 governance=(DIST/'governance/index.html').read_text()
 evidence=(DIST/'evidence/index.html').read_text()
 treasury=(DIST/'treasury/index.html').read_text()
 for needle in ['4855, in plain language','Disclose financial interests','Why we propose these changes','Questions for continuing oversight','200,000 USDC','210,000 USDC','A209','A215','265,000 USDC','A272','It failed','does not prove that no work occurred']:
-    if needle not in home: errors.append(f'homepage: missing purpose, finding or qualification: {needle}')
+    if needle not in briefing: errors.append(f'previous briefing: missing purpose, finding or qualification: {needle}')
 for needle in ['138 ballots','29,449,635.974','59.192M','30.054M','The hub voted ABSTAIN','Below 50%','Unattributed account']:
     if needle not in voting: errors.append(f'voting: missing consistent evidence statement: {needle}')
 # Keep the featured grant tied to the actual milestone amounts and approvals.
@@ -59,7 +64,7 @@ assert sum(int(m['amount']) for m in milestones[:3])==200000000000
 assert int(milestones[3]['amount'])==10000000000
 assert all(m['claimed'] for m in creda_action['runtime']['milestone']['milestones'])
 assert 'id="creda-approval"' in stakeholders
-assert 'Vini proposed and voted for A249' not in home
+assert 'Vini proposed and voted for A249' not in briefing
 for statement in ['What happens if 4853 passes?','2.4.5.4','2.6.2','1.10','two-of-three','3 of 3','60%','not automatically enacted by 4853','Vini was not the only recorded dissenting director','off-chain commitment','A272 failed.']:
     if statement not in voting: errors.append('4853 effects: missing power, limit or counterevidence: '+statement)
 assert not json.loads((DIST/'record/audit/native_4853/proposal.json').read_text())['proposal']['messages']
@@ -167,7 +172,7 @@ assert ft['tx']['auth_info']['signer_infos'][0]['public_key'] != vt['tx']['auth_
 assert amp_read('fee-recipient-account')['account']['pub_key']['@type'] == '/cosmos.crypto.secp256k1.PubKey'
 assert ft['tx']['body']['messages'][0]['sender'] == amp_read('hub-config')['data']['fee_config']['protocol_fee_contract']
 for needle in ['11.38%', '100% NO WITH VETO', '2 minutes 26 seconds', 'does not identify a shared person or machine', 'not all ampLUNA holders', '§7.3', '4853 · rejected', 'no operational upper bound']:
-    assert needle in home, needle
+    assert needle in briefing, needle
 print('PASS: 4855 source hashes, voting arithmetic, wallet roles, transaction timing and editorial limits')
 
 # Keep the final results separate from the preserved 5 November voting snapshot.
@@ -178,7 +183,7 @@ final4855 = json.loads((final_root / 'proposal-4855.json').read_text())['proposa
 assert final4855['status'] == 'PROPOSAL_STATUS_PASSED'
 final_tally = final4855['final_tally_result']
 final_yes = Decimal(final_tally['yes_count']) / sum(Decimal(final_tally[k]) for k in ['yes_count', 'no_count', 'no_with_veto_count']) * 100
-assert f'{final_yes:.2f}%' in home
+assert f'{final_yes:.2f}%' in briefing
 a296 = json.loads((final_root / 'a296-proposal.json').read_text())['data']['proposal']
 a296_votes = json.loads((final_root / 'a296-votes.json').read_text())['data']['votes']
 assert a296['status'] == 'rejected'
@@ -187,20 +192,20 @@ assert a296['total_power'] == '100' and a296['votes'] == {'yes': '50', 'no': '0'
 assert {v['voter'] for v in a296_votes} == {'terra14p3mc04s7jcaxvvetlzehvhx9gdx6w4nm3zzw3', 'terra18ruqkccl5tp493uhvra0u6jylrzq8t8dv5qs4c'}
 assert all(v['vote'] == 'yes' for v in a296_votes) and sum(int(v['power']) for v in a296_votes) == 50
 for needle in ['3-of-3', '3-of-4', '3-of-5', 'the record alone does not establish why either did not vote', 'Neither proposal can use the other’s unadopted powers to authorize itself', 'https://forum.phoenix.money/t/discussion-phoenix-foundation-remove-0xphilipp-and-establish-final-on-chain-governance-authority/72']:
-    assert needle in home, needle
-assert 'Voting closes 12 November.' not in home
+    assert needle in briefing, needle
+assert 'Voting closes 12 November.' not in briefing
 print('PASS: final 4855 and A296 records, ballot attribution and proposal qualifications')
 
 # Keep the current proposal summary separate from historical threshold proposals.
-for content in [home, governance]:
+for content in [briefing, governance]:
     assert 'All directors must approve until a fourth director is appointed, after which three approvals are required.' in content
     for anchor in ['01-removal-and-transition', '02-governance-and-accountability']:
         assert 'f5c703162cb9b08a218dcec67aae6fe645d064dd#file-' + anchor + '-md' in content
     for stale in ['Why temporary 2-of-3?', 'allowing temporary <strong>2-of-3</strong>', 'temporary 2-of-3 operation until community elections', 'could remain with, or return to, ERIS']:
         assert stale not in content, stale
-assert 'Proposal 2 can operate with the existing Board if Proposal 1 fails.' in home
-assert 'At the 14 November evidence capture' in home
-assert 'within <strong>21 calendar days of passage</strong>' in home
+assert 'It can operate with the existing Board if 4856 fails.' in briefing
+assert 'At the 14 November evidence capture' in briefing
+assert 'within <strong>21 calendar days of passage</strong>' in briefing
 for needle in ['every four calendar months from adoption', 'within 90 calendar days of adoption', 'a status report is not an independent review', 'Preparing it grants no new spending power']:
     assert needle in governance, needle
 print('PASS: independent proposals, revised approval rule, implementation clocks and safeguards')
@@ -226,7 +231,7 @@ extra_power = int(av[0][0]) - prior_power
 prior_share = Decimal(int(ap['nwv_vp']) - extra_power) * 100 / (int(ap['total_vp']) - extra_power)
 assert f'{prior_share:.2f}' == '8.43'
 for needle in ['33,750 LUNA', '32.85 million LUNA', '19,190.92 LUNA', '30 October 2028', '06 December 2027', '8.43%']:
-    assert needle in home, needle
+    assert needle in briefing, needle
 print('PASS: escrow locks, lock-extension transaction and quorum comparison')
 
 # Reconcile historical totals to distinct recorded wallet ballots.
@@ -291,3 +296,81 @@ for binary in remedy['binaries']:
     assert binary['wasm_sha256'].upper()==binary['code_info']['data_hash'].upper()
     assert not binary['has_sudo_export'] and all(x['name']!='sudo' for x in binary['exports'])
 print('PASS: governance release evidence and Treasury/hub sudo-entrypoint limits')
+
+# Submitted proposal integrity, independence and voting destinations.
+current_root = DIST / 'record/governance-20261117'
+current_manifest = json.loads((current_root / 'manifest.json').read_text())
+expected_summaries = {'4856': 'cfcf1048aec1a5c2ac1b6ff6e87348f70d44fde1ebf6ed04683c9652425fa2bf', '4857': '5f498e49a8a58f7bc55dc873fdc92a1b19afcfbeb237a84385b3ecb7ce7d1741'}
+for record in current_manifest['records']:
+    raw = (current_root / record['file']).read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == record['sha256']
+    proposal = json.loads(raw)['proposal']
+    assert 'proposer' not in proposal
+    assert hashlib.sha256(proposal['summary'].encode()).hexdigest() == expected_summaries[proposal['id']] == record['summary_sha256']
+    assert proposal['status'] == 'PROPOSAL_STATUS_VOTING_PERIOD'
+    assert proposal['voting_end_time'].startswith('2026-11-24T14:2')
+    assert proposal['total_deposit'] == [{'denom': 'uluna', 'amount': '5000000000'}]
+    for content in [briefing, governance]:
+        assert 'https://station.terra.money/proposal/phoenix-1/' + proposal['id'] in content
+        assert '24 November' in content and '14:24 UTC' in content and '14:25 UTC' in content
+        assert 'These are discussion texts' not in content
+assert '4857 removes no named director' in briefing
+print('PASS: 4856/4857 exact submitted texts, deposits, captured voting dates and voting links')
+
+# Tie the ROAR article's plotted comparison and timeline to the published record.
+from decimal import Decimal
+roar_root = DIST / 'record/roar-20261130'
+roar_review = json.loads((roar_root / 'review.json').read_text())
+with (roar_root / 'proposal-results.csv').open(newline='') as stream:
+    roar_proposals = {row['proposal']: row for row in csv.DictReader(stream)}
+with (roar_root / 'ballots.csv').open(newline='') as stream:
+    roar_ballots = list(csv.DictReader(stream))
+assert list(roar_proposals) == [f'A{i}' for i in range(32, 39)]
+assert len(roar_ballots) == 33
+for proposal, row in roar_proposals.items():
+    for choice in ('yes', 'no', 'abstain'):
+        total = sum(Decimal(ballot['snapshot_power_roar']) for ballot in roar_ballots
+                    if ballot['proposal'] == proposal and ballot['position'] == choice)
+        assert total == Decimal(row[f'{choice}_roar']), (proposal, choice)
+assert sum(Decimal(row['participation_without_hub_percent']) < 20 for row in roar_proposals.values()) == 5
+roar_credit = roar_review['credit_trace']
+roar_tally = roar_review['a37_tally']
+yes, no, adjusted = (Decimal(roar_tally[key]) for key in ('a37_yes', 'a37_no', 'a37_no_minus_purchased_roar'))
+assert yes == Decimal(roar_proposals['A37']['yes_roar'])
+assert no == Decimal(roar_proposals['A37']['no_roar'])
+assert no - Decimal(roar_credit['swap']['roar']) == adjusted
+assert no > yes > adjusted
+assert (yes + adjusted + Decimal(roar_proposals['A37']['abstain_roar'])) * 5 >= Decimal(roar_proposals['A37']['eligible_roar'])
+assert (roar_credit['borrow']['height'] < roar_credit['swap']['height'] < roar_credit['stake']['height']
+        < roar_credit['incentives_opened']['height'] < roar_credit['a37_opened']['height'] < roar_credit['a37_ballot']['height'])
+roar_html = (DIST / 'roar/index.html').read_text()
+for step in ('borrow', 'swap', 'stake', 'a37_ballot'):
+    assert roar_credit[step]['hash'] in roar_html and roar_credit[step]['time_utc'] in roar_html
+for value in (yes, no, adjusted):
+    assert f'{value / Decimal(1000000000):.3f}B' in roar_html
+assert 'rel="canonical" href="https://phoenix-foundation-irregularities.pfc.zone/roar/"' in roar_html
+assert all('href="/roar/"' in (DIST / f).read_text() for f in ('index.html', 'governance/index.html'))
+print('PASS: ROAR timeline, seven proposal tallies, adjusted A37 result and entry links')
+
+wallet_history = json.loads((roar_root / '4xsx-history.json').read_text())
+wallet_links = json.loads((roar_root / 'eris-wallet-links.json').read_text())
+with (roar_root / '4xsx-roar-activity.csv').open(newline='') as stream:
+    wallet_activity = list(csv.DictReader(stream))
+assert len({row['transaction_hash'] for row in wallet_activity}) == wallet_history['matched_transactions'] == 297
+assert wallet_activity[0]['transaction_hash'] == wallet_history['first_roar_claim']['hash']
+stake_tranches = wallet_history['current_staking_tranches']
+assert len(stake_tranches) == 6 and all(row['action'] == 'stake' for row in stake_tranches)
+assert sum(Decimal(row['roar']) for row in stake_tranches[:2]) == Decimal(roar_credit['stake']['power_before'])
+assert sum(Decimal(row['roar']) for row in stake_tranches) == Decimal(wallet_history['current_staking_balance_roar'])
+assert wallet_history['borrower'] == wallet_links['borrower'] == roar_credit['borrower']
+grant_contracts = {row['contract'] for row in wallet_links['active_grant_scope']}
+assert not grant_contracts & {roar_review['contracts'][key] for key in ('creda_portfolio', 'lion_proposals')}
+assert len({row['hash'] for row in wallet_links['delegated_reward_transactions_with_borrower_fee_grant']}) == 241
+assert sum(Decimal(row['luna_received']) for row in wallet_links['treasury_otc_92_receipts']) == Decimal('568266.376727')
+assert all(row['hash'] in roar_html for row in wallet_links['treasury_otc_92_receipts'])
+assert wallet_history['first_roar_claim']['hash'] in roar_html and 'id="eris-wallet-links"' in roar_html
+print('PASS: 4xsx historical activity, staking tranches, delegated operations and OTC evidence')
+
+# Reconcile the fund-flow projections and their public evidence.
+import runpy
+runpy.run_path(str(ROOT/'verify_creda.py'))

@@ -1,0 +1,3337 @@
+{
+  "method": "Offline exact deployed Wasm; synthetic staking positions; captured registry and Treasury configuration; no outgoing messages executed; address format validation simplified; unknown host operations fail closed; not a full chain fork",
+  "node": "v26.13.1",
+  "code_hashes": {
+    "3121": "99bebb1ea63e2eca916ea3a16e87ea3a2147126b8755b29530a766bd3142b06b",
+    "3347": "65caae5710378845a21477c4285fb28ef6e0fc9eef02350242b4fca6df2f54cd",
+    "4033": "c31d867650725fda718f5b0821dea2238005885bdd774c7cd290fee8e804ece6",
+    "4037": "976b88dbc811edf7697de39f9ac700e2a10f8ca4ddb50b6f28b5640c6d41db62",
+    "4038": "814ad478aa883d23ba5effc9591ad683d31db329a645972001c0d426eeb31ee2"
+  },
+  "cases": [
+    {
+      "id": "registry/PDT_CONTROLLER/owner",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "PDT_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "set_addresses"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "00096164647265737365735044545f434f4e54524f4c4c4552",
+          "value": "\"terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz\""
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "registry/PDT_CONTROLLER/board",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "PDT_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/PDT_CONTROLLER/admin",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "PDT_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/PDT_CONTROLLER/gov",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "PDT_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/PDT_CONTROLLER/user",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "PDT_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/PDT_CONFIG_OWNER/owner",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "PDT_CONFIG_OWNER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "set_addresses"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "00096164647265737365735044545f434f4e4649475f4f574e4552",
+          "value": "\"terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz\""
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "registry/PDT_CONFIG_OWNER/board",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "PDT_CONFIG_OWNER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/PDT_CONFIG_OWNER/admin",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "PDT_CONFIG_OWNER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/PDT_CONFIG_OWNER/gov",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "PDT_CONFIG_OWNER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/PDT_CONFIG_OWNER/user",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "PDT_CONFIG_OWNER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/DELEGATION_CONTROLLER/owner",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "DELEGATION_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "set_addresses"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "000961646472657373657344454c45474154494f4e5f434f4e54524f4c4c4552",
+          "value": "\"terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz\""
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "registry/DELEGATION_CONTROLLER/board",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "DELEGATION_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/DELEGATION_CONTROLLER/admin",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "DELEGATION_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/DELEGATION_CONTROLLER/gov",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "DELEGATION_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/DELEGATION_CONTROLLER/user",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "DELEGATION_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/ASSET_WHITELIST_CONTROLLER/owner",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "ASSET_WHITELIST_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "set_addresses"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "000961646472657373657341535345545f57484954454c4953545f434f4e54524f4c4c4552",
+          "value": "\"terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz\""
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "registry/ASSET_WHITELIST_CONTROLLER/board",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "ASSET_WHITELIST_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/ASSET_WHITELIST_CONTROLLER/admin",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "ASSET_WHITELIST_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/ASSET_WHITELIST_CONTROLLER/gov",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "ASSET_WHITELIST_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/ASSET_WHITELIST_CONTROLLER/user",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "ASSET_WHITELIST_CONTROLLER",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/TAKE_RECIPIENT/owner",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "TAKE_RECIPIENT",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "set_addresses"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "000961646472657373657354414b455f524543495049454e54",
+          "value": "\"terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz\""
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "registry/TAKE_RECIPIENT/board",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "TAKE_RECIPIENT",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/TAKE_RECIPIENT/admin",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "TAKE_RECIPIENT",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/TAKE_RECIPIENT/gov",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "TAKE_RECIPIENT",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/TAKE_RECIPIENT/user",
+      "msg": {
+        "set_addresses": {
+          "addresses": [
+            [
+              "TAKE_RECIPIENT",
+              "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            ]
+          ],
+          "lists": []
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/list/owner",
+      "msg": {
+        "set_addresses": {
+          "addresses": [],
+          "lists": [
+            [
+              "ASSET_STAKING_FIX",
+              [
+                "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+              ]
+            ]
+          ]
+        }
+      },
+      "sender": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "set_addresses"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "000c616464726573735f6c69737441535345545f5354414b494e475f464958",
+          "value": "[\"terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz\"]"
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "registry/list/board",
+      "msg": {
+        "set_addresses": {
+          "addresses": [],
+          "lists": [
+            [
+              "ASSET_STAKING_FIX",
+              [
+                "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+              ]
+            ]
+          ]
+        }
+      },
+      "sender": "terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/list/admin",
+      "msg": {
+        "set_addresses": {
+          "addresses": [],
+          "lists": [
+            [
+              "ASSET_STAKING_FIX",
+              [
+                "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+              ]
+            ]
+          ]
+        }
+      },
+      "sender": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/list/gov",
+      "msg": {
+        "set_addresses": {
+          "addresses": [],
+          "lists": [
+            [
+              "ASSET_STAKING_FIX",
+              [
+                "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+              ]
+            ]
+          ]
+        }
+      },
+      "sender": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "registry/list/user",
+      "msg": {
+        "set_addresses": {
+          "addresses": [],
+          "lists": [
+            [
+              "ASSET_STAKING_FIX",
+              [
+                "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+              ]
+            ]
+          ]
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Caller is not the contract's current owner"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "staking/4033/empty/stake",
+      "msg": {
+        "stake": {}
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [
+        {
+          "denom": "uluna",
+          "amount": "1"
+        }
+      ],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/stake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"101\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"101\",\"101\"]"
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "staking/4033/empty/unstake",
+      "msg": {
+        "unstake": {
+          "asset": {
+            "info": {
+              "native": "uluna"
+            },
+            "amount": "1"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [
+            {
+              "id": 0,
+              "msg": {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+                    "amount": [
+                      {
+                        "denom": "uluna",
+                        "amount": "1"
+                      }
+                    ]
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            }
+          ],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/unstake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "recipient",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"99\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"99\",\"99\"]"
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "staking/4033/empty/claim_reward",
+      "msg": {
+        "claim_reward": {
+          "asset": {
+            "native": "uluna"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "staking/4033/empty/claim_rewards",
+      "msg": {
+        "claim_rewards": {
+          "assets": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "staking/4033/other/stake",
+      "msg": {
+        "stake": {}
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [
+        {
+          "denom": "uluna",
+          "amount": "1"
+        }
+      ],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/stake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"101\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"101\",\"101\"]"
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "staking/4033/other/unstake",
+      "msg": {
+        "unstake": {
+          "asset": {
+            "info": {
+              "native": "uluna"
+            },
+            "amount": "1"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [
+            {
+              "id": 0,
+              "msg": {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+                    "amount": [
+                      {
+                        "denom": "uluna",
+                        "amount": "1"
+                      }
+                    ]
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            }
+          ],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/unstake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "recipient",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"99\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"99\",\"99\"]"
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "staking/4033/other/claim_reward",
+      "msg": {
+        "claim_reward": {
+          "asset": {
+            "native": "uluna"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "staking/4033/other/claim_rewards",
+      "msg": {
+        "claim_rewards": {
+          "assets": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "staking/4033/user/stake",
+      "msg": {
+        "stake": {}
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [
+        {
+          "denom": "uluna",
+          "amount": "1"
+        }
+      ],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/stake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"101\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"101\",\"101\"]"
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "staking/4033/user/unstake",
+      "msg": {
+        "unstake": {
+          "asset": {
+            "info": {
+              "native": "uluna"
+            },
+            "amount": "1"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [
+            {
+              "id": 0,
+              "msg": {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+                    "amount": [
+                      {
+                        "denom": "uluna",
+                        "amount": "1"
+                      }
+                    ]
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            }
+          ],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/unstake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "recipient",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"99\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"99\",\"99\"]"
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "staking/4033/user/claim_reward",
+      "msg": {
+        "claim_reward": {
+          "asset": {
+            "native": "uluna"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "staking/4033/user/claim_rewards",
+      "msg": {
+        "claim_rewards": {
+          "assets": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "staking/4033/listed-sender-other-recipient",
+      "msg": {
+        "unstake": {
+          "asset": {
+            "info": {
+              "native": "uluna"
+            },
+            "amount": "1"
+          },
+          "recipient": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp"
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [
+            {
+              "id": 0,
+              "msg": {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+                    "amount": [
+                      {
+                        "denom": "uluna",
+                        "amount": "1"
+                      }
+                    ]
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            }
+          ],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/unstake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "recipient",
+              "value": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"99\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"99\",\"99\"]"
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "staking/4037/empty/stake",
+      "msg": {
+        "stake": {}
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [
+        {
+          "denom": "uluna",
+          "amount": "1"
+        }
+      ],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/stake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"101\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"101\",\"101\"]"
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0JMQUNLTElTVA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4037/empty/unstake",
+      "msg": {
+        "unstake": {
+          "asset": {
+            "info": {
+              "native": "uluna"
+            },
+            "amount": "1"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [
+            {
+              "id": 0,
+              "msg": {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+                    "amount": [
+                      {
+                        "denom": "uluna",
+                        "amount": "1"
+                      }
+                    ]
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            }
+          ],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/unstake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "recipient",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"99\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"99\",\"99\"]"
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0JMQUNLTElTVA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4037/empty/claim_reward",
+      "msg": {
+        "claim_reward": {
+          "asset": {
+            "native": "uluna"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0JMQUNLTElTVA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4037/empty/claim_rewards",
+      "msg": {
+        "claim_rewards": {
+          "assets": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0JMQUNLTElTVA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4037/other/stake",
+      "msg": {
+        "stake": {}
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [
+        {
+          "denom": "uluna",
+          "amount": "1"
+        }
+      ],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/stake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"101\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"101\",\"101\"]"
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0JMQUNLTElTVA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4037/other/unstake",
+      "msg": {
+        "unstake": {
+          "asset": {
+            "info": {
+              "native": "uluna"
+            },
+            "amount": "1"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [
+            {
+              "id": 0,
+              "msg": {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+                    "amount": [
+                      {
+                        "denom": "uluna",
+                        "amount": "1"
+                      }
+                    ]
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            }
+          ],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/unstake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "recipient",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"99\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"99\",\"99\"]"
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0JMQUNLTElTVA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4037/other/claim_reward",
+      "msg": {
+        "claim_reward": {
+          "asset": {
+            "native": "uluna"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0JMQUNLTElTVA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4037/other/claim_rewards",
+      "msg": {
+        "claim_rewards": {
+          "assets": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0JMQUNLTElTVA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4037/user/stake",
+      "msg": {
+        "stake": {}
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [
+        {
+          "denom": "uluna",
+          "amount": "1"
+        }
+      ],
+      "result": {
+        "error": "Cannot Sub with 8734 and 19472"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0JMQUNLTElTVA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4037/user/unstake",
+      "msg": {
+        "unstake": {
+          "asset": {
+            "info": {
+              "native": "uluna"
+            },
+            "amount": "1"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Cannot Sub with 8734 and 19472"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0JMQUNLTElTVA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4037/user/claim_reward",
+      "msg": {
+        "claim_reward": {
+          "asset": {
+            "native": "uluna"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Cannot Sub with 8734 and 19472"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0JMQUNLTElTVA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4037/user/claim_rewards",
+      "msg": {
+        "claim_rewards": {
+          "assets": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Cannot Sub with 8734 and 19472"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0JMQUNLTElTVA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4037/listed-sender-other-recipient",
+      "msg": {
+        "unstake": {
+          "asset": {
+            "info": {
+              "native": "uluna"
+            },
+            "amount": "1"
+          },
+          "recipient": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp"
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Cannot Sub with 8734 and 19472"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0JMQUNLTElTVA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4038/empty/stake",
+      "msg": {
+        "stake": {}
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [
+        {
+          "denom": "uluna",
+          "amount": "1"
+        }
+      ],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/stake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"101\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"101\",\"101\"]"
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0ZJWA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4038/empty/unstake",
+      "msg": {
+        "unstake": {
+          "asset": {
+            "info": {
+              "native": "uluna"
+            },
+            "amount": "1"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [
+            {
+              "id": 0,
+              "msg": {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+                    "amount": [
+                      {
+                        "denom": "uluna",
+                        "amount": "1"
+                      }
+                    ]
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            }
+          ],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/unstake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "recipient",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"99\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"99\",\"99\"]"
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0ZJWA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4038/empty/claim_reward",
+      "msg": {
+        "claim_reward": {
+          "asset": {
+            "native": "uluna"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0ZJWA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4038/empty/claim_rewards",
+      "msg": {
+        "claim_rewards": {
+          "assets": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0ZJWA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4038/other/stake",
+      "msg": {
+        "stake": {}
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [
+        {
+          "denom": "uluna",
+          "amount": "1"
+        }
+      ],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/stake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"101\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"101\",\"101\"]"
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0ZJWA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4038/other/unstake",
+      "msg": {
+        "unstake": {
+          "asset": {
+            "info": {
+              "native": "uluna"
+            },
+            "amount": "1"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [
+            {
+              "id": 0,
+              "msg": {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+                    "amount": [
+                      {
+                        "denom": "uluna",
+                        "amount": "1"
+                      }
+                    ]
+                  }
+                }
+              },
+              "gas_limit": null,
+              "reply_on": "never"
+            }
+          ],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/unstake"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "recipient",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "asset",
+              "value": "native:uluna"
+            },
+            {
+              "key": "amount",
+              "value": "1"
+            },
+            {
+              "key": "share",
+              "value": "1"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":1794787200,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        },
+        {
+          "key": "0006736861726573002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"99\""
+        },
+        {
+          "key": "0005746f74616c00076e61746976653a756c756e61",
+          "value": "[\"99\",\"99\"]"
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0ZJWA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4038/other/claim_reward",
+      "msg": {
+        "claim_reward": {
+          "asset": {
+            "native": "uluna"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0ZJWA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4038/other/claim_rewards",
+      "msg": {
+        "claim_rewards": {
+          "assets": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/claim_rewards"
+            },
+            {
+              "key": "user",
+              "value": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            },
+            {
+              "key": "reward_amount",
+              "value": "0"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "0016757365725f61737365745f7265776172645f72617465002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "0011756e636c61696d65645f72657761726473002c74657272613175617370636e6833723565747233737a666d676e36656375756d3030646d336c37667374767a00076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0ZJWA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4038/user/stake",
+      "msg": {
+        "stake": {}
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [
+        {
+          "denom": "uluna",
+          "amount": "1"
+        }
+      ],
+      "result": {
+        "error": "Cannot Sub with 8734 and 19472"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0ZJWA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4038/user/unstake",
+      "msg": {
+        "unstake": {
+          "asset": {
+            "info": {
+              "native": "uluna"
+            },
+            "amount": "1"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Cannot Sub with 8734 and 19472"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0ZJWA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4038/user/claim_reward",
+      "msg": {
+        "claim_reward": {
+          "asset": {
+            "native": "uluna"
+          }
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Cannot Sub with 8734 and 19472"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0ZJWA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4038/user/claim_rewards",
+      "msg": {
+        "claim_rewards": {
+          "assets": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Cannot Sub with 8734 and 19472"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0ZJWA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/4038/listed-sender-other-recipient",
+      "msg": {
+        "unstake": {
+          "asset": {
+            "info": {
+              "native": "uluna"
+            },
+            "amount": "1"
+          },
+          "recipient": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp"
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Cannot Sub with 8734 and 19472"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9TVEFLSU5HX0ZJWA=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/reassigned-whitelist/board",
+      "msg": {
+        "whitelist_assets": [
+          {
+            "info": {
+              "native": "uluna"
+            }
+          }
+        ]
+      },
+      "sender": "terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg",
+      "funds": [],
+      "result": {
+        "error": "Unauthorized missing right: (ASSET_WHITELIST_CONTROLLER, terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg)"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAlhZGRyZXNzZXNBU1NFVF9XSElURUxJU1RfQ09OVFJPTExFUg=="
+            }
+          }
+        },
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RBU1NFVF9XSElURUxJU1RfQ09OVFJPTExFUg=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "staking/reassigned-whitelist/user",
+      "msg": {
+        "whitelist_assets": [
+          {
+            "info": {
+              "native": "uluna"
+            }
+          }
+        ]
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "asset/whitelist_assets"
+            },
+            {
+              "key": "assets",
+              "value": "native:uluna"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "000977686974656c69737400076e61746976653a756c756e61",
+          "value": "true"
+        },
+        {
+          "key": "001161737365745f7265776172645f7261746500076e61746976653a756c756e61",
+          "value": "\"0\""
+        },
+        {
+          "key": "000c61737365745f636f6e66696700076e61746976653a756c756e61",
+          "value": "{\"last_taken_s\":0,\"taken\":\"0\",\"harvested\":\"0\",\"yearly_take_rate\":\"0.1\",\"stake_config\":\"default\"}"
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAlhZGRyZXNzZXNBU1NFVF9XSElURUxJU1RfQ09OVFJPTExFUg=="
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "treasury/remove-vetos/owner",
+      "msg": {
+        "update_veto_config": {
+          "vetos": []
+        }
+      },
+      "sender": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+      "funds": [],
+      "result": {
+        "error": "Unauthorized"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "treasury/remove-oracle/owner",
+      "msg": {
+        "update_config": {
+          "remove_oracle": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "pdt/update_config"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "00076f7261636c657300076e61746976653a756c756e61",
+          "removed": true
+        }
+      ],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAlhZGRyZXNzZXNQRFRfQ09ORklHX09XTkVS"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "treasury/remove-vetos/board",
+      "msg": {
+        "update_veto_config": {
+          "vetos": []
+        }
+      },
+      "sender": "terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg",
+      "funds": [],
+      "result": {
+        "error": "Unauthorized"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "treasury/remove-oracle/board",
+      "msg": {
+        "update_config": {
+          "remove_oracle": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg",
+      "funds": [],
+      "result": {
+        "error": "Unauthorized missing right: (PDT_CONFIG_OWNER, terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg)"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAlhZGRyZXNzZXNQRFRfQ09ORklHX09XTkVS"
+            }
+          }
+        },
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RQRFRfQ09ORklHX09XTkVS"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "treasury/remove-vetos/admin",
+      "msg": {
+        "update_veto_config": {
+          "vetos": []
+        }
+      },
+      "sender": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+      "funds": [],
+      "result": {
+        "error": "Unauthorized"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "treasury/remove-oracle/admin",
+      "msg": {
+        "update_config": {
+          "remove_oracle": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+      "funds": [],
+      "result": {
+        "error": "Unauthorized missing right: (PDT_CONFIG_OWNER, terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew)"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAlhZGRyZXNzZXNQRFRfQ09ORklHX09XTkVS"
+            }
+          }
+        },
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RQRFRfQ09ORklHX09XTkVS"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "treasury/remove-vetos/gov",
+      "msg": {
+        "update_veto_config": {
+          "vetos": []
+        }
+      },
+      "sender": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+      "funds": [],
+      "result": {
+        "ok": {
+          "messages": [],
+          "attributes": [
+            {
+              "key": "action",
+              "value": "pdt/update_veto_config"
+            }
+          ],
+          "events": [],
+          "data": null
+        }
+      },
+      "writes": [
+        {
+          "key": "636f6e666967",
+          "value": "{\"global_config_addr\":\"terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa\",\"reward_denom\":\"uluna\",\"alliance_token_denom\":\"factory/terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5/vt\",\"veto_owner\":\"terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n\",\"vetos\":[],\"allowed_actions\":null}"
+        }
+      ],
+      "queries": []
+    },
+    {
+      "id": "treasury/remove-oracle/gov",
+      "msg": {
+        "update_config": {
+          "remove_oracle": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+      "funds": [],
+      "result": {
+        "error": "Unauthorized missing right: (PDT_CONFIG_OWNER, terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n)"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAlhZGRyZXNzZXNQRFRfQ09ORklHX09XTkVS"
+            }
+          }
+        },
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RQRFRfQ09ORklHX09XTkVS"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "treasury/remove-vetos/user",
+      "msg": {
+        "update_veto_config": {
+          "vetos": []
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Unauthorized"
+      },
+      "writes": [],
+      "queries": []
+    },
+    {
+      "id": "treasury/remove-oracle/user",
+      "msg": {
+        "update_config": {
+          "remove_oracle": [
+            {
+              "native": "uluna"
+            }
+          ]
+        }
+      },
+      "sender": "terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz",
+      "funds": [],
+      "result": {
+        "error": "Unauthorized missing right: (PDT_CONFIG_OWNER, terra1uaspcnh3r5etr3szfmgn6ecuum00dm3l7fstvz)"
+      },
+      "writes": [],
+      "queries": [
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAlhZGRyZXNzZXNQRFRfQ09ORklHX09XTkVS"
+            }
+          }
+        },
+        {
+          "wasm": {
+            "raw": {
+              "contract_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+              "key": "AAxhZGRyZXNzX2xpc3RQRFRfQ09ORklHX09XTkVS"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

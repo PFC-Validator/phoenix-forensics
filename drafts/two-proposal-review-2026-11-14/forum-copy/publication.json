@@ -1,0 +1,17 @@
+{
+  "url": "https://gist.github.com/PFC-developer/9d3cebae67b5718b3a74699e40d921d9",
+  "id": "9d3cebae67b5718b3a74699e40d921d9",
+  "visibility": "unlisted",
+  "revision": "f5c703162cb9b08a218dcec67aae6fe645d064dd",
+  "files": {
+    "01-removal-and-transition.md": "cfcf1048aec1a5c2ac1b6ff6e87348f70d44fde1ebf6ed04683c9652425fa2bf",
+    "02-governance-and-accountability.md": "5f498e49a8a58f7bc55dc873fdc92a1b19afcfbeb237a84385b3ecb7ce7d1741"
+  },
+  "verification": "Both files read back from GitHub and matched the local forum copies byte for byte. Approval wording replaces the temporary two-approval permission; related Proposal 2 references updated. Existing spending, handover and accountability safeguards retained. Comment read back and verified. This was a drafting consistency check, not a new independent legal review.",
+  "revision_comment": {
+    "id": 6476106,
+    "url": "https://gist.github.com/PFC-developer/9d3cebae67b5718b3a74699e40d921d9#gistcomment-6476106",
+    "body": "Updated Proposal 1 to remove the temporary 2-of-3 approval permission. The replacement wording is:\n\n> All directors must approve until a fourth director is appointed, after which three approvals are required.\n\nRemoved the conflicting two-approval provisions, including the two-approval wording for caretaker acts, and updated the related references in Proposal 2. Caretaker acts now require all directors to approve while three remain.\n\nThe removal decision, election process, handover requirements, conflict controls, reporting and accountability provisions remain. The existing 60-day limit on discretionary interim business is retained as a spending safeguard; it does not change the approval requirement.",
+    "created_at": "2026-11-16T14:26:03Z"
+  }
+}

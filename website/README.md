@@ -17,7 +17,9 @@ Open http://127.0.0.1:5173/. Deploy **only `dist/`** with any static website hos
 
 The current vote snapshot is `refresh_20261030`. The build updates published checksums and artifact hashes in existing provenance sidecars while preserving their upstream descriptions. Incomplete refresh directories without a scenario are retained locally and excluded from the build.
 
-The homepage and governance page summarize the two discussion proposals as revised on 16 November 2026. They link to the exact published revision and the latest discussion texts. This editorial update preserves the dated chain evidence; it does not refresh ballot or contract state. The current transition summary requires three approvals throughout, including all three directors while only three remain.
+The homepage presents the proposal 4858 reward scenario. Its PDF includes all 100 active validators at the snapshot block. The previous overview is available at /briefing/.
+
+The previous overview and governance page explain submitted proposals 4856 and 4857, with separate Station voting links, exact full-text links and closing times. Proposal text and status are captured in `source-records/governance-20261117/`; earlier ballot and contract evidence retain their original dates. The current transition summary requires three approvals throughout, including all three directors while only three remain.
 
 ## Update the live site
 
@@ -50,3 +52,13 @@ Fonts and Diagram Design license notices are retained with the assets. Before pu
 ## Contract control review — 16 November 2026
 
 `/control/` compares 27 named contracts with approved grants and handover terms. New research is retained under `data/website/eris-control-20261116/`; the curated public subset is `source-records/control-20261116/`. Full forum threads and identifying metadata are excluded. Latest-state queries are sequential and do not establish an exhaustive asset inventory, private key custody, legal title, or abusive intent.
+
+### Creda fund-flow report
+
+`source-records/creda-20261117/` holds curated query captures, transaction-linked projections, evidence labels and a checksummed manifest. `build.py` generates `/creda/` and the two standalone diagram exports; raw archive history is not published. `make_creda_pdf.py` renders the report with ReportLab and copies the result into `dist/downloads/creda-fund-flows.pdf`. The ordinary site build remains standard-library-only and retains that verified PDF. Reconcile direct deposits separately from internal claim transfers and collected fees separately from borrowing before revising these figures. Preserve all dated scopes and unknown-address labels.
+
+The standalone Creda review is currently withdrawn from publication. `PUBLISH_CREDA = False` in `publication_settings.py` removes its page, public links, PDF and standalone diagram exports on rebuild. Source records and evidence remain available; local PDF generation does not publish a copy while this switch is off.
+
+## ROAR governance review
+
+`/roar/` traces a Creda-funded ROAR purchase into Lion DAO voting power and compares the recorded A37 tally with the tally after removing the purchased ROAR. The article links to primary receipts and publishes the seven proposal results, the final ballots, historical wallet activity and evidence of delegated Liquidity Alliance operations from `source-records/roar-20261130/`. The build uses these bounded records offline. The full archive captures and reproduction scripts are in the audit investigation.

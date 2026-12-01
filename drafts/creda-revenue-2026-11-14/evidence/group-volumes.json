@@ -1,0 +1,68 @@
+{
+  "Other wallets: affiliation unverified": {
+    "volume_usd": {
+      "SUPPLY": 284395.22966100776,
+      "WITHDRAW": 303211.3708922194,
+      "BORROW": 90633.75317833542,
+      "REPAY": 89411.53609419175
+    },
+    "active_addresses_by_type": {
+      "SUPPLY": 33,
+      "WITHDRAW": 33,
+      "BORROW": 22,
+      "REPAY": 20
+    }
+  },
+  "PD-related wallets": {
+    "volume_usd": {
+      "REPAY": 7372.5400382620865,
+      "WITHDRAW": 17745.93516237128,
+      "BORROW": 305.737205
+    },
+    "active_addresses_by_type": {
+      "REPAY": 4,
+      "WITHDRAW": 3,
+      "BORROW": 1
+    }
+  },
+  "ERIS-administered contracts": {
+    "volume_usd": {
+      "WITHDRAW": 129271.28671522476,
+      "SUPPLY": 96438.87384844368
+    },
+    "active_addresses_by_type": {
+      "WITHDRAW": 3,
+      "SUPPLY": 3
+    }
+  },
+  "PD Board contract": {
+    "volume_usd": {
+      "SUPPLY": 547.5710686196503
+    },
+    "active_addresses_by_type": {
+      "SUPPLY": 1
+    }
+  },
+  "Other DAO contract": {
+    "volume_usd": {
+      "SUPPLY": 33359.88298876976,
+      "WITHDRAW": 33414.53905116208
+    },
+    "active_addresses_by_type": {
+      "SUPPLY": 1,
+      "WITHDRAW": 1
+    }
+  },
+  "ERIS reserve-controller wallet": {
+    "volume_usd": {
+      "SUPPLY": 12771.888704904,
+      "WITHDRAW": 17742.648,
+      "BORROW": 663.1866
+    },
+    "active_addresses_by_type": {
+      "SUPPLY": 1,
+      "WITHDRAW": 1,
+      "BORROW": 1
+    }
+  }
+}

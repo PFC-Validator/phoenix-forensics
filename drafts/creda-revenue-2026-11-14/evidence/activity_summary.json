@@ -1,0 +1,1260 @@
+{
+  "source": "https://api.creda.finance/api/graphql",
+  "cutoff": "2026-11-14T16:00:57.490Z",
+  "first_event": "2025-11-01T07:37:33.042Z",
+  "indexed_events": 22993,
+  "distinct_chain_transactions": 14976,
+  "distinct_portfolios": 202,
+  "all": {
+    "BORROW": {
+      "events": 2188,
+      "distinct_chain_transactions": 2188,
+      "gross_usd": 1324517.513912976,
+      "events_at_least_1_usd": 2088,
+      "events_at_least_100_usd": 1128,
+      "distinct_portfolios": 119,
+      "distinct_senders": 119,
+      "median_usd": 112.55394936203766,
+      "null_valuations": 0
+    },
+    "CHANGE_COLLATERAL": {
+      "events": 3803,
+      "distinct_chain_transactions": 3803,
+      "gross_usd": 0.090966,
+      "events_at_least_1_usd": 0,
+      "events_at_least_100_usd": 0,
+      "distinct_portfolios": 123,
+      "distinct_senders": 123,
+      "median_usd": 0.0,
+      "null_valuations": 3802
+    },
+    "CHANGE_EMODE": {
+      "events": 91,
+      "distinct_chain_transactions": 91,
+      "gross_usd": 0.0,
+      "events_at_least_1_usd": 0,
+      "events_at_least_100_usd": 0,
+      "distinct_portfolios": 36,
+      "distinct_senders": 36,
+      "median_usd": 0.0,
+      "null_valuations": 91
+    },
+    "LIQUIDATE": {
+      "events": 63,
+      "distinct_chain_transactions": 63,
+      "gross_usd": 0.0,
+      "events_at_least_1_usd": 0,
+      "events_at_least_100_usd": 0,
+      "distinct_portfolios": 17,
+      "distinct_senders": 3,
+      "median_usd": 0.0,
+      "null_valuations": 63
+    },
+    "REPAY": {
+      "events": 2555,
+      "distinct_chain_transactions": 2555,
+      "gross_usd": 1118407.7753243588,
+      "events_at_least_1_usd": 2175,
+      "events_at_least_100_usd": 878,
+      "distinct_portfolios": 105,
+      "distinct_senders": 106,
+      "median_usd": 26.504426504396,
+      "null_valuations": 0
+    },
+    "SUPPLY": {
+      "events": 8820,
+      "distinct_chain_transactions": 7546,
+      "gross_usd": 4902339.98288684,
+      "events_at_least_1_usd": 7468,
+      "events_at_least_100_usd": 1901,
+      "distinct_portfolios": 202,
+      "distinct_senders": 199,
+      "median_usd": 8.609902320722064,
+      "null_valuations": 0
+    },
+    "WITHDRAW": {
+      "events": 5473,
+      "distinct_chain_transactions": 5203,
+      "gross_usd": 4306106.053231551,
+      "events_at_least_1_usd": 4976,
+      "events_at_least_100_usd": 1699,
+      "distinct_portfolios": 159,
+      "distinct_senders": 157,
+      "median_usd": 10.34674628126993,
+      "null_valuations": 0
+    }
+  },
+  "since_invite_launch": {
+    "BORROW": {
+      "events": 2165,
+      "distinct_chain_transactions": 2165,
+      "gross_usd": 1318874.6511481032,
+      "events_at_least_1_usd": 2074,
+      "events_at_least_100_usd": 1122,
+      "distinct_portfolios": 116,
+      "distinct_senders": 116,
+      "median_usd": 113.78825,
+      "null_valuations": 0
+    },
+    "CHANGE_COLLATERAL": {
+      "events": 3797,
+      "distinct_chain_transactions": 3797,
+      "gross_usd": 0.0,
+      "events_at_least_1_usd": 0,
+      "events_at_least_100_usd": 0,
+      "distinct_portfolios": 123,
+      "distinct_senders": 123,
+      "median_usd": 0.0,
+      "null_valuations": 3797
+    },
+    "CHANGE_EMODE": {
+      "events": 86,
+      "distinct_chain_transactions": 86,
+      "gross_usd": 0.0,
+      "events_at_least_1_usd": 0,
+      "events_at_least_100_usd": 0,
+      "distinct_portfolios": 36,
+      "distinct_senders": 36,
+      "median_usd": 0.0,
+      "null_valuations": 86
+    },
+    "LIQUIDATE": {
+      "events": 61,
+      "distinct_chain_transactions": 61,
+      "gross_usd": 0.0,
+      "events_at_least_1_usd": 0,
+      "events_at_least_100_usd": 0,
+      "distinct_portfolios": 16,
+      "distinct_senders": 2,
+      "median_usd": 0.0,
+      "null_valuations": 61
+    },
+    "REPAY": {
+      "events": 2540,
+      "distinct_chain_transactions": 2540,
+      "gross_usd": 1118338.7130722625,
+      "events_at_least_1_usd": 2170,
+      "events_at_least_100_usd": 878,
+      "distinct_portfolios": 105,
+      "distinct_senders": 106,
+      "median_usd": 27.074466429753066,
+      "null_valuations": 0
+    },
+    "SUPPLY": {
+      "events": 8774,
+      "distinct_chain_transactions": 7500,
+      "gross_usd": 4863855.240423867,
+      "events_at_least_1_usd": 7443,
+      "events_at_least_100_usd": 1895,
+      "distinct_portfolios": 197,
+      "distinct_senders": 195,
+      "median_usd": 8.618124404548308,
+      "null_valuations": 0
+    },
+    "WITHDRAW": {
+      "events": 5452,
+      "distinct_chain_transactions": 5182,
+      "gross_usd": 4306059.193759624,
+      "events_at_least_1_usd": 4971,
+      "events_at_least_100_usd": 1699,
+      "distinct_portfolios": 158,
+      "distinct_senders": 156,
+      "median_usd": 10.37882802239647,
+      "null_valuations": 0
+    }
+  },
+  "last_30_days": {
+    "BORROW": {
+      "events": 156,
+      "distinct_chain_transactions": 156,
+      "gross_usd": 91602.67698333542,
+      "events_at_least_1_usd": 149,
+      "events_at_least_100_usd": 96,
+      "distinct_portfolios": 24,
+      "distinct_senders": 24,
+      "median_usd": 207.4291056402771,
+      "null_valuations": 0
+    },
+    "CHANGE_COLLATERAL": {
+      "events": 514,
+      "distinct_chain_transactions": 514,
+      "gross_usd": 0.0,
+      "events_at_least_1_usd": 0,
+      "events_at_least_100_usd": 0,
+      "distinct_portfolios": 33,
+      "distinct_senders": 33,
+      "median_usd": 0.0,
+      "null_valuations": 514
+    },
+    "CHANGE_EMODE": {
+      "events": 4,
+      "distinct_chain_transactions": 4,
+      "gross_usd": 0.0,
+      "events_at_least_1_usd": 0,
+      "events_at_least_100_usd": 0,
+      "distinct_portfolios": 3,
+      "distinct_senders": 3,
+      "median_usd": 0.0,
+      "null_valuations": 4
+    },
+    "LIQUIDATE": {
+      "events": 11,
+      "distinct_chain_transactions": 11,
+      "gross_usd": 0.0,
+      "events_at_least_1_usd": 0,
+      "events_at_least_100_usd": 0,
+      "distinct_portfolios": 3,
+      "distinct_senders": 1,
+      "median_usd": 0.0,
+      "null_valuations": 11
+    },
+    "REPAY": {
+      "events": 163,
+      "distinct_chain_transactions": 163,
+      "gross_usd": 96784.07613245389,
+      "events_at_least_1_usd": 155,
+      "events_at_least_100_usd": 94,
+      "distinct_portfolios": 24,
+      "distinct_senders": 24,
+      "median_usd": 199.5569072499509,
+      "null_valuations": 0
+    },
+    "SUPPLY": {
+      "events": 1090,
+      "distinct_chain_transactions": 769,
+      "gross_usd": 427513.4462717449,
+      "events_at_least_1_usd": 967,
+      "events_at_least_100_usd": 222,
+      "distinct_portfolios": 39,
+      "distinct_senders": 36,
+      "median_usd": 3.7345220765110527,
+      "null_valuations": 0
+    },
+    "WITHDRAW": {
+      "events": 808,
+      "distinct_chain_transactions": 674,
+      "gross_usd": 501385.7798209775,
+      "events_at_least_1_usd": 761,
+      "events_at_least_100_usd": 230,
+      "distinct_portfolios": 41,
+      "distinct_senders": 39,
+      "median_usd": 3.901648682762473,
+      "null_valuations": 0
+    }
+  },
+  "monthly": {
+    "2025-11": {
+      "BORROW": {
+        "events": 16,
+        "distinct_chain_transactions": 16,
+        "gross_usd": 31.087764872962,
+        "events_at_least_1_usd": 7,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 6,
+        "distinct_senders": 6,
+        "median_usd": 0.999736,
+        "null_valuations": 0
+      },
+      "CHANGE_COLLATERAL": {
+        "events": 5,
+        "distinct_chain_transactions": 5,
+        "gross_usd": 0.090966,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 1,
+        "distinct_senders": 1,
+        "median_usd": 0.0,
+        "null_valuations": 4
+      },
+      "CHANGE_EMODE": {
+        "events": 5,
+        "distinct_chain_transactions": 5,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 1,
+        "distinct_senders": 1,
+        "median_usd": 0.0,
+        "null_valuations": 5
+      },
+      "LIQUIDATE": {
+        "events": 2,
+        "distinct_chain_transactions": 2,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 1,
+        "distinct_senders": 2,
+        "median_usd": 0.0,
+        "null_valuations": 2
+      },
+      "REPAY": {
+        "events": 14,
+        "distinct_chain_transactions": 14,
+        "gross_usd": 14.001820854056,
+        "events_at_least_1_usd": 4,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 3,
+        "distinct_senders": 3,
+        "median_usd": 0.283404,
+        "null_valuations": 0
+      },
+      "SUPPLY": {
+        "events": 28,
+        "distinct_chain_transactions": 28,
+        "gross_usd": 128.31474028947474,
+        "events_at_least_1_usd": 13,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 8,
+        "distinct_senders": 8,
+        "median_usd": 0.563306,
+        "null_valuations": 0
+      },
+      "WITHDRAW": {
+        "events": 12,
+        "distinct_chain_transactions": 12,
+        "gross_usd": 39.275247485714,
+        "events_at_least_1_usd": 4,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 4,
+        "distinct_senders": 4,
+        "median_usd": 0.28340428340400003,
+        "null_valuations": 0
+      }
+    },
+    "2025-12": {
+      "BORROW": {
+        "events": 294,
+        "distinct_chain_transactions": 294,
+        "gross_usd": 138173.68826937999,
+        "events_at_least_1_usd": 263,
+        "events_at_least_100_usd": 129,
+        "distinct_portfolios": 40,
+        "distinct_senders": 40,
+        "median_usd": 64.617965,
+        "null_valuations": 0
+      },
+      "CHANGE_COLLATERAL": {
+        "events": 22,
+        "distinct_chain_transactions": 22,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 11,
+        "distinct_senders": 11,
+        "median_usd": 0.0,
+        "null_valuations": 22
+      },
+      "CHANGE_EMODE": {
+        "events": 20,
+        "distinct_chain_transactions": 20,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 8,
+        "distinct_senders": 8,
+        "median_usd": 0.0,
+        "null_valuations": 20
+      },
+      "REPAY": {
+        "events": 165,
+        "distinct_chain_transactions": 165,
+        "gross_usd": 54297.00798949846,
+        "events_at_least_1_usd": 136,
+        "events_at_least_100_usd": 67,
+        "distinct_portfolios": 32,
+        "distinct_senders": 32,
+        "median_usd": 49.9906,
+        "null_valuations": 0
+      },
+      "SUPPLY": {
+        "events": 502,
+        "distinct_chain_transactions": 502,
+        "gross_usd": 443006.9806698122,
+        "events_at_least_1_usd": 425,
+        "events_at_least_100_usd": 189,
+        "distinct_portfolios": 86,
+        "distinct_senders": 88,
+        "median_usd": 43.493986752271994,
+        "null_valuations": 0
+      },
+      "WITHDRAW": {
+        "events": 175,
+        "distinct_chain_transactions": 175,
+        "gross_usd": 138095.40069073587,
+        "events_at_least_1_usd": 152,
+        "events_at_least_100_usd": 96,
+        "distinct_portfolios": 43,
+        "distinct_senders": 43,
+        "median_usd": 118.009235360277,
+        "null_valuations": 0
+      }
+    },
+    "2026-01": {
+      "BORROW": {
+        "events": 233,
+        "distinct_chain_transactions": 233,
+        "gross_usd": 164999.00588358942,
+        "events_at_least_1_usd": 224,
+        "events_at_least_100_usd": 147,
+        "distinct_portfolios": 36,
+        "distinct_senders": 36,
+        "median_usd": 208.2922734,
+        "null_valuations": 0
+      },
+      "CHANGE_COLLATERAL": {
+        "events": 13,
+        "distinct_chain_transactions": 13,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 9,
+        "distinct_senders": 9,
+        "median_usd": 0.0,
+        "null_valuations": 13
+      },
+      "CHANGE_EMODE": {
+        "events": 19,
+        "distinct_chain_transactions": 19,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 12,
+        "distinct_senders": 12,
+        "median_usd": 0.0,
+        "null_valuations": 19
+      },
+      "LIQUIDATE": {
+        "events": 10,
+        "distinct_chain_transactions": 10,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 2,
+        "distinct_senders": 2,
+        "median_usd": 0.0,
+        "null_valuations": 10
+      },
+      "REPAY": {
+        "events": 218,
+        "distinct_chain_transactions": 218,
+        "gross_usd": 112512.70468826259,
+        "events_at_least_1_usd": 195,
+        "events_at_least_100_usd": 85,
+        "distinct_portfolios": 29,
+        "distinct_senders": 29,
+        "median_usd": 46.955547711514,
+        "null_valuations": 0
+      },
+      "SUPPLY": {
+        "events": 591,
+        "distinct_chain_transactions": 591,
+        "gross_usd": 365218.8122777171,
+        "events_at_least_1_usd": 512,
+        "events_at_least_100_usd": 194,
+        "distinct_portfolios": 64,
+        "distinct_senders": 65,
+        "median_usd": 46.775499641629,
+        "null_valuations": 0
+      },
+      "WITHDRAW": {
+        "events": 414,
+        "distinct_chain_transactions": 408,
+        "gross_usd": 183756.0663588041,
+        "events_at_least_1_usd": 378,
+        "events_at_least_100_usd": 132,
+        "distinct_portfolios": 35,
+        "distinct_senders": 35,
+        "median_usd": 62.947836128675,
+        "null_valuations": 0
+      }
+    },
+    "2026-02": {
+      "BORROW": {
+        "events": 191,
+        "distinct_chain_transactions": 191,
+        "gross_usd": 115405.84428632652,
+        "events_at_least_1_usd": 185,
+        "events_at_least_100_usd": 125,
+        "distinct_portfolios": 35,
+        "distinct_senders": 35,
+        "median_usd": 282.1025,
+        "null_valuations": 0
+      },
+      "CHANGE_COLLATERAL": {
+        "events": 12,
+        "distinct_chain_transactions": 12,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 8,
+        "distinct_senders": 8,
+        "median_usd": 0.0,
+        "null_valuations": 12
+      },
+      "CHANGE_EMODE": {
+        "events": 1,
+        "distinct_chain_transactions": 1,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 1,
+        "distinct_senders": 1,
+        "median_usd": 0.0,
+        "null_valuations": 1
+      },
+      "LIQUIDATE": {
+        "events": 7,
+        "distinct_chain_transactions": 7,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 3,
+        "distinct_senders": 1,
+        "median_usd": 0.0,
+        "null_valuations": 7
+      },
+      "REPAY": {
+        "events": 193,
+        "distinct_chain_transactions": 193,
+        "gross_usd": 89894.14015074159,
+        "events_at_least_1_usd": 166,
+        "events_at_least_100_usd": 90,
+        "distinct_portfolios": 29,
+        "distinct_senders": 29,
+        "median_usd": 61.684541141132,
+        "null_valuations": 0
+      },
+      "SUPPLY": {
+        "events": 322,
+        "distinct_chain_transactions": 322,
+        "gross_usd": 223321.79396592116,
+        "events_at_least_1_usd": 270,
+        "events_at_least_100_usd": 120,
+        "distinct_portfolios": 59,
+        "distinct_senders": 59,
+        "median_usd": 25.590612598646,
+        "null_valuations": 0
+      },
+      "WITHDRAW": {
+        "events": 189,
+        "distinct_chain_transactions": 176,
+        "gross_usd": 167032.15839887364,
+        "events_at_least_1_usd": 174,
+        "events_at_least_100_usd": 93,
+        "distinct_portfolios": 41,
+        "distinct_senders": 41,
+        "median_usd": 87.8541059426414,
+        "null_valuations": 0
+      }
+    },
+    "2026-03": {
+      "BORROW": {
+        "events": 124,
+        "distinct_chain_transactions": 124,
+        "gross_usd": 52952.29508067135,
+        "events_at_least_1_usd": 123,
+        "events_at_least_100_usd": 58,
+        "distinct_portfolios": 30,
+        "distinct_senders": 30,
+        "median_usd": 99.99010000000001,
+        "null_valuations": 0
+      },
+      "CHANGE_COLLATERAL": {
+        "events": 8,
+        "distinct_chain_transactions": 8,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 6,
+        "distinct_senders": 6,
+        "median_usd": 0.0,
+        "null_valuations": 8
+      },
+      "CHANGE_EMODE": {
+        "events": 3,
+        "distinct_chain_transactions": 3,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 3,
+        "distinct_senders": 3,
+        "median_usd": 0.0,
+        "null_valuations": 3
+      },
+      "REPAY": {
+        "events": 117,
+        "distinct_chain_transactions": 117,
+        "gross_usd": 33762.29566160513,
+        "events_at_least_1_usd": 110,
+        "events_at_least_100_usd": 41,
+        "distinct_portfolios": 20,
+        "distinct_senders": 20,
+        "median_usd": 30.39831906859615,
+        "null_valuations": 0
+      },
+      "SUPPLY": {
+        "events": 332,
+        "distinct_chain_transactions": 332,
+        "gross_usd": 160500.14841516086,
+        "events_at_least_1_usd": 251,
+        "events_at_least_100_usd": 97,
+        "distinct_portfolios": 51,
+        "distinct_senders": 51,
+        "median_usd": 9.848953903734063,
+        "null_valuations": 0
+      },
+      "WITHDRAW": {
+        "events": 145,
+        "distinct_chain_transactions": 145,
+        "gross_usd": 90131.8929559261,
+        "events_at_least_1_usd": 122,
+        "events_at_least_100_usd": 59,
+        "distinct_portfolios": 37,
+        "distinct_senders": 37,
+        "median_usd": 42.9596683,
+        "null_valuations": 0
+      }
+    },
+    "2026-04": {
+      "BORROW": {
+        "events": 338,
+        "distinct_chain_transactions": 338,
+        "gross_usd": 208803.29254496645,
+        "events_at_least_1_usd": 330,
+        "events_at_least_100_usd": 124,
+        "distinct_portfolios": 32,
+        "distinct_senders": 32,
+        "median_usd": 37.76662885727094,
+        "null_valuations": 0
+      },
+      "CHANGE_COLLATERAL": {
+        "events": 143,
+        "distinct_chain_transactions": 143,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 31,
+        "distinct_senders": 30,
+        "median_usd": 0.0,
+        "null_valuations": 143
+      },
+      "CHANGE_EMODE": {
+        "events": 9,
+        "distinct_chain_transactions": 9,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 5,
+        "distinct_senders": 5,
+        "median_usd": 0.0,
+        "null_valuations": 9
+      },
+      "LIQUIDATE": {
+        "events": 3,
+        "distinct_chain_transactions": 3,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 3,
+        "distinct_senders": 2,
+        "median_usd": 0.0,
+        "null_valuations": 3
+      },
+      "REPAY": {
+        "events": 384,
+        "distinct_chain_transactions": 384,
+        "gross_usd": 140814.95859254288,
+        "events_at_least_1_usd": 318,
+        "events_at_least_100_usd": 102,
+        "distinct_portfolios": 33,
+        "distinct_senders": 34,
+        "median_usd": 20.868883484374997,
+        "null_valuations": 0
+      },
+      "SUPPLY": {
+        "events": 735,
+        "distinct_chain_transactions": 644,
+        "gross_usd": 1107612.6510347212,
+        "events_at_least_1_usd": 663,
+        "events_at_least_100_usd": 207,
+        "distinct_portfolios": 58,
+        "distinct_senders": 56,
+        "median_usd": 19.25025849507311,
+        "null_valuations": 0
+      },
+      "WITHDRAW": {
+        "events": 437,
+        "distinct_chain_transactions": 406,
+        "gross_usd": 732849.0152757305,
+        "events_at_least_1_usd": 409,
+        "events_at_least_100_usd": 162,
+        "distinct_portfolios": 54,
+        "distinct_senders": 52,
+        "median_usd": 34.84521248,
+        "null_valuations": 0
+      }
+    },
+    "2026-05": {
+      "BORROW": {
+        "events": 149,
+        "distinct_chain_transactions": 149,
+        "gross_usd": 71228.27246542044,
+        "events_at_least_1_usd": 146,
+        "events_at_least_100_usd": 89,
+        "distinct_portfolios": 35,
+        "distinct_senders": 35,
+        "median_usd": 141.948,
+        "null_valuations": 0
+      },
+      "CHANGE_COLLATERAL": {
+        "events": 607,
+        "distinct_chain_transactions": 607,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 47,
+        "distinct_senders": 46,
+        "median_usd": 0.0,
+        "null_valuations": 607
+      },
+      "CHANGE_EMODE": {
+        "events": 13,
+        "distinct_chain_transactions": 13,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 6,
+        "distinct_senders": 6,
+        "median_usd": 0.0,
+        "null_valuations": 13
+      },
+      "LIQUIDATE": {
+        "events": 6,
+        "distinct_chain_transactions": 6,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 3,
+        "distinct_senders": 1,
+        "median_usd": 0.0,
+        "null_valuations": 6
+      },
+      "REPAY": {
+        "events": 264,
+        "distinct_chain_transactions": 264,
+        "gross_usd": 84720.41164755887,
+        "events_at_least_1_usd": 214,
+        "events_at_least_100_usd": 57,
+        "distinct_portfolios": 24,
+        "distinct_senders": 25,
+        "median_usd": 8.925682937531537,
+        "null_valuations": 0
+      },
+      "SUPPLY": {
+        "events": 997,
+        "distinct_chain_transactions": 842,
+        "gross_usd": 421461.6062677295,
+        "events_at_least_1_usd": 693,
+        "events_at_least_100_usd": 132,
+        "distinct_portfolios": 56,
+        "distinct_senders": 52,
+        "median_usd": 9.166991090458321,
+        "null_valuations": 0
+      },
+      "WITHDRAW": {
+        "events": 561,
+        "distinct_chain_transactions": 542,
+        "gross_usd": 619661.8515810882,
+        "events_at_least_1_usd": 422,
+        "events_at_least_100_usd": 128,
+        "distinct_portfolios": 40,
+        "distinct_senders": 42,
+        "median_usd": 9.413271085547148,
+        "null_valuations": 0
+      }
+    },
+    "2026-06": {
+      "BORROW": {
+        "events": 161,
+        "distinct_chain_transactions": 161,
+        "gross_usd": 70784.40516049309,
+        "events_at_least_1_usd": 160,
+        "events_at_least_100_usd": 81,
+        "distinct_portfolios": 25,
+        "distinct_senders": 25,
+        "median_usd": 100.977477,
+        "null_valuations": 0
+      },
+      "CHANGE_COLLATERAL": {
+        "events": 624,
+        "distinct_chain_transactions": 624,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 50,
+        "distinct_senders": 49,
+        "median_usd": 0.0,
+        "null_valuations": 624
+      },
+      "CHANGE_EMODE": {
+        "events": 3,
+        "distinct_chain_transactions": 3,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 1,
+        "distinct_senders": 1,
+        "median_usd": 0.0,
+        "null_valuations": 3
+      },
+      "LIQUIDATE": {
+        "events": 14,
+        "distinct_chain_transactions": 14,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 6,
+        "distinct_senders": 1,
+        "median_usd": 0.0,
+        "null_valuations": 14
+      },
+      "REPAY": {
+        "events": 273,
+        "distinct_chain_transactions": 273,
+        "gross_usd": 63515.931344956065,
+        "events_at_least_1_usd": 249,
+        "events_at_least_100_usd": 68,
+        "distinct_portfolios": 23,
+        "distinct_senders": 23,
+        "median_usd": 15.30241070970456,
+        "null_valuations": 0
+      },
+      "SUPPLY": {
+        "events": 1009,
+        "distinct_chain_transactions": 859,
+        "gross_usd": 378597.5152461918,
+        "events_at_least_1_usd": 745,
+        "events_at_least_100_usd": 208,
+        "distinct_portfolios": 54,
+        "distinct_senders": 51,
+        "median_usd": 6.77032472524811,
+        "null_valuations": 0
+      },
+      "WITHDRAW": {
+        "events": 575,
+        "distinct_chain_transactions": 551,
+        "gross_usd": 365490.8014193018,
+        "events_at_least_1_usd": 459,
+        "events_at_least_100_usd": 176,
+        "distinct_portfolios": 43,
+        "distinct_senders": 42,
+        "median_usd": 9.246763397175044,
+        "null_valuations": 0
+      }
+    },
+    "2026-07": {
+      "BORROW": {
+        "events": 123,
+        "distinct_chain_transactions": 123,
+        "gross_usd": 77375.68856177175,
+        "events_at_least_1_usd": 106,
+        "events_at_least_100_usd": 41,
+        "distinct_portfolios": 30,
+        "distinct_senders": 30,
+        "median_usd": 39.04311573504,
+        "null_valuations": 0
+      },
+      "CHANGE_COLLATERAL": {
+        "events": 639,
+        "distinct_chain_transactions": 639,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 50,
+        "distinct_senders": 49,
+        "median_usd": 0.0,
+        "null_valuations": 639
+      },
+      "CHANGE_EMODE": {
+        "events": 1,
+        "distinct_chain_transactions": 1,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 1,
+        "distinct_senders": 1,
+        "median_usd": 0.0,
+        "null_valuations": 1
+      },
+      "LIQUIDATE": {
+        "events": 6,
+        "distinct_chain_transactions": 6,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 4,
+        "distinct_senders": 1,
+        "median_usd": 0.0,
+        "null_valuations": 6
+      },
+      "REPAY": {
+        "events": 151,
+        "distinct_chain_transactions": 151,
+        "gross_usd": 57940.09350421751,
+        "events_at_least_1_usd": 134,
+        "events_at_least_100_usd": 40,
+        "distinct_portfolios": 24,
+        "distinct_senders": 25,
+        "median_usd": 13.00974638182135,
+        "null_valuations": 0
+      },
+      "SUPPLY": {
+        "events": 1017,
+        "distinct_chain_transactions": 861,
+        "gross_usd": 376323.0476811769,
+        "events_at_least_1_usd": 875,
+        "events_at_least_100_usd": 144,
+        "distinct_portfolios": 53,
+        "distinct_senders": 50,
+        "median_usd": 7.648004220099455,
+        "null_valuations": 0
+      },
+      "WITHDRAW": {
+        "events": 552,
+        "distinct_chain_transactions": 533,
+        "gross_usd": 310230.34448999545,
+        "events_at_least_1_usd": 535,
+        "events_at_least_100_usd": 132,
+        "distinct_portfolios": 40,
+        "distinct_senders": 38,
+        "median_usd": 8.163887013080647,
+        "null_valuations": 0
+      }
+    },
+    "2026-08": {
+      "BORROW": {
+        "events": 154,
+        "distinct_chain_transactions": 154,
+        "gross_usd": 79607.86953190921,
+        "events_at_least_1_usd": 151,
+        "events_at_least_100_usd": 78,
+        "distinct_portfolios": 27,
+        "distinct_senders": 27,
+        "median_usd": 100.0234005,
+        "null_valuations": 0
+      },
+      "CHANGE_COLLATERAL": {
+        "events": 508,
+        "distinct_chain_transactions": 508,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 51,
+        "distinct_senders": 51,
+        "median_usd": 0.0,
+        "null_valuations": 508
+      },
+      "CHANGE_EMODE": {
+        "events": 5,
+        "distinct_chain_transactions": 5,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 4,
+        "distinct_senders": 4,
+        "median_usd": 0.0,
+        "null_valuations": 5
+      },
+      "LIQUIDATE": {
+        "events": 1,
+        "distinct_chain_transactions": 1,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 1,
+        "distinct_senders": 1,
+        "median_usd": 0.0,
+        "null_valuations": 1
+      },
+      "REPAY": {
+        "events": 285,
+        "distinct_chain_transactions": 285,
+        "gross_usd": 145068.56773133262,
+        "events_at_least_1_usd": 208,
+        "events_at_least_100_usd": 99,
+        "distinct_portfolios": 39,
+        "distinct_senders": 40,
+        "median_usd": 21.7545222617285,
+        "null_valuations": 0
+      },
+      "SUPPLY": {
+        "events": 898,
+        "distinct_chain_transactions": 740,
+        "gross_usd": 184601.2536945877,
+        "events_at_least_1_usd": 822,
+        "events_at_least_100_usd": 125,
+        "distinct_portfolios": 59,
+        "distinct_senders": 56,
+        "median_usd": 8.807505054480348,
+        "null_valuations": 0
+      },
+      "WITHDRAW": {
+        "events": 613,
+        "distinct_chain_transactions": 600,
+        "gross_usd": 268430.3389564219,
+        "events_at_least_1_usd": 602,
+        "events_at_least_100_usd": 166,
+        "distinct_portfolios": 51,
+        "distinct_senders": 49,
+        "median_usd": 10.34857990850079,
+        "null_valuations": 0
+      }
+    },
+    "2026-09": {
+      "BORROW": {
+        "events": 176,
+        "distinct_chain_transactions": 176,
+        "gross_usd": 188314.36994522475,
+        "events_at_least_1_usd": 171,
+        "events_at_least_100_usd": 120,
+        "distinct_portfolios": 22,
+        "distinct_senders": 22,
+        "median_usd": 227.052775,
+        "null_valuations": 0
+      },
+      "CHANGE_COLLATERAL": {
+        "events": 471,
+        "distinct_chain_transactions": 471,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 32,
+        "distinct_senders": 32,
+        "median_usd": 0.0,
+        "null_valuations": 471
+      },
+      "CHANGE_EMODE": {
+        "events": 7,
+        "distinct_chain_transactions": 7,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 4,
+        "distinct_senders": 4,
+        "median_usd": 0.0,
+        "null_valuations": 7
+      },
+      "LIQUIDATE": {
+        "events": 2,
+        "distinct_chain_transactions": 2,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 2,
+        "distinct_senders": 1,
+        "median_usd": 0.0,
+        "null_valuations": 2
+      },
+      "REPAY": {
+        "events": 230,
+        "distinct_chain_transactions": 230,
+        "gross_usd": 190005.93394511583,
+        "events_at_least_1_usd": 192,
+        "events_at_least_100_usd": 105,
+        "distinct_portfolios": 29,
+        "distinct_senders": 30,
+        "median_usd": 58.95380573,
+        "null_valuations": 0
+      },
+      "SUPPLY": {
+        "events": 848,
+        "distinct_chain_transactions": 701,
+        "gross_usd": 557724.166509874,
+        "events_at_least_1_usd": 798,
+        "events_at_least_100_usd": 172,
+        "distinct_portfolios": 36,
+        "distinct_senders": 33,
+        "median_usd": 7.97694024539188,
+        "null_valuations": 0
+      },
+      "WITHDRAW": {
+        "events": 665,
+        "distinct_chain_transactions": 663,
+        "gross_usd": 719017.0112785624,
+        "events_at_least_1_usd": 645,
+        "events_at_least_100_usd": 242,
+        "distinct_portfolios": 39,
+        "distinct_senders": 37,
+        "median_usd": 9.783018851097523,
+        "null_valuations": 0
+      }
+    },
+    "2026-10": {
+      "BORROW": {
+        "events": 156,
+        "distinct_chain_transactions": 156,
+        "gross_usd": 112958.62379241126,
+        "events_at_least_1_usd": 153,
+        "events_at_least_100_usd": 93,
+        "distinct_portfolios": 23,
+        "distinct_senders": 23,
+        "median_usd": 242.595408125,
+        "null_valuations": 0
+      },
+      "CHANGE_COLLATERAL": {
+        "events": 508,
+        "distinct_chain_transactions": 508,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 36,
+        "distinct_senders": 36,
+        "median_usd": 0.0,
+        "null_valuations": 508
+      },
+      "CHANGE_EMODE": {
+        "events": 3,
+        "distinct_chain_transactions": 3,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 2,
+        "distinct_senders": 2,
+        "median_usd": 0.0,
+        "null_valuations": 3
+      },
+      "LIQUIDATE": {
+        "events": 4,
+        "distinct_chain_transactions": 4,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 3,
+        "distinct_senders": 1,
+        "median_usd": 0.0,
+        "null_valuations": 4
+      },
+      "REPAY": {
+        "events": 182,
+        "distinct_chain_transactions": 182,
+        "gross_usd": 95832.68935194328,
+        "events_at_least_1_usd": 176,
+        "events_at_least_100_usd": 79,
+        "distinct_portfolios": 30,
+        "distinct_senders": 30,
+        "median_usd": 82.10631227945055,
+        "null_valuations": 0
+      },
+      "SUPPLY": {
+        "events": 999,
+        "distinct_chain_transactions": 762,
+        "gross_usd": 522044.43953017745,
+        "events_at_least_1_usd": 941,
+        "events_at_least_100_usd": 215,
+        "distinct_portfolios": 45,
+        "distinct_senders": 41,
+        "median_usd": 6.230295033545572,
+        "null_valuations": 0
+      },
+      "WITHDRAW": {
+        "events": 745,
+        "distinct_chain_transactions": 692,
+        "gross_usd": 504440.51127366937,
+        "events_at_least_1_usd": 712,
+        "events_at_least_100_usd": 223,
+        "distinct_portfolios": 50,
+        "distinct_senders": 48,
+        "median_usd": 8.471925756536997,
+        "null_valuations": 0
+      }
+    },
+    "2026-11": {
+      "BORROW": {
+        "events": 73,
+        "distinct_chain_transactions": 73,
+        "gross_usd": 43883.07062593888,
+        "events_at_least_1_usd": 69,
+        "events_at_least_100_usd": 43,
+        "distinct_portfolios": 18,
+        "distinct_senders": 18,
+        "median_usd": 182.122362992949,
+        "null_valuations": 0
+      },
+      "CHANGE_COLLATERAL": {
+        "events": 243,
+        "distinct_chain_transactions": 243,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 21,
+        "distinct_senders": 21,
+        "median_usd": 0.0,
+        "null_valuations": 243
+      },
+      "CHANGE_EMODE": {
+        "events": 2,
+        "distinct_chain_transactions": 2,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 2,
+        "distinct_senders": 2,
+        "median_usd": 0.0,
+        "null_valuations": 2
+      },
+      "LIQUIDATE": {
+        "events": 8,
+        "distinct_chain_transactions": 8,
+        "gross_usd": 0.0,
+        "events_at_least_1_usd": 0,
+        "events_at_least_100_usd": 0,
+        "distinct_portfolios": 2,
+        "distinct_senders": 1,
+        "median_usd": 0.0,
+        "null_valuations": 8
+      },
+      "REPAY": {
+        "events": 79,
+        "distinct_chain_transactions": 79,
+        "gross_usd": 50029.03889572986,
+        "events_at_least_1_usd": 73,
+        "events_at_least_100_usd": 45,
+        "distinct_portfolios": 17,
+        "distinct_senders": 17,
+        "median_usd": 199.837185761988,
+        "null_valuations": 0
+      },
+      "SUPPLY": {
+        "events": 542,
+        "distinct_chain_transactions": 362,
+        "gross_usd": 161799.25285348023,
+        "events_at_least_1_usd": 460,
+        "events_at_least_100_usd": 98,
+        "distinct_portfolios": 26,
+        "distinct_senders": 23,
+        "median_usd": 2.0899814947999573,
+        "null_valuations": 0
+      },
+      "WITHDRAW": {
+        "events": 390,
+        "distinct_chain_transactions": 300,
+        "gross_usd": 206931.38530495646,
+        "events_at_least_1_usd": 362,
+        "events_at_least_100_usd": 90,
+        "distinct_portfolios": 24,
+        "distinct_senders": 22,
+        "median_usd": 2.192324444555,
+        "null_valuations": 0
+      }
+    }
+  },
+  "borrowing_top_5_wallet_share": 0.5087537169058747,
+  "limitations": [
+    "Protocol-operated indexer; event USD valuations taken as reported, not independently repriced.",
+    "Gross borrowing can include repeated borrowing, repayment and refinancing; not net new capital.",
+    "Distinct addresses are not distinct people.",
+    "Includes preview/testing since November 2025; separate table begins advertised invite launch on Dec 15.",
+    "One chain transaction can contain several indexed action events."
+  ]
+}

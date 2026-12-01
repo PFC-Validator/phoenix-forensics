@@ -1,0 +1,7 @@
+{
+  "url": "https://api.creda.finance/api/graphql",
+  "request": {
+    "query": "query { aggregateTransaction { _count { _all } } transactions(orderBy:[{created:asc}],take:3) { transaction_id created tx_hash tx_type amount denom value_usd sender_id portfolio_id } portfolios(where:{empty:{equals:false}}) { owner_id borrowed_value collateral_value created changed portfolio_borrow { denom vamount } portfolio_supply { denom vamount collateral } } }"
+  },
+  "acquired": "2026-11-14T16:06:55.794633+00:00"
+}

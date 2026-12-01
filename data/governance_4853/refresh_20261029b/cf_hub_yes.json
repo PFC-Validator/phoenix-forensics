@@ -1,0 +1,24 @@
+{
+  "captured_at": "2026-10-30T00:33:07.566623+00:00",
+  "source": "data/governance_4853/refresh_20261029b (HighStakes LCD, blocks 23514760-23514761)",
+  "question": "ampLUNA hub switches native ABSTAIN -> YES before voting end",
+  "hub_bonded_delegation_uluna": "32539064772000.000",
+  "current": {
+    "yes_count": "29357847671792",
+    "abstain_count": "86287827893401",
+    "no_count": "42375928597594",
+    "no_with_veto_count": "30018009952376"
+  },
+  "hub_yes_counterfactual": {
+    "yes_count": "61896912443792.000",
+    "abstain_count": "53748763121401.000",
+    "no_count": "42375928597594",
+    "no_with_veto_count": "30018009952376"
+  },
+  "current_yes_share_non_abstain": "28.85241504046750330058919588",
+  "cf_yes_share_non_abstain": "46.09168233409080052966570607",
+  "cf_outcome": "STILL REJECTED (YES < 50% of non-abstain)",
+  "cf_gap_flip_no_veto_to_yes_uluna": "5248513053089.000",
+  "cf_gap_new_yes_from_nonvoters_uluna": "10497026106178.000",
+  "limits": "Counterfactual on a sequential capture, not an observed vote. Assumes hub delegation snapshot at capture time and bonded validators only. Monikers from this LCD are unreliable (all return the host string); validator identity mapped via operator addresses against the 2026-10-27 tdrsys capture. Single-source (tdrsys TLS-unreachable)."
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "group_label": "Public / community DAO positions",
+    "group": "public_community_daos",
+    "action": "supply",
+    "events": 8,
+    "usd": "204207.432"
+  },
+  {
+    "group_label": "Public / community DAO positions",
+    "group": "public_community_daos",
+    "action": "withdraw",
+    "events": 1,
+    "usd": "33414.539051162078669241"
+  },
+  {
+    "group_label": "Public / community DAO positions",
+    "group": "public_community_daos",
+    "action": "borrow",
+    "events": 0,
+    "usd": "0"
+  },
+  {
+    "group_label": "Public / community DAO positions",
+    "group": "public_community_daos",
+    "action": "repay",
+    "events": 0,
+    "usd": "0"
+  },
+  {
+    "group_label": "TLA pooled contract position",
+    "group": "tla_pooled_position",
+    "action": "supply",
+    "events": 0,
+    "usd": "0"
+  },
+  {
+    "group_label": "TLA pooled contract position",
+    "group": "tla_pooled_position",
+    "action": "withdraw",
+    "events": 0,
+    "usd": "0"
+  },
+  {
+    "group_label": "TLA pooled contract position",
+    "group": "tla_pooled_position",
+    "action": "borrow",
+    "events": 0,
+    "usd": "0"
+  },
+  {
+    "group_label": "TLA pooled contract position",
+    "group": "tla_pooled_position",
+    "action": "repay",
+    "events": 0,
+    "usd": "0"
+  },
+  {
+    "group_label": "Other identified protocol / role addresses",
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "events": 953,
+    "usd": "364652.457971315802599575"
+  },
+  {
+    "group_label": "Other identified protocol / role addresses",
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "events": 74,
+    "usd": "352394.551752039518335180"
+  },
+  {
+    "group_label": "Other identified protocol / role addresses",
+    "group": "identified_protocol_or_role_addresses",
+    "action": "borrow",
+    "events": 92,
+    "usd": "108129.176946489305"
+  },
+  {
+    "group_label": "Other identified protocol / role addresses",
+    "group": "identified_protocol_or_role_addresses",
+    "action": "repay",
+    "events": 177,
+    "usd": "80031.128271330528971802"
+  },
+  {
+    "group_label": "Unlabelled portfolio addresses",
+    "group": "unlabelled",
+    "action": "supply",
+    "events": 4909,
+    "usd": "2772803.454781417181866848"
+  },
+  {
+    "group_label": "Unlabelled portfolio addresses",
+    "group": "unlabelled",
+    "action": "withdraw",
+    "events": 2448,
+    "usd": "2359620.324294243357215728"
+  },
+  {
+    "group_label": "Unlabelled portfolio addresses",
+    "group": "unlabelled",
+    "action": "borrow",
+    "events": 2096,
+    "usd": "1216388.336966486778652377"
+  },
+  {
+    "group_label": "Unlabelled portfolio addresses",
+    "group": "unlabelled",
+    "action": "repay",
+    "events": 2378,
+    "usd": "1038376.647053028222678605"
+  }
+]

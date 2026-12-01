@@ -1,0 +1,129 @@
+{
+  "source": "https://api.creda.finance/api/graphql",
+  "cutoff": "2026-11-14T16:00:57.490Z",
+  "total_reported": 22993,
+  "pages": [
+    {
+      "skip": 0,
+      "count": 1000,
+      "file": "history_00000.json"
+    },
+    {
+      "skip": 1000,
+      "count": 1000,
+      "file": "history_01000.json"
+    },
+    {
+      "skip": 2000,
+      "count": 1000,
+      "file": "history_02000.json"
+    },
+    {
+      "skip": 3000,
+      "count": 1000,
+      "file": "history_03000.json"
+    },
+    {
+      "skip": 4000,
+      "count": 1000,
+      "file": "history_04000.json"
+    },
+    {
+      "skip": 5000,
+      "count": 1000,
+      "file": "history_05000.json"
+    },
+    {
+      "skip": 6000,
+      "count": 1000,
+      "file": "history_06000.json"
+    },
+    {
+      "skip": 7000,
+      "count": 1000,
+      "file": "history_07000.json"
+    },
+    {
+      "skip": 8000,
+      "count": 1000,
+      "file": "history_08000.json"
+    },
+    {
+      "skip": 9000,
+      "count": 1000,
+      "file": "history_09000.json"
+    },
+    {
+      "skip": 10000,
+      "count": 1000,
+      "file": "history_10000.json"
+    },
+    {
+      "skip": 11000,
+      "count": 1000,
+      "file": "history_11000.json"
+    },
+    {
+      "skip": 12000,
+      "count": 1000,
+      "file": "history_12000.json"
+    },
+    {
+      "skip": 13000,
+      "count": 1000,
+      "file": "history_13000.json"
+    },
+    {
+      "skip": 14000,
+      "count": 1000,
+      "file": "history_14000.json"
+    },
+    {
+      "skip": 15000,
+      "count": 1000,
+      "file": "history_15000.json"
+    },
+    {
+      "skip": 16000,
+      "count": 1000,
+      "file": "history_16000.json"
+    },
+    {
+      "skip": 17000,
+      "count": 1000,
+      "file": "history_17000.json"
+    },
+    {
+      "skip": 18000,
+      "count": 1000,
+      "file": "history_18000.json"
+    },
+    {
+      "skip": 19000,
+      "count": 1000,
+      "file": "history_19000.json"
+    },
+    {
+      "skip": 20000,
+      "count": 1000,
+      "file": "history_20000.json"
+    },
+    {
+      "skip": 21000,
+      "count": 1000,
+      "file": "history_21000.json"
+    },
+    {
+      "skip": 22000,
+      "count": 993,
+      "file": "history_22000.json"
+    }
+  ],
+  "acquired_utc": "2026-11-14T16:08:53.815124+00:00",
+  "fields": "transaction_id created tx_hash tx_type amount denom value_usd sender_id portfolio_id liquidation_id",
+  "order": [
+    "created asc",
+    "transaction_id asc"
+  ],
+  "limitation": "Protocol-operated public indexer; not a replay of all transactions against consensus."
+}

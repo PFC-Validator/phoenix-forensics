@@ -1,0 +1,364 @@
+{
+  "Other wallets: affiliation unverified": [
+    {
+      "address": "terra1qkzqdx4l2r6gf0nmw3n0jmv2dust2kc4dvwrlc",
+      "name": null,
+      "events": 56,
+      "txs": 54,
+      "borrow_usd": 358.12828951
+    },
+    {
+      "address": "terra1edewt0xjtpnt4snudywghwvgu2k0n0pkjvv5xg",
+      "name": null,
+      "events": 1,
+      "txs": 1,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1j08lkgpmth3pvmme9md55u8l2md3hnruz4hj48",
+      "name": null,
+      "events": 52,
+      "txs": 52,
+      "borrow_usd": 2444.1705639
+    },
+    {
+      "address": "terra1pwpz0acvw0mc0clr4kknedt94efhwzj80y8shy",
+      "name": null,
+      "events": 47,
+      "txs": 42,
+      "borrow_usd": 382.05376299294903
+    },
+    {
+      "address": "terra152d7st9gugesg99vk6fpp36qfwvaw8lv5ycw77",
+      "name": null,
+      "events": 3,
+      "txs": 3,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1t6k5zay9cx4ltpwvhyxavm2q3a8suw5pgh7f7m",
+      "name": null,
+      "events": 1,
+      "txs": 1,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1u2zjmjz2xhx9x5ynd3q4cz2tlr8efksxk5gf8g",
+      "name": null,
+      "events": 2,
+      "txs": 2,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1mnhs7vwpnpvg266h6c8vwqutn737yunmym882p",
+      "name": null,
+      "events": 19,
+      "txs": 17,
+      "borrow_usd": 1655.362008945486
+    },
+    {
+      "address": "terra1625fll40qld9wvypc2jfc2rwrhe9732vdky9cx",
+      "name": null,
+      "events": 34,
+      "txs": 34,
+      "borrow_usd": 6049.9722153
+    },
+    {
+      "address": "terra1zq4q8qsrwztenme2a3ehhknxadr9n5qwsur438",
+      "name": null,
+      "events": 59,
+      "txs": 58,
+      "borrow_usd": 3139.22934465
+    },
+    {
+      "address": "terra1ly68gz0a8wsgk3hw5fxw4827mg8gsunx5wvf76",
+      "name": null,
+      "events": 29,
+      "txs": 28,
+      "borrow_usd": 12530.66332
+    },
+    {
+      "address": "terra1e0hutvqwsfyd937726dt9cw3t468mexylltx57",
+      "name": null,
+      "events": 27,
+      "txs": 23,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra13ga45fyzla27782u76nl4tjktj9yhdv8hgfqv7",
+      "name": null,
+      "events": 6,
+      "txs": 5,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1w88tmp6p9nf9sg4fzlr9dqxx7y4xjwfwgt4urz",
+      "name": null,
+      "events": 29,
+      "txs": 25,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1ecv3d47zu39krzn784yy4lql76g6akfkz2k587",
+      "name": null,
+      "events": 66,
+      "txs": 58,
+      "borrow_usd": 15196.106676057538
+    },
+    {
+      "address": "terra1w2vmuy5exxl7guxlypyz06cwm4cvpua2qall66",
+      "name": null,
+      "events": 119,
+      "txs": 119,
+      "borrow_usd": 1.72917652
+    },
+    {
+      "address": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+      "name": null,
+      "events": 10,
+      "txs": 10,
+      "borrow_usd": 17.28299019360701
+    },
+    {
+      "address": "terra16h72wwyu6xzummfdj03c0kshydhyy70s275zgl",
+      "name": null,
+      "events": 2,
+      "txs": 1,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra14pfjtk8z5hwqtufrmdw2a95dk33ksyvv6utz40",
+      "name": null,
+      "events": 2,
+      "txs": 2,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1yct7ls8kw3x2ucm66rxg7mgtyvw7kr5v4t4xsx",
+      "name": null,
+      "events": 2,
+      "txs": 2,
+      "borrow_usd": 711.51966
+    },
+    {
+      "address": "terra1gygragtv7rhv86scnq4lkw0kw499939qer9ur5",
+      "name": null,
+      "events": 16,
+      "txs": 16,
+      "borrow_usd": 44.308417670000004
+    },
+    {
+      "address": "terra1myh3pl3aa8yqclgxtzzd3f9ac8p9ygw7huhyfe",
+      "name": null,
+      "events": 2,
+      "txs": 2,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1k6424kpxl2ax6c58lutrz2sdkllyuq9dafq8f8",
+      "name": null,
+      "events": 16,
+      "txs": 12,
+      "borrow_usd": 1199.6364
+    },
+    {
+      "address": "terra1djm4z6lth3hrvtqz0apqgtam4zh3n8rn0nkk67",
+      "name": null,
+      "events": 3,
+      "txs": 3,
+      "borrow_usd": 8.914953
+    },
+    {
+      "address": "terra1kx55v5e9ez06z2zvqz8f9nxgp27ytrtvkrmey4",
+      "name": null,
+      "events": 1,
+      "txs": 1,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra17gwkex7luqhfpkj9czqfwld8tvpes3x00njmjt",
+      "name": null,
+      "events": 5,
+      "txs": 5,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1rm8vhy9sdswrfuxyfp8t5g40j59pmctc2mmh7z",
+      "name": null,
+      "events": 1,
+      "txs": 1,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1z0nvmv57cqax4s6lssft9yhfn8ksxcf7dm7mq8",
+      "name": null,
+      "events": 2,
+      "txs": 2,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1f5t63jv44a6wcck20pff9czmq437zugxk3579s",
+      "name": null,
+      "events": 2,
+      "txs": 2,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1puk4q26j3nxkwxa3cvvnpdhl9wm3wpc7pj33px",
+      "name": null,
+      "events": 244,
+      "txs": 242,
+      "borrow_usd": 33262.58404822189
+    },
+    {
+      "address": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
+      "name": null,
+      "events": 7,
+      "txs": 7,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1rkzmp06g3zga6v2av2e07n3076secxtftvnf9l",
+      "name": null,
+      "events": 21,
+      "txs": 21,
+      "borrow_usd": 9872.31933
+    },
+    {
+      "address": "terra1qwr5gy6xxazm6ad3uerwuxsyyduy2c730qw4th",
+      "name": null,
+      "events": 46,
+      "txs": 46,
+      "borrow_usd": 599.7092
+    },
+    {
+      "address": "terra1p8459spw3xsun8nm3rcwj5ptsy7r8vdxw5cuz4",
+      "name": null,
+      "events": 22,
+      "txs": 22,
+      "borrow_usd": 649.71655
+    },
+    {
+      "address": "terra17y3m78xw4v9z8d44sn99t6xy706utdtsu73hq6",
+      "name": null,
+      "events": 2,
+      "txs": 2,
+      "borrow_usd": 47.874302363400005
+    },
+    {
+      "address": "terra1529udnr992z5qc856t5ng0hx6ay4jxjry47mxx",
+      "name": null,
+      "events": 23,
+      "txs": 23,
+      "borrow_usd": 165.25492
+    },
+    {
+      "address": "terra1zqlq0slcear0rggnvcgsxpv99mtlyck84zwwjq",
+      "name": null,
+      "events": 2,
+      "txs": 2,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra16pqenrpdm0my8z8cy5ux3rz7vqj3srfa4xak7j",
+      "name": null,
+      "events": 2,
+      "txs": 2,
+      "borrow_usd": 206.7239287805542
+    },
+    {
+      "address": "terra17ymux3nuuz5t0vjhc0kg2wkhqfg6qtf7hypwk2",
+      "name": null,
+      "events": 3,
+      "txs": 3,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1rdpt4zz38j8c4pgmkhgrce3efjz3cqmzh8cevu",
+      "name": null,
+      "events": 18,
+      "txs": 14,
+      "borrow_usd": 2090.49312023
+    }
+  ],
+  "PD-related wallets": [
+    {
+      "address": "terra1vv9zaygt7csc4wnufwk4snq2jle2sdh73vml73",
+      "name": "MB_current",
+      "events": 2,
+      "txs": 2,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+      "name": "0xPhilipp",
+      "events": 2,
+      "txs": 2,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1rnwr9zjgf6204lyk37w0l6hhtaptke5m2cfpmf",
+      "name": "Rebel Think Tank",
+      "events": 10,
+      "txs": 10,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+      "name": "PD Think Tank member (\u2026aywp)",
+      "events": 13,
+      "txs": 13,
+      "borrow_usd": 305.737205
+    }
+  ],
+  "ERIS-administered contracts": [
+    {
+      "address": "terra1qdjsxsv96aagrdxz83gwtjk8qvf2mrg4y8y3dqjxg556lm79pg5qdgmaxl",
+      "name": "Creda zapper",
+      "events": 298,
+      "txs": 149,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+      "name": "TLA single pool",
+      "events": 556,
+      "txs": 439,
+      "borrow_usd": 0
+    },
+    {
+      "address": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+      "name": null,
+      "events": 34,
+      "txs": 17,
+      "borrow_usd": 0
+    }
+  ],
+  "PD Board contract": [
+    {
+      "address": "terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg",
+      "name": "Board DAO",
+      "events": 293,
+      "txs": 177,
+      "borrow_usd": 0
+    }
+  ],
+  "Other DAO contract": [
+    {
+      "address": "terra1jd2tam4svukk7pg8fv0dkj7zgwes9yw5c2h3wm0gkjcwdth2mpfsxxw6zd",
+      "name": null,
+      "events": 2,
+      "txs": 2,
+      "borrow_usd": 0
+    }
+  ],
+  "ERIS reserve-controller wallet": [
+    {
+      "address": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+      "name": "ERIS reserve",
+      "events": 3,
+      "txs": 3,
+      "borrow_usd": 663.1866
+    }
+  ]
+}

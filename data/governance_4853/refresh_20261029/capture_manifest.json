@@ -1,0 +1,72 @@
+[
+  {
+    "file": "block_before.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/latest",
+    "captured_at": "2026-10-29T22:10:32.256520+00:00",
+    "sha256": "8b94140df5fcbd8ae15f325028898da050724cc64896bf5a7498d148750d5a56",
+    "manifest_note": "post-hoc manifest: hashes recomputed from saved raw bytes after the run aborted on the hub-already-voted assertion; sequential capture started ~17:09 UTC"
+  },
+  {
+    "file": "proposal.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/gov/v1/proposals/4853",
+    "captured_at": "2026-10-29T22:10:32.256520+00:00",
+    "sha256": "1ed7e3e4849662c7ee0a97ff68236cc683aef5ff058f924e6bc2da4bb2768616",
+    "manifest_note": "post-hoc manifest: hashes recomputed from saved raw bytes after the run aborted on the hub-already-voted assertion; sequential capture started ~17:09 UTC"
+  },
+  {
+    "file": "tally.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/gov/v1/proposals/4853/tally",
+    "captured_at": "2026-10-29T22:10:32.256520+00:00",
+    "sha256": "e4236dd3ef6c1b24c9bc530ed20422bf5dde349ef602a7a1eef08b6dda84f9a6",
+    "manifest_note": "post-hoc manifest: hashes recomputed from saved raw bytes after the run aborted on the hub-already-voted assertion; sequential capture started ~17:09 UTC"
+  },
+  {
+    "file": "votes.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/gov/v1/proposals/4853/votes?pagination.limit=1000",
+    "captured_at": "2026-10-29T22:10:32.256520+00:00",
+    "sha256": "ecaf1acaec4f70fcbc74d5c05250d96d68cea3d3f17d797408fdb87a0b10f049",
+    "manifest_note": "post-hoc manifest: hashes recomputed from saved raw bytes after the run aborted on the hub-already-voted assertion; sequential capture started ~17:09 UTC"
+  },
+  {
+    "file": "hub_delegations.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/staking/v1beta1/delegations/terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk?pagination.limit=1000",
+    "captured_at": "2026-10-29T22:10:32.256520+00:00",
+    "sha256": "a00decbaa037c436362174541d443faaa97401c5ad13bea7a303828373f27ead",
+    "manifest_note": "post-hoc manifest: hashes recomputed from saved raw bytes after the run aborted on the hub-already-voted assertion; sequential capture started ~17:09 UTC"
+  },
+  {
+    "file": "validators.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/staking/v1beta1/validators?pagination.limit=1000",
+    "captured_at": "2026-10-29T22:10:32.256520+00:00",
+    "sha256": "e49b931847f3732f9fc8e50e27d89867e19ca510e501b7346df3526dd35f691a",
+    "manifest_note": "post-hoc manifest: hashes recomputed from saved raw bytes after the run aborted on the hub-already-voted assertion; sequential capture started ~17:09 UTC"
+  },
+  {
+    "file": "parameters.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/gov/v1/params/tallying",
+    "captured_at": "2026-10-29T22:10:32.256520+00:00",
+    "sha256": "09a27cdc495d56ab136d3286cb2a5577df656990ddc95c338390c563fcc6fb3d",
+    "manifest_note": "post-hoc manifest: hashes recomputed from saved raw bytes after the run aborted on the hub-already-voted assertion; sequential capture started ~17:09 UTC"
+  },
+  {
+    "file": "pool.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/staking/v1beta1/pool",
+    "captured_at": "2026-10-29T22:10:32.256520+00:00",
+    "sha256": "5d361c6e93876c0b2bddb8d5d266c119fdfc9098af3511941bd692ac202a11c5",
+    "manifest_note": "post-hoc manifest: hashes recomputed from saved raw bytes after the run aborted on the hub-already-voted assertion; sequential capture started ~17:09 UTC"
+  },
+  {
+    "file": "active_gauge.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/contract/terra1z0cxlq62a9dsjhz7g7hhgpuplcl32c0qeckhm9jyggln0rxq6z8syesq8j/smart/eyJhY3RpdmVfcHJvcHMiOnt9fQ==",
+    "captured_at": "2026-10-29T22:10:32.256520+00:00",
+    "sha256": "02599783be7987d5bc941a2c31bfe53a3c677595c286ab1fba2ce2f2c2e9cceb",
+    "manifest_note": "post-hoc manifest: hashes recomputed from saved raw bytes after the run aborted on the hub-already-voted assertion; sequential capture started ~17:09 UTC"
+  },
+  {
+    "file": "block_after.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/latest",
+    "captured_at": "2026-10-29T22:10:32.256520+00:00",
+    "sha256": "05daa23f66635122fa356f15ecff95b533de19d1607bc393523dd2beaa5b26a6",
+    "manifest_note": "post-hoc manifest: hashes recomputed from saved raw bytes after the run aborted on the hub-already-voted assertion; sequential capture started ~17:09 UTC"
+  }
+]

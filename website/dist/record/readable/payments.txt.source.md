@@ -1,7 +1,7 @@
 # Source and provenance
 
 - **Artifact:** `website/dist/record/readable/payments.txt`
-- **SHA-256:** `61a87fa051b3f85b57310b16c9699b1016fb5a033c2179fe0f096e4c00baa373`
+- **SHA-256:** `69835c193e69c0f8303bbdf791768a7eb4261aea9adb6742213e7975eb906071`
 - **Artifact timestamp (UTC):** 2026-10-26T19:09:23.962873+00:00
 - **Classification:** Derived dataset
 - **Acquisition / transformation:** Local transformation using `website publication pipeline`.

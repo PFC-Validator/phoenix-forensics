@@ -1,0 +1,59 @@
+{
+  "total_staked_luna": "2223664.796053",
+  "delegations": [
+    {
+      "validator": "Robo Staking",
+      "operator": "terravaloper1pqxfwenlg3pjsl8zfsyu5lrln7x2cgh5w49uxp",
+      "luna": "308369.441025",
+      "share_percent": "13.86762256489175268845724763",
+      "validator_vote_4853": null
+    },
+    {
+      "validator": "Solva (CryptoCrew)",
+      "operator": "terravaloper199fjq4rnfvz24cktl8cervx8h8e90rukmgdv5x",
+      "luna": "308369.441026",
+      "share_percent": "13.86762256493672349528816017",
+      "validator_vote_4853": null
+    },
+    {
+      "validator": "NFTSwitch.xyz | Delegate for $SOUL Claim Drop",
+      "operator": "terravaloper1vrkzjujfds9p8t5g0xety3e3ft4dep02etv9le",
+      "luna": "308369.441026",
+      "share_percent": "13.86762256493672349528816017",
+      "validator_vote_4853": [
+        {
+          "option": "VOTE_OPTION_NO",
+          "weight": "1.000000000000000000"
+        }
+      ]
+    },
+    {
+      "validator": "Autism Staking",
+      "operator": "terravaloper10mmhvx5nrnuye2x9zhe02jcg0hfzzzjlwc0sxw",
+      "luna": "308369.44103",
+      "share_percent": "13.86762256511660672261181035",
+      "validator_vote_4853": null
+    },
+    {
+      "validator": "Ophir DAO \ud83e\ude99 City of Gold",
+      "operator": "terravaloper1swfpsl9ctturq2dgmngmtdyhdtsjny4z0j9fjv",
+      "luna": "308369.441026",
+      "share_percent": "13.86762256493672349528816017",
+      "validator_vote_4853": null
+    },
+    {
+      "validator": "Seraphim",
+      "operator": "terravaloper1cq5h69zuzdrfuq483j3du77l4fldq0vl8ktmkl",
+      "luna": "373448.149895",
+      "share_percent": "16.79426461028971741460921387",
+      "validator_vote_4853": null
+    },
+    {
+      "validator": "moonshot",
+      "operator": "terravaloper1l9mchtvqgvpyskgtemsrkjn0e57a7wm6c863uj",
+      "luna": "308369.441025",
+      "share_percent": "13.86762256489175268845724763",
+      "validator_vote_4853": null
+    }
+  ]
+}

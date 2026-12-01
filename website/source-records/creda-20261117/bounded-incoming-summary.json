@@ -1,0 +1,351 @@
+{
+  "start": "2026-11-11T10:11:13Z",
+  "end": "2026-11-14T16:00:57Z",
+  "height_start": 23700000,
+  "height_end": 23748542,
+  "tx_count": 2529,
+  "receipt_count": 4193,
+  "native_recipient_query_transactions": 2528,
+  "cw20_recipient_query_transactions": 42,
+  "overlap_transactions": 41,
+  "groups": [
+    {
+      "address": "mint:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "label": "mint:terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "kind": "cw20",
+      "asset": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "amount_raw": "8850642907",
+      "transaction_count": 1,
+      "symbol": "ampLUNA",
+      "decimals": 6,
+      "amount": "8850.642907"
+    },
+    {
+      "address": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+      "label": "ERIS ampLUNA staking hub",
+      "kind": "native",
+      "asset": "uluna",
+      "amount_raw": "7836239115",
+      "transaction_count": 7,
+      "symbol": "LUNA",
+      "decimals": 6,
+      "amount": "7836.239115"
+    },
+    {
+      "address": "terra13aae4futz6jk7hmdv0gwm2xs6p4nxv4xwz5tc0c2vt4960u4j6jqpqmye9",
+      "label": "Votion-LA compounder (arbLUNA)",
+      "kind": "cw20",
+      "asset": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+      "amount_raw": "5851972",
+      "transaction_count": 3,
+      "symbol": "arbLUNA",
+      "decimals": 6,
+      "amount": "5.851972"
+    },
+    {
+      "address": "terra14mmvqn0kthw6sre75vku263lafn5655mkjdejqjedjga4cw0qx2qlf4arv",
+      "label": "TLA asset staking: bluechip",
+      "kind": "native",
+      "asset": "factory/terra16l43xt2uq09yvz4axg73n8rtm0qte9lremdwm6ph0e35r2jnm43qnl8h53/zluna",
+      "amount_raw": "2588639",
+      "transaction_count": 4
+    },
+    {
+      "address": "terra16l43xt2uq09yvz4axg73n8rtm0qte9lremdwm6ph0e35r2jnm43qnl8h53",
+      "label": "TLA Alliance connector: bluechip",
+      "kind": "cw20",
+      "asset": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "amount_raw": "1518750",
+      "transaction_count": 4,
+      "symbol": "ampLUNA",
+      "decimals": 6,
+      "amount": "1.51875"
+    },
+    {
+      "address": "terra16xzky47caqc3krsxpla58m36ttxcjty3zpp92344m2tere5t26ysuxkjuj",
+      "label": "terra16xzky47caqc3krsxpla58m36ttxcjty3zpp92344m2tere5t26ysuxkjuj",
+      "kind": "cw20",
+      "asset": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+      "amount_raw": "26204",
+      "transaction_count": 1,
+      "symbol": "arbLUNA",
+      "decimals": 6,
+      "amount": "0.026204"
+    },
+    {
+      "address": "terra17xpfvakm2amg962yls6f84z3kell8c5lkaeqfa",
+      "label": "Chain fee collector (transaction fee sharing)",
+      "kind": "native",
+      "asset": "uluna",
+      "amount_raw": "11454072",
+      "transaction_count": 2525,
+      "symbol": "LUNA",
+      "decimals": 6,
+      "amount": "11.454072"
+    },
+    {
+      "address": "terra1g0g68yfgw5wfmk40gaf7fenjenrk66hcxw7a9uwe8nqxmxq0xcds3pgens",
+      "label": "terra1g0g68yfgw5wfmk40gaf7fenjenrk66hcxw7a9uwe8nqxmxq0xcds3pgens",
+      "kind": "cw20",
+      "asset": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "amount_raw": "19157",
+      "transaction_count": 3,
+      "symbol": "ampLUNA",
+      "decimals": 6,
+      "amount": "0.019157"
+    },
+    {
+      "address": "terra1kgqwwdyg0sq05tjl34qh48ewu6ln3q0ds63hl87tjdrp80e5s0yqt6rp48",
+      "label": "terra1kgqwwdyg0sq05tjl34qh48ewu6ln3q0ds63hl87tjdrp80e5s0yqt6rp48",
+      "kind": "cw20",
+      "asset": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "amount_raw": "63593262",
+      "transaction_count": 4,
+      "symbol": "ampLUNA",
+      "decimals": 6,
+      "amount": "63.593262"
+    },
+    {
+      "address": "terra1kgqwwdyg0sq05tjl34qh48ewu6ln3q0ds63hl87tjdrp80e5s0yqt6rp48",
+      "label": "terra1kgqwwdyg0sq05tjl34qh48ewu6ln3q0ds63hl87tjdrp80e5s0yqt6rp48",
+      "kind": "native",
+      "asset": "uluna",
+      "amount_raw": "180639146",
+      "transaction_count": 4,
+      "symbol": "LUNA",
+      "decimals": 6,
+      "amount": "180.639146"
+    },
+    {
+      "address": "terra1mzelg87h36y6wvtgj6fh9s4crgx9acw63l3zc6f9px6pc5f8h8lqs0sux0",
+      "label": "terra1mzelg87h36y6wvtgj6fh9s4crgx9acw63l3zc6f9px6pc5f8h8lqs0sux0",
+      "kind": "cw20",
+      "asset": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "amount_raw": "6510",
+      "transaction_count": 1,
+      "symbol": "ampLUNA",
+      "decimals": 6,
+      "amount": "0.00651"
+    },
+    {
+      "address": "terra1qdjsxsv96aagrdxz83gwtjk8qvf2mrg4y8y3dqjxg556lm79pg5qdgmaxl",
+      "label": "ERIS/TLA zapper",
+      "kind": "native",
+      "asset": "ibc/9B19062D46CAB50361CE9B0A3E6D0A7A53AC9E7CB361F32A73CC733144A9A9E5",
+      "amount_raw": "631678693",
+      "transaction_count": 2
+    },
+    {
+      "address": "terra1qdjsxsv96aagrdxz83gwtjk8qvf2mrg4y8y3dqjxg556lm79pg5qdgmaxl",
+      "label": "ERIS/TLA zapper",
+      "kind": "native",
+      "asset": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+      "amount_raw": "562545621",
+      "transaction_count": 1
+    },
+    {
+      "address": "terra1qdjsxsv96aagrdxz83gwtjk8qvf2mrg4y8y3dqjxg556lm79pg5qdgmaxl",
+      "label": "ERIS/TLA zapper",
+      "kind": "native",
+      "asset": "uluna",
+      "amount_raw": "61919988",
+      "transaction_count": 1,
+      "symbol": "LUNA",
+      "decimals": 6,
+      "amount": "61.919988"
+    },
+    {
+      "address": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+      "label": "TLA asset staking: single",
+      "kind": "native",
+      "asset": "factory/terra1u72y7gppxrsncctvgfyqduv3md6pgq77pqhz9rxgwl3dqgye00cq7vmf8u/zluna",
+      "amount_raw": "1674601",
+      "transaction_count": 4
+    },
+    {
+      "address": "terra1u72y7gppxrsncctvgfyqduv3md6pgq77pqhz9rxgwl3dqgye00cq7vmf8u",
+      "label": "TLA Alliance connector: single",
+      "kind": "cw20",
+      "asset": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "amount_raw": "1007181",
+      "transaction_count": 4,
+      "symbol": "ampLUNA",
+      "decimals": 6,
+      "amount": "1.007181"
+    },
+    {
+      "address": "terra1v399cx9drllm70wxfsgvfe694tdsd9x96p9ha36w7muffe4znlusqswspq",
+      "label": "TLA asset staking: stable",
+      "kind": "native",
+      "asset": "factory/terra1ym2495f63mdx63tu96085x2vf3xpy9z9k5urxwhvmf9jldm99q5qr4q6n8/zluna",
+      "amount_raw": "268186441",
+      "transaction_count": 4
+    },
+    {
+      "address": "terra1v3h5lejqer5qnjnj6gds94u55x0qsxq7cpxs2kf7kqu6drwgmz4qd9qav9",
+      "label": "terra1v3h5lejqer5qnjnj6gds94u55x0qsxq7cpxs2kf7kqu6drwgmz4qd9qav9",
+      "kind": "cw20",
+      "asset": "terra1lxx40s29qvkrcj8fsa3yzyehy7w50umdvvnls2r830rys6lu2zns63eelv",
+      "amount_raw": "5550544241302",
+      "transaction_count": 4
+    },
+    {
+      "address": "terra1v3h5lejqer5qnjnj6gds94u55x0qsxq7cpxs2kf7kqu6drwgmz4qd9qav9",
+      "label": "terra1v3h5lejqer5qnjnj6gds94u55x0qsxq7cpxs2kf7kqu6drwgmz4qd9qav9",
+      "kind": "native",
+      "asset": "uluna",
+      "amount_raw": "112667841",
+      "transaction_count": 2,
+      "symbol": "LUNA",
+      "decimals": 6,
+      "amount": "112.667841"
+    },
+    {
+      "address": "terra1v7aw9eartqrjrhwd6c7hkmlkspcy5q4tvc07gjmvzqezk3fttr4s3mffyz",
+      "label": "Votion-LA compounder (ampLUNA)",
+      "kind": "cw20",
+      "asset": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "amount_raw": "1061612",
+      "transaction_count": 3,
+      "symbol": "ampLUNA",
+      "decimals": 6,
+      "amount": "1.061612"
+    },
+    {
+      "address": "terra1xjusp8m8vzj9lgzj9guddfdfmsxaz8mhukmc6ffyvzc89usqjvts09nxcs",
+      "label": "terra1xjusp8m8vzj9lgzj9guddfdfmsxaz8mhukmc6ffyvzc89usqjvts09nxcs",
+      "kind": "cw20",
+      "asset": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "amount_raw": "590095",
+      "transaction_count": 3,
+      "symbol": "ampLUNA",
+      "decimals": 6,
+      "amount": "0.590095"
+    },
+    {
+      "address": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+      "label": "Creda lending contract",
+      "kind": "cw20",
+      "asset": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+      "amount_raw": "3022032",
+      "transaction_count": 3,
+      "symbol": "arbLUNA",
+      "decimals": 6,
+      "amount": "3.022032"
+    },
+    {
+      "address": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+      "label": "Creda lending contract",
+      "kind": "native",
+      "asset": "uluna",
+      "amount_raw": "20010882331",
+      "transaction_count": 2,
+      "symbol": "LUNA",
+      "decimals": 6,
+      "amount": "20010.882331"
+    },
+    {
+      "address": "terra1ym2495f63mdx63tu96085x2vf3xpy9z9k5urxwhvmf9jldm99q5qr4q6n8",
+      "label": "TLA Alliance connector: stable",
+      "kind": "cw20",
+      "asset": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "amount_raw": "157343754",
+      "transaction_count": 4,
+      "symbol": "ampLUNA",
+      "decimals": 6,
+      "amount": "157.343754"
+    },
+    {
+      "address": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+      "label": "ERIS/TLA asset compounder",
+      "kind": "cw20",
+      "asset": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+      "amount_raw": "2393603474",
+      "transaction_count": 16,
+      "symbol": "ampLUNA",
+      "decimals": 6,
+      "amount": "2393.603474"
+    },
+    {
+      "address": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+      "label": "ERIS/TLA asset compounder",
+      "kind": "native",
+      "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/13/project/amplp",
+      "amount_raw": "8994",
+      "transaction_count": 1
+    },
+    {
+      "address": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+      "label": "ERIS/TLA asset compounder",
+      "kind": "native",
+      "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
+      "amount_raw": "47442",
+      "transaction_count": 12
+    },
+    {
+      "address": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+      "label": "ERIS/TLA asset compounder",
+      "kind": "native",
+      "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/36/bluechip/amplp",
+      "amount_raw": "471123109",
+      "transaction_count": 5
+    },
+    {
+      "address": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+      "label": "ERIS/TLA asset compounder",
+      "kind": "native",
+      "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/48/stable/amplp",
+      "amount_raw": "6625",
+      "transaction_count": 1
+    },
+    {
+      "address": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+      "label": "ERIS/TLA asset compounder",
+      "kind": "native",
+      "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/56/bluechip/amplp",
+      "amount_raw": "17",
+      "transaction_count": 7
+    },
+    {
+      "address": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+      "label": "ERIS/TLA asset compounder",
+      "kind": "native",
+      "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/63/single/amplp",
+      "amount_raw": "87",
+      "transaction_count": 2
+    },
+    {
+      "address": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+      "label": "ERIS/TLA asset compounder",
+      "kind": "native",
+      "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/64/single/amplp",
+      "amount_raw": "1",
+      "transaction_count": 1
+    },
+    {
+      "address": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+      "label": "ERIS/TLA asset compounder",
+      "kind": "native",
+      "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/65/bluechip/amplp",
+      "amount_raw": "244639533",
+      "transaction_count": 8
+    },
+    {
+      "address": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+      "label": "ERIS/TLA asset compounder",
+      "kind": "native",
+      "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/66/single/amplp",
+      "amount_raw": "31687",
+      "transaction_count": 2
+    },
+    {
+      "address": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+      "label": "ERIS/TLA asset compounder",
+      "kind": "native",
+      "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/67/stable/amplp",
+      "amount_raw": "16759",
+      "transaction_count": 3
+    }
+  ],
+  "method": "Union of complete transfer.recipient and wasm.to queries; each native bank transfer or CW20 transfer/send/mint counted once by tx hash and event index. FeePayoutEvent annotations excluded. Scope is indexed standard native/CW20 receipt events, not a consensus balance replay."
+}

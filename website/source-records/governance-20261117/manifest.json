@@ -1,0 +1,20 @@
+{
+  "captured_at": "2026-11-17T15:42:46.269435+00:00",
+  "scope": "Proposal text, voting status and dates only. Account-identifying proposer fields omitted. Sequential latest-state reads; not a single-height audit.",
+  "records": [
+    {
+      "file": "proposal-4856.json",
+      "url": "https://terra2.tdrsys.com/cosmos/gov/v1/proposals/4856",
+      "sha256": "3c352a0b62d1ff45d0f16388e9e1af2533fe817820fb05809ef7bd53da7a8f6c",
+      "summary_sha256": "cfcf1048aec1a5c2ac1b6ff6e87348f70d44fde1ebf6ed04683c9652425fa2bf",
+      "transformation": "Selected public proposal fields; proposer address omitted for publication privacy."
+    },
+    {
+      "file": "proposal-4857.json",
+      "url": "https://terra2.tdrsys.com/cosmos/gov/v1/proposals/4857",
+      "sha256": "9f4f6fa484b68e7968025920b3b697cff1ca825eadc47116d55e132163e92fb2",
+      "summary_sha256": "5f498e49a8a58f7bc55dc873fdc92a1b19afcfbeb237a84385b3ecb7ce7d1741",
+      "transformation": "Selected public proposal fields; proposer address omitted for publication privacy."
+    }
+  ]
+}

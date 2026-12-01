@@ -1,0 +1,109 @@
+{
+  "primary_query": "execute._contract_address='terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz' AND tx.height<=23748542",
+  "node_reported_transactions": 15046,
+  "failed_transactions": 0,
+  "first_timestamp": "2025-10-28T19:29:46Z",
+  "last_timestamp": "2026-11-14T16:00:57Z",
+  "min_height": 18058345,
+  "max_height": 23748542,
+  "primary_action_counts": {
+    "init_asset": 14,
+    "register_proxy": 14,
+    "update_config": 5,
+    "supply": 5870,
+    "change_collateral": 46,
+    "withdraw": 2523,
+    "borrow": 2188,
+    "repay": 2555,
+    "register_vproxy": 12,
+    "update_efficiency_group": 1,
+    "change_emode": 91,
+    "update_asset": 62,
+    "liquidate": 63,
+    "flash_loan": 1,
+    "callback_flash_loan": 60,
+    "transfer": 2952,
+    "flashloan": 59,
+    "withdraw_reserve": 15
+  },
+  "direct_core_action_rows": 13136,
+  "internal_claim_transfer_rows": 2952,
+  "group_action_usd_at_event": {
+    "identified_protocol_or_role_addresses": {
+      "supply": "364652.457971315802599575",
+      "borrow": "108129.176946489305",
+      "withdraw": "352394.551752039518335180",
+      "repay": "80031.128271330528971802"
+    },
+    "unlabelled": {
+      "supply": "2772803.454781417181866848",
+      "withdraw": "2359620.324294243357215728",
+      "borrow": "1216388.336966486778652377",
+      "repay": "1038376.647053028222678605"
+    },
+    "public_community_daos": {
+      "supply": "204207.432",
+      "withdraw": "33414.539051162078669241"
+    }
+  },
+  "indexer_core_rows": 19036,
+  "indexer_rows_matching_direct_chain_actions": 13031,
+  "indexer_rows_matching_internal_claim_transfers": 5904,
+  "unmatched_indexer_core_rows": 101,
+  "unmatched_primary_core_rows": 105,
+  "method": [
+    "Only successful transaction responses counted. Events taken once from top-level events; logs not counted again.",
+    "Direct action = creda-portfolio/supply, withdraw, borrow or repay emitted by Creda portfolio contract.",
+    "Internal portfolio transfer moves existing supply claims between owner and recipient, without new deposits into Creda.",
+    "Primary USD value is the contract event oracle value at action time, not realized revenue, current value, or fresh-money value.",
+    "Gross action amounts include recycling and routing. Action recipient account or portfolio is not the ultimate owner.",
+    "Archive REST event search is not independent replay of consensus."
+  ],
+  "indexer_rows_matching_direct_chain_actions_after_number_precision_check": 13132,
+  "indexer_amount_precision_difference_rows": 101,
+  "unexplained_indexer_core_rows_after_number_precision_check": 0,
+  "primary_core_rows_missing_from_indexer": 4,
+  "primary_core_missing_rows": [
+    {
+      "key": [
+        "F20DB72C33FF3174730E87047D48246DE46D040EEE0F9D3638BE90BD616DC8EE",
+        "SUPPLY",
+        "terra1alxk3fmhcl0ga80gl9yj9zp3ezjm4sdh8a9l9c",
+        "uluna",
+        "1100000"
+      ],
+      "count": 1
+    },
+    {
+      "key": [
+        "DDE70B3E54513AE09E793E2581D6A885C9C4A15C3199F3D3F923762F24C7F2B5",
+        "WITHDRAW",
+        "terra1alxk3fmhcl0ga80gl9yj9zp3ezjm4sdh8a9l9c",
+        "uluna",
+        "1100000"
+      ],
+      "count": 1
+    },
+    {
+      "key": [
+        "D3C60BE18FF945E34A96C47920767630BAE5588E53A8D9F4CD2923B2A03AC830",
+        "SUPPLY",
+        "terra1alxk3fmhcl0ga80gl9yj9zp3ezjm4sdh8a9l9c",
+        "uluna",
+        "1000000"
+      ],
+      "count": 1
+    },
+    {
+      "key": [
+        "1AE7734F58A18318B30AFAF1E7994E52C70D961955B7E6C2454521CD91AD8763",
+        "WITHDRAW",
+        "terra1alxk3fmhcl0ga80gl9yj9zp3ezjm4sdh8a9l9c",
+        "uluna",
+        "1000000"
+      ],
+      "count": 1
+    }
+  ],
+  "reconciliation_note": "101 raw amount strings differ in the last digits for 18-decimal assets; every such pair has the same transaction, action, portfolio and denomination and converts to the same IEEE-754 float. Primary integer amounts are used in the primary projections. Four tiny LUNA actions on 2 November 2025 are missing from the indexer, totalling 2.1 LUNA supply and 2.1 LUNA withdrawal."
+}

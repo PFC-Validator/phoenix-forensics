@@ -1,0 +1,13 @@
+{
+  "url": "https://gist.github.com/PFC-developer/bced73749ce0f492232e960a9ed40380",
+  "id": "bced73749ce0f492232e960a9ed40380",
+  "visibility": "unlisted",
+  "revision": "782a5e3155c952fad3724aaefab4c2025e727e8d",
+  "files": {
+    "01-overview.md": "98b52b0a45e294a66fedbfdff485455604526d5fd48134bb6fb17c8d6e60b603",
+    "02-removal-and-transition.md": "54c66c0f3b603c75f5d6e8bc5d11c6c0ee751fc7950aedc829c19baec007e6fc",
+    "03-governance-and-accountability.md": "3c7eeb0fd7fbbb9d1539e7bab9b0fb4b8ed71b65f324e2c5fe893a6982383ec4"
+  },
+  "verification": "All three files read back from GitHub and matched local content byte for byte.",
+  "changes": "No additional pre-vote prerequisites; PD acknowledges within seven calendar days and provides documents and implementation response within 21 calendar days, both from passage. No acknowledgement reset or unseen incorporation; post-vote execution and funding safeguards preserved."
+}

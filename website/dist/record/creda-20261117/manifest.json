@@ -1,0 +1,271 @@
+{
+  "publication_date": "2026-11-17",
+  "description": "Public evidence and derived projections for the Creda fund-flow review. Source URLs and capture dates are embedded in the underlying query records; compact projections retain transaction hashes. Raw transaction histories remain outside the website.",
+  "files": [
+    {
+      "file": "active_contract_checks.json",
+      "sha256": "486caadd755f95813538849dab3ba6f442aa7bd6008b4eb2cddb5cea28d0581a",
+      "bytes": 21808
+    },
+    {
+      "file": "board-members.json",
+      "sha256": "6eef338418f08ebff53165d5fef6700aa8f35f484d1e8ec972261abc7eba33d5",
+      "bytes": 736
+    },
+    {
+      "file": "bounded-incoming-summary.json",
+      "sha256": "fe3e98975e3f58569f40b3a2aaf88bff89e04f4cd558904e280c2c4a303888c0",
+      "bytes": 13135
+    },
+    {
+      "file": "creda-wallet-incoming-classified.json",
+      "sha256": "be36cb4e640392f8479ccd2e3d760641b4f4952313abe6f7f0d416078a8736b4",
+      "bytes": 5371
+    },
+    {
+      "file": "dao_labels.json",
+      "sha256": "113ee8bc0b5fc812f7f955d5b953467ea65572cbbb40d6eac1970f2719b5f4c7",
+      "bytes": 1666
+    },
+    {
+      "file": "denom-2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB.json",
+      "sha256": "840392bcb146fe68afb2e313b4097dee1c6e588af0c96c0fef3f90a1033dcf6f",
+      "bytes": 89
+    },
+    {
+      "file": "denom-8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1.json",
+      "sha256": "f219101ff3ccc864eda85e864b62845cebd503fa5ce20c18a73e7ff7d3e27bc9",
+      "bytes": 89
+    },
+    {
+      "file": "denom-E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B.json",
+      "sha256": "8f8515c0f256fd82ab894aa9175c9a6d6c113ddc3cc6a54749ec945b71456814",
+      "bytes": 132
+    },
+    {
+      "file": "eris-multisig-voters-source.json",
+      "sha256": "94e44783848838949e268489492f62e80e5791a436139794431a1791fa5bd7cc",
+      "bytes": 327
+    },
+    {
+      "file": "eris-multisig-voters.json",
+      "sha256": "7f0a2b05a74da4c2a7992b6e929fe27542bcf214e5cc0ec4c32dd59b73522456",
+      "bytes": 551
+    },
+    {
+      "file": "fee-direct-sends.json",
+      "sha256": "a4820b64dbf0ae813290b1d9d9bc4ca56da4b6a63c8f50007bd63b589b6aa2c2",
+      "bytes": 62097
+    },
+    {
+      "file": "fee-incoming-window.json",
+      "sha256": "75712f4709f2943856763a32c7006293c2bc1d1d063b1488cfe4e3a476c09bfc",
+      "bytes": 1669930
+    },
+    {
+      "file": "fee-outgoing-by-recipient.json",
+      "sha256": "e920e14be1e726392ec01a1790d51aa8b40b9bdc6f75221d4c7b7fcec1b95d30",
+      "bytes": 92568
+    },
+    {
+      "file": "fee-outgoing-events.json",
+      "sha256": "2facf4075fbad4f66225c5895f60e0e6ba0af5ccefa815c27866db3f503caf1e",
+      "bytes": 774154
+    },
+    {
+      "file": "fee-research-summary.json",
+      "sha256": "a30bad4a78efa3b833e0859ecded9cce8d0b1bc3b1dd743920cd052b2cbdf092",
+      "bytes": 35262
+    },
+    {
+      "file": "full-contract-fee-receipts.json",
+      "sha256": "01402d7f12a2800a175d07fe0f63cda5cbf81d8a0616890b2a4598861c98cb80",
+      "bytes": 105942
+    },
+    {
+      "file": "full-contract-fee-reconciliation.json",
+      "sha256": "d163f22f3024e4431085f14b230e675777ebd9c8da979d1159e1ed7b2f7cf9ee",
+      "bytes": 3597
+    },
+    {
+      "file": "history_manifest.json",
+      "sha256": "69d36408c06e7d587ad4e48e8e150357e1ab94550aa174480ec91da0afeb27e7",
+      "bytes": 2532
+    },
+    {
+      "file": "incoming-window-manifest.json",
+      "sha256": "ad13101172982a1310c2608e6f777ad548dcd1f1e9623d93d93dd3b80d20f198",
+      "bytes": 10081
+    },
+    {
+      "file": "indexer.meta.json",
+      "sha256": "2d24364e14941ceda454d383820276366d1a074a65740652bfe92090436adde9",
+      "bytes": 506
+    },
+    {
+      "file": "indexer.txt",
+      "sha256": "61bd800e28368be476b5135404965ed7df1a3924594bc6ac1b3f4ac449bad15e",
+      "bytes": 128992
+    },
+    {
+      "file": "liquidity-label-evidence.json",
+      "sha256": "1ca74e45a3c5952cd866a08b14d08126d7a23b5f6fd3f8e18064535b2e7cd8ce",
+      "bytes": 6238
+    },
+    {
+      "file": "liquidity-portfolios.json",
+      "sha256": "2e0512a7021525c9b1e5d13fb9a3919c58a9da095a6a288e6ea618f6c2ec22d0",
+      "bytes": 313607
+    },
+    {
+      "file": "liquidity-summary.json",
+      "sha256": "c164a6cc6118b3ac594d3b2738b3b7aac559b81bf0f739ca99ed39ddeabf81cc",
+      "bytes": 13290
+    },
+    {
+      "file": "live-creda-metrics.json",
+      "sha256": "477f003860f50ffbc5dbdd4baf47dd96d65d9046db23ce87bbd37ec7668ff083",
+      "bytes": 36862
+    },
+    {
+      "file": "live-creda-roles.json",
+      "sha256": "ba3dfd45bd9c366d7f79ebf66714c29d4b0f7d798468251b16bc1d4225600f6c",
+      "bytes": 738
+    },
+    {
+      "file": "live-creda-state.json",
+      "sha256": "33cc6912e0ee16549abb15cd9340a17e733120f5c5810d5ab6be4c27fe454ecf",
+      "bytes": 1953
+    },
+    {
+      "file": "live-eris-hub-config.json",
+      "sha256": "f267d3c26c77b32fd697e95e0a3fff6c0ed7ebcfb432e86a53a508d2d159e986",
+      "bytes": 2132
+    },
+    {
+      "file": "live-module-accounts.json",
+      "sha256": "034dc10ad674468e703f560858a3e7123114c51aff93852f7c99ed61a41d33de",
+      "bytes": 5095
+    },
+    {
+      "file": "live-tla-roles.json",
+      "sha256": "7edee82c639d5951e6c1153eebbf8d63072b757cc0a8d34ccc41175c9fa2ac7f",
+      "bytes": 2771
+    },
+    {
+      "file": "live-treasury-config.json",
+      "sha256": "1701afdf7c1349be3bccda2a1c0a382615518ec9bf2aa2b93825d28ba6b181c1",
+      "bytes": 1244
+    },
+    {
+      "file": "metrics.meta.json",
+      "sha256": "e80dcaec12d6a0019f29ffda0560643ea5e704de2d3bcc836a36eadf97064231",
+      "bytes": 625
+    },
+    {
+      "file": "metrics.txt",
+      "sha256": "c879fac0327564e46e1fde683209d89f13398a57c7bb7588fb6105129a3dd65e",
+      "bytes": 23935
+    },
+    {
+      "file": "noble-example-ack.json",
+      "sha256": "ded1b928ac8e9dd350ce76af2ee07aaa9fd4f70e8dcb744cda37521a31eb6a8b",
+      "bytes": 43408
+    },
+    {
+      "file": "outgoing-sender-history.csv",
+      "sha256": "82070326f6c7e94982457b8c79ccd563c375dc9f6649eaf506d0809689996402",
+      "bytes": 658938
+    },
+    {
+      "file": "primary-claim-transfers.json.gz",
+      "sha256": "5bd32b18e5dc6426e01db26165afa21a07347e7b492617af7d4711435931aef2",
+      "bytes": 533409
+    },
+    {
+      "file": "primary-events.json.gz",
+      "sha256": "dd6beec3fd5840f4e4dde95c13ef6b4217f36993275c2f60ce30710a82e29867",
+      "bytes": 2440372
+    },
+    {
+      "file": "primary-flow-assets.json",
+      "sha256": "3896f3f2dd4131fe78fd857b70e1aba6dbdb500e27180e5e82d60c7d603e7612",
+      "bytes": 21825
+    },
+    {
+      "file": "primary-flow-groups.json",
+      "sha256": "80d4e23df0c0077659660edbc5892c404c8fad071bbd41898355f969a145eb16",
+      "bytes": 2802
+    },
+    {
+      "file": "primary-history-other-actions.json",
+      "sha256": "f554ad61912a04f8add2838bad3fb191c6d237d12ea9b5d950e409d4318a9e4b",
+      "bytes": 338679
+    },
+    {
+      "file": "primary-history-portfolio-asset-flows.json",
+      "sha256": "9c52a3480cf533496a1eba6fb371984e16881990048790c20f26023f980884ab",
+      "bytes": 560092
+    },
+    {
+      "file": "primary-history-summary.json",
+      "sha256": "ebd6df7b36f8950dba44885dab996dc71bdee38f7b8d8eac34fa7f79e146adb7",
+      "bytes": 4054
+    },
+    {
+      "file": "primary-internal-claim-transfer-routes.json",
+      "sha256": "e9a7c0931b01d97986b9afc03122e41dfd63a74a3f9c7134cde2e14862441096",
+      "bytes": 63136
+    },
+    {
+      "file": "report.json",
+      "sha256": "01c5e23ddb8e99bb85527f768f6f2a5f20c7e1d5be641905c684731e01779c6a",
+      "bytes": 465036
+    },
+    {
+      "file": "selected-transaction-evidence.json",
+      "sha256": "a72e67cc9ed917c05348433f847b845473c7f834bf42135a0f05c4c78f0061cf",
+      "bytes": 1284198
+    },
+    {
+      "file": "take_owner.json",
+      "sha256": "3b10ad86ca14ab1a6c5a4b5e7c030d814bd057529921278ff30421a36bae5227",
+      "bytes": 135
+    },
+    {
+      "file": "take_owner.meta.json",
+      "sha256": "02c2439a1cc0ea699636d20d13a173ba9613ea330a9a66fda74f0d3a27ef4e29",
+      "bytes": 604
+    },
+    {
+      "file": "take_roles.json",
+      "sha256": "ab398d9155cb895bd584a35519607d2bda13a610ac0e866077bfe0750dfd7217",
+      "bytes": 434
+    },
+    {
+      "file": "take_roles.meta.json",
+      "sha256": "fa37b1d2d15ebe728546efb800c84ef3c2ec0d3f3ffedc2727a78ad86f33a464",
+      "bytes": 608
+    },
+    {
+      "file": "thinktank-members.json",
+      "sha256": "88e94a76b0ce4f7b065e628a5700dd142d6835ef6f4f2c506727bf4db23dfa4f",
+      "bytes": 950
+    },
+    {
+      "file": "token-info-terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct.json",
+      "sha256": "de0a3f14beea74585c8ae5f134904d8dce5e1e3cc6696e1b7601e801bb97bec9",
+      "bytes": 136
+    },
+    {
+      "file": "token-info-terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490.json",
+      "sha256": "a33dbe1e2274f5db3cbf432a40c9cf284bc30c1157a0be56a3a34c82aa28d62e",
+      "bytes": 135
+    },
+    {
+      "file": "treasury-route.json",
+      "sha256": "6c3c6652d34e154589f16beaab0faf330541e5956a09b85ee63e6198498de96d",
+      "bytes": 421410
+    }
+  ]
+}

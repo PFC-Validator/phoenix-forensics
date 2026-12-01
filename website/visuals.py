@@ -1,6 +1,8 @@
 """Evidence figures for the Holder briefing; static meaning precedes enhancement."""
 from pathlib import Path
 from html import escape
+from decimal import Decimal
+from datetime import datetime
 import re
 
 ROOT=Path(__file__).parent
@@ -131,3 +133,136 @@ def handover_timeline(terms, record):
     ]
     rows = ''.join(f'<li><span class="handover-date">{date}</span><div><h3>{title}</h3><p>{body}</p><a href="{url}">Read the record<span class="visually-hidden">: {date}</span></a></div></li>' for date,title,body,url in events)
     return '<figure class="handover-timeline"><figcaption>From the original commitment to the current record</figcaption><ol>'+rows+'</ol><p class="note">Selected events in chronological order; spacing does not represent elapsed time.</p></figure>'
+
+
+def roar_timeline(events):
+    """An ordered transaction trace with a visual break before the ballot."""
+    rows = []
+    for event, amount, title, detail in events:
+        stamp = event['time_utc']
+        day = datetime.fromisoformat(stamp.removesuffix('Z')).strftime('%d %b').lstrip('0')
+        mark = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="5"/></svg>'
+        rows.append(f'''<li>
+          <span class="roar-timeline-marker">{mark}</span>
+          <time datetime="{escape(stamp)}">{day} · {stamp[11:19]}</time>
+          <strong class="roar-timeline-amount">{escape(amount)}</strong>
+          <a href="https://www.mintscan.io/terra/tx/{escape(event['hash'])}">{escape(title)}<span class="visually-hidden"> transaction</span></a>
+          <span class="roar-timeline-detail">{escape(detail)}</span>
+        </li>''')
+    return f'''<figure class="roar-timeline">
+      <figcaption>The loan, purchase, stake and vote</figcaption>
+      <ol>{''.join(rows)}</ol>
+      <p class="note">Times in UTC. Spacing is schematic. The dashed line marks the gap before the ballot.</p>
+    </figure>'''
+
+
+def roar_tally_figure(tally):
+    """Compare the recorded and adjusted tally on a shared zero-based scale."""
+    yes = Decimal(tally['a37_yes'])
+    no = Decimal(tally['a37_no'])
+    adjusted = Decimal(tally['a37_no_minus_purchased_roar'])
+    scale = Decimal('4500000000')
+    billion = Decimal('1000000000')
+
+    def bar(choice, value, funded=Decimal(0)):
+        base_width = (value - funded) * 100 / scale
+        funded_width = funded * 100 / scale
+        return f'''<div class="roar-bar">
+          <div class="roar-bar-label"><span>{choice}</span><strong>{value / billion:.3f}B</strong></div>
+          <div class="roar-bar-track" aria-hidden="true">
+            <span class="roar-bar-base" style="width:{base_width:.5f}%"></span>
+            <span class="roar-bar-funded" style="width:{funded_width:.5f}%"></span>
+          </div>
+        </div>'''
+
+    return f'''<figure class="roar-tally">
+      <figcaption>A37 voting weight in billions of ROAR</figcaption>
+      <div class="roar-tally-grid">
+        <div><h3>Recorded tally</h3>{bar('YES', yes)}{bar('NO', no, no - adjusted)}</div>
+        <div><h3>Without the Creda-funded ROAR</h3>{bar('YES', yes)}{bar('NO', adjusted)}</div>
+      </div>
+      <div class="roar-tally-key"><span aria-hidden="true"></span>ROAR purchased with the Creda loan</div>
+      <p class="note">Shared scale from 0 to 4.5B ROAR. The second tally holds every other ballot fixed.</p>
+    </figure>'''
+
+
+# Creda fund-flow topology. Shared node model also drives the printable report.
+def creda_flow_model(kind, mobile=False):
+    if kind == 'liquidity':
+        title = 'Capital into Creda, and the ways it leaves'
+        desc = 'Direct deposits enter Creda. TLA and Board DAO also hold transferred claims, which add no new liquidity. Withdrawals, borrowing and protocol fees are separate exits.'
+        left = [('Liquidity Alliance DAO', 'Treasury-funded liquidity'), ('Other labelled suppliers', 'Direct deposits by role wallets'), ('Unlabelled portfolios', 'Addresses without a verified role')]
+        center = ('Creda lending markets', 'Deposits remain portfolio claims')
+        right = [('Withdrawals', 'Return of supplied assets'), ('Borrowing', 'Loan proceeds; debt remains'), ('Protocol fees', 'Reserves and liquidation fees')]
+    else:
+        title = 'One fee wallet, several sources and uses'
+        desc = 'Creda reserves, other protocol fees and non-revenue receipts mix in one wallet before payments, transfers and protocol operations.'
+        left = [('Creda protocol fees', 'Reserves and liquidation fees'), ('Other protocol fees', 'Staking fees and chain fee-share'), ('Other receipts', 'Loans, swaps and redemptions')]
+        center = ('Fee wallet: terra1rggg…', 'Mixed funds; no source earmark')
+        right = [('Labelled wallets', 'Public roles where evidenced'), ('Unlabelled wallets', 'Terra and cross-chain addresses'), ('Protocol operations', 'Repayments, swaps and deposits')]
+    nodes=[]
+    if mobile:
+        for i,(name,note) in enumerate(left): nodes.append(dict(x=48,y=20+104*i,w=208,h=80,name=name,note=note))
+        nodes.append(dict(x=48,y=396,w=208,h=80,name=center[0],note=center[1],focal=True))
+        for i,(name,note) in enumerate(right): nodes.append(dict(x=48,y=556+104*i,w=208,h=80,name=name,note=note))
+        edges=[]
+        for i in range(3): edges.append([(256,60+104*i),(304-16*i,60+104*i),(304-16*i,448-16*i),(256,448-16*i)])
+        for i in range(3): edges.append([(48,448-16*i),(32-12*i,448-16*i),(32-12*i,596+104*i),(48,596+104*i)])
+        return dict(kind=kind,title=title,desc=desc,width=320,height=912,nodes=nodes,edges=edges,legend_y=880)
+    for i,(name,note) in enumerate(left): nodes.append(dict(x=16,y=28+132*i,w=248,h=88,name=name,note=note))
+    nodes.append(dict(x=360,y=160,w=240,h=104,name=center[0],note=center[1],focal=True))
+    for i,(name,note) in enumerate(right): nodes.append(dict(x=696,y=28+132*i,w=248,h=88,name=name,note=note))
+    edges=[]
+    for i in range(3): edges.append([(264,72+132*i),(332-16*i,72+132*i),(332-16*i,184+24*i),(360,184+24*i)])
+    for i in range(3): edges.append([(600,184+24*i),(628+16*i,184+24*i),(628+16*i,72+132*i),(696,72+132*i)])
+    return dict(kind=kind,title=title,desc=desc,width=960,height=480,nodes=nodes,edges=edges,legend_y=436)
+
+
+def creda_flow_svg(kind, mobile=False):
+    from html import escape
+    import textwrap
+    m=creda_flow_model(kind,mobile);slug='creda-'+kind+('-mobile' if mobile else '-wide')
+    svg=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {m["width"]} {m["height"]}" role="img" aria-labelledby="{slug}-title {slug}-desc"><title id="{slug}-title">{escape(m["title"])}</title><desc id="{slug}-desc">{escape(m["desc"])}</desc>']
+    svg.append(f'<defs><marker id="{slug}-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#526459"/></marker></defs>')
+    svg.append(f'<rect width="{m["width"]}" height="{m["height"]}" fill="#f5f8f6"/>')
+    for points in m['edges']:
+        # Rounded orthogonal bends; zero-length collinear legs collapse safely.
+        clean=[]
+        for pt in points:
+            if not clean or pt!=clean[-1]:clean.append(pt)
+        path=f'M{clean[0][0]} {clean[0][1]}'
+        for i in range(1,len(clean)-1):
+            a,b,c=clean[i-1],clean[i],clean[i+1]
+            if a[0]==b[0]==c[0] or a[1]==b[1]==c[1]:path+=f'L{b[0]} {b[1]}';continue
+            r=min(8,abs(b[0]-a[0])+abs(b[1]-a[1]),abs(c[0]-b[0])+abs(c[1]-b[1]))
+            def toward(p,q,r):
+                d=abs(q[0]-p[0])+abs(q[1]-p[1]);return (p[0]+(q[0]-p[0])*r/d,p[1]+(q[1]-p[1])*r/d)
+            t1=toward(b,a,r);t2=toward(b,c,r)
+            path+=f'L{t1[0]} {t1[1]}Q{b[0]} {b[1]} {t2[0]} {t2[1]}'
+        path+=f'L{clean[-1][0]} {clean[-1][1]}'
+        svg.append(f'<path d="{path}" fill="none" stroke="#526459" stroke-width="1.5" marker-end="url(#{slug}-arrow)"/>')
+    for n in m['nodes']:
+        fill='#e9f1ed' if n.get('focal') else '#ffffff';stroke='#28654f' if n.get('focal') else '#91a59a'
+        svg.append(f'<rect x="{n["x"]}" y="{n["y"]}" width="{n["w"]}" height="{n["h"]}" rx="6" fill="{fill}" stroke="{stroke}"/>')
+        for j,line in enumerate(textwrap.wrap(n['name'],25 if mobile else 30)):
+            svg.append(f'<text x="{n["x"]+16}" y="{n["y"]+29+j*19}" font-family="Public Sans, sans-serif" font-size="{14 if mobile else 16}" font-weight="600" fill="#203e35">{escape(line)}</text>')
+        for j,line in enumerate(textwrap.wrap(n['note'],30 if mobile else 35)):
+            svg.append(f'<text x="{n["x"]+16}" y="{n["y"]+57+j*16}" font-family="Source Sans 3, sans-serif" font-size="{12 if mobile else 14}" fill="#526459">{escape(line)}</text>')
+    legend='Arrows show routes, not amounts.' if mobile else 'Arrows show transfer routes, not proportional amounts. Tables distinguish deposits, loans and fees.'
+    svg.append(f'<text x="16" y="{m["legend_y"]}" font-family="Source Sans 3, sans-serif" font-size="{13 if mobile else 16}" fill="#526459">{legend}</text></svg>')
+    return ''.join(svg)
+
+
+def creda_flow_figure(kind):
+    m=creda_flow_model(kind)
+    return f'<figure class="creda-flow"><figcaption>{m["title"]}</figcaption><div class="creda-flow-wide">{creda_flow_svg(kind)}</div><div class="creda-flow-mobile">{creda_flow_svg(kind,True)}</div><p>{m["desc"]}</p></figure>'
+
+
+def write_creda_diagrams(dist):
+    from pathlib import Path
+    # Standalone exports use system fallbacks and need no network or external font assets.
+    fontcss=''
+    for kind in ['liquidity','fees']:
+        css='body{margin:0;background:#fff;color:#203e35;font-family:Source Sans 3,sans-serif}main{max-width:1000px;margin:auto;padding:24px}h1{font:600 28px Public Sans,sans-serif}.creda-flow{margin:0}.creda-flow figcaption{display:none}.creda-flow-wide{overflow-x:auto}.creda-flow-wide svg{min-width:960px;width:100%}.creda-flow-mobile{display:none}p{line-height:1.5}@media(max-width:700px){.creda-flow-wide{display:none}.creda-flow-mobile{display:block;overflow-x:auto}.creda-flow-mobile svg{min-width:320px;width:100%;max-width:400px}}'
+        html=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{creda_flow_model(kind)["title"]}</title><style>{fontcss}{css}</style></head><body><main><h1>{creda_flow_model(kind)["title"]}</h1>{creda_flow_figure(kind)}</main></body></html>'
+        (Path(dist)/'diagrams'/('creda-'+kind+'.html')).write_text(html)

@@ -1,0 +1,5 @@
+{
+  "url": "https://terra-phoenix-api.highstakes.ch/cosmos/gov/v1/proposals?pagination.limit=30&pagination.reverse=true",
+  "retrieved_at": "2026-11-14T00:13:42.323159+00:00",
+  "sha256": "620cc268149e6e6d3133bad07eb3499db8c97e022df5fbc3949c9a2068ac5868"
+}

@@ -1,0 +1,184 @@
+[
+  {
+    "file": "incoming-window-page-01.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=1&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:33:38.861242+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-02.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=2&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:33:42.506475+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-03.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=3&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:33:46.284486+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-04.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=4&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:33:49.633709+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-05.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=5&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:33:53.426935+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-06.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=6&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:33:56.826732+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-07.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=7&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:00.414169+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-08.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=8&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:04.150216+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-09.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=9&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:07.527872+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-10.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=10&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:11.284124+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-11.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=11&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:14.762740+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-12.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=12&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:18.645058+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-13.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=13&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:23.170990+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-14.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=14&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:26.698288+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-15.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=15&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:31.098233+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-16.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=16&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:34.261194+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-17.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=17&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:37.995522+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-18.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=18&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:41.857940+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-19.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=19&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:45.792346+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-20.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=20&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:49.639967+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-21.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=21&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:52.917177+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-22.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=22&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:34:56.520247+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-23.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=23&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:35:00.192964+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-24.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=24&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:35:03.483440+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-25.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=25&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:35:07.133421+00:00",
+    "tx_count": 100,
+    "total": "2528"
+  },
+  {
+    "file": "incoming-window-page-26.json.gz",
+    "url": "http://15.204.43.42:1317/cosmos/tx/v1beta1/txs?query=transfer.recipient%3D%27terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa%27+AND+tx.height%3E%3D23700000+AND+tx.height%3C%3D23748542&limit=100&page=26&order_by=ORDER_BY_ASC",
+    "retrieved_at": "2026-11-17T18:35:10.833379+00:00",
+    "tx_count": 28,
+    "total": "2528"
+  }
+]

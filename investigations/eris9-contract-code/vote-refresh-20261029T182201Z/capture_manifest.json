@@ -1,0 +1,72 @@
+[
+  {
+    "file": "block_before.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/latest",
+    "captured_at": "2026-10-29T18:22:02.177985+00:00",
+    "sha256": "2904ce93b227f608a86fe36a81ab9113d7f15436b25c5d66314097e598f0f6af",
+    "response_height": null
+  },
+  {
+    "file": "proposal.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/gov/v1/proposals/4853",
+    "captured_at": "2026-10-29T18:22:02.683205+00:00",
+    "sha256": "1ed7e3e4849662c7ee0a97ff68236cc683aef5ff058f924e6bc2da4bb2768616",
+    "response_height": null
+  },
+  {
+    "file": "tally.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/gov/v1/proposals/4853/tally",
+    "captured_at": "2026-10-29T18:22:03.188919+00:00",
+    "sha256": "428b26092db38276936a5a854f3ed9273ba4c38bb5f9f336736f349ef172ffb5",
+    "response_height": null
+  },
+  {
+    "file": "votes.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/gov/v1/proposals/4853/votes?pagination.limit=1000",
+    "captured_at": "2026-10-29T18:22:03.867927+00:00",
+    "sha256": "4f00be38d6031217433908e2338e381e7df3ff4eb7b24a1e764ddeac1a2bef2b",
+    "response_height": null
+  },
+  {
+    "file": "hub_delegations.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/staking/v1beta1/delegations/terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk?pagination.limit=1000",
+    "captured_at": "2026-10-29T18:22:04.362518+00:00",
+    "sha256": "e3bfbe398ff775c7d65fd7bf86ab6e9d38befc6a71140b3786ff0081e95a2fd7",
+    "response_height": null
+  },
+  {
+    "file": "validators.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/staking/v1beta1/validators?pagination.limit=1000",
+    "captured_at": "2026-10-29T18:22:05.394163+00:00",
+    "sha256": "a22cc295086b955f49b25e763a221eeeb2a0fada87d5ee8a38ac2010920db286",
+    "response_height": null
+  },
+  {
+    "file": "parameters.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/gov/v1/params/tallying",
+    "captured_at": "2026-10-29T18:22:05.888956+00:00",
+    "sha256": "09a27cdc495d56ab136d3286cb2a5577df656990ddc95c338390c563fcc6fb3d",
+    "response_height": null
+  },
+  {
+    "file": "pool.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/staking/v1beta1/pool",
+    "captured_at": "2026-10-29T18:22:06.388671+00:00",
+    "sha256": "e11a1f8acbb13969031b8068bb8774e756a4b450af4195e53105a9faed3c6399",
+    "response_height": null
+  },
+  {
+    "file": "active_gauge.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmwasm/wasm/v1/contract/terra1z0cxlq62a9dsjhz7g7hhgpuplcl32c0qeckhm9jyggln0rxq6z8syesq8j/smart/eyJhY3RpdmVfcHJvcHMiOnt9fQ==",
+    "captured_at": "2026-10-29T18:22:06.924432+00:00",
+    "sha256": "02599783be7987d5bc941a2c31bfe53a3c677595c286ab1fba2ce2f2c2e9cceb",
+    "response_height": null
+  },
+  {
+    "file": "block_after.json",
+    "url": "https://terra-phoenix-api.highstakes.ch/cosmos/base/tendermint/v1beta1/blocks/latest",
+    "captured_at": "2026-10-29T18:22:07.657805+00:00",
+    "sha256": "0e9a060b0bc3e5e6f1384d983b6d7ffd78b41818d7c54a4334f7af697d7f2b1a",
+    "response_height": null
+  }
+]

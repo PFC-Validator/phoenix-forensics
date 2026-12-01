@@ -1,0 +1,330 @@
+
+POST 1 | 0xPhilipp | 2026-10-16T01:55:56.411Z | edited 2026-10-23T02:20:07.308Z
+    Why I am submitting this proposal  
+ In June 2024, when Terraform Labs announced it was winding down, a small group of us asked the Terra community to trust that Terra could continue without a Labs company. The Phoenix Foundation was created to help secure the chain, support builders and keep the ecosystem moving forward. I still believe strongly in that mission. 
+ As part of my role within the Foundation, I am responsible for strategic leadership and organizational oversight. That includes helping ensure that the Foundation remains capable of carrying out its mandate and that its Directors remain accountable for the responsibilities entrusted to them. Where serious questions of governance or accountability can no longer be resolved internally, I consider it part of that responsibility to escalate the matter to Terra Governance. 
+    The issue  
+ The Phoenix Foundation currently has four Stewardship Directors. Proposal A272, concerning the continued membership of one Director, has resulted in a 2–2 deadlock. The serious concerns behind that proposal relate to strategic alignment, governance procedures, contribution and accountability, risk management and Director-level trust. 
+ Those concerns are disputed, and this proposal does not ask Terra Governance to decide who is right. 
+ The immediate problem is that the Stewardship is evenly divided on a question concerning its own composition as a result of these serious concerns and cannot resolve it internally. A governing body also needs a credible mechanism to hold its members accountable when serious concerns arise. Without one, accountability effectively ends wherever an internal deadlock begins. 
+    Proposed solution  
+ The Phoenix Foundation Bylaws provide for the appointment of an independent Emergency Supervisor in circumstances where the Foundation’s governing bodies become unable to properly perform their responsibilities. I believe this is the appropriate mechanism here. 
+ The Supervisor should review the circumstances and issues leading to A272, hear from all four Directors, examine the relevant internal records and independently determine how the situation should be resolved. This may include concluding that a change to the Stewardship is necessary, or that it is not. Both outcomes must remain possible. 
+ The appointment should be strictly temporary and limited to this specific matter, with a maximum term of  four weeks from acceptance of the appointment  unless Terra Governance explicitly approves an extension. 
+ I am directly involved in the current dispute and supported A272. For that reason, I am not asking Terra Governance to accept my assessment of the matter. I am asking for an independent process capable of reaching a conclusion where the Stewardship itself cannot, and I will accept the outcome of that process even if I disagree with it. 
+    Selecting the Emergency Supervisor  
+ The Emergency Supervisor should be chosen by the Terra community rather than by either side of the dispute. Candidates should be discussed openly before the final governance proposal is submitted. 
+ Any candidate should meet the following conditions: 
+ 
+ 
+ no current or past financial relationship with the Phoenix Foundation, any Director, or any team affiliated with a Director; 
+ 
+ 
+ no pending or prior application for Foundation funding; 
+ 
+ 
+ no current or recent role in Terra governance, the Stewardship or the Veto-Multisig; 
+ 
+ 
+ no public position taken on A272 or the underlying dispute; 
+ 
+ 
+ no personal or professional relationship with any of the four Directors that could reasonably be seen as compromising impartiality; 
+ 
+ 
+ ideally, prior experience using Terra and familiarity with the ecosystem. 
+ 
+ 
+ Two potential candidates raised: 
+ 
+ 
+  Ray Raspberry  — long-term Terra community member, on-chain researcher and investigator. 
+ 
+ 
+  Martin  — long-term Terra community member, Canadian lawyer and significant DeFi liquidity provider. 
+ 
+ 
+ Both have been acknowledged as potential candidates by three of the four current Stewardship Directors. This should not be understood as a predetermined appointment or endorsement. The candidates are presented for community discussion, and additional candidates may be proposed. 
+    Proposed Governance Action  
+ By Emergency System Governance Process, Terra Governance is asked to: 
+ 
+ 
+  Recognize  the serious Stewardship dysfunction underlying Proposal A272, and the resulting inability to resolve these issues internally (2-2), as an Adverse Event under the Phoenix Foundation Bylaws. 
+ 
+ 
+  Appoint  the Emergency Supervisor selected following community discussion under Article 2.6.1. 
+ 
+ 
+  Instruct  the Emergency Supervisor under Article 2.6.3 to investigate the Adverse Event, hear from all four Directors, review the relevant records, the conduct of any Director where relevant and determine how it should be resolved. 
+ 
+ 
+  Confirm  that the Emergency Supervisor may exercise the powers available under Article 2.4.5.4, including instructing the removal of a Stewardship Multisig Member where the Supervisor determines that this is necessary or desirable to resolve the Adverse Event. 
+ 
+ 
+  Limit the appointment  to a maximum of  four weeks from the Supervisor’s written acceptance , unless Terra Governance explicitly approves an extension. The written acceptance will need to include a statement of independence. 
+ 
+ 
+  Set compensation  for the Emergency Supervisor under Article 2.6.6 at an amount of  up to USD 10,000 , to be determined in the final governance proposal and paid from Foundation funds. 
+ 
+ 
+    Appendices  
+ 
+ 
+ A.  Phoenix Directive  
+ 
+ 
+ B.  Phoenix Foundation Bylaws  
+ 
+ 
+ C.  Proposal A272  and Stewardship voting record: 
+ 
+ 
+ Philipp: Yes 
+ 
+ 
+ MB: Yes 
+ 
+ 
+ Rose: No 
+ 
+ 
+ Vini: Did not vote 
+ 
+ 
+ 
+ 
+ The Stewardship has reached a question it cannot resolve internally. Rather than asking Terra Governance to take sides, I believe the fairest approach is to let the community appoint an independent person, give that person access to the full facts and allow them to reach a decision. 
+
+
+POST 2 | HighStakes | 2026-10-16T04:13:32.262Z | edited 2026-10-16T04:13:32.262Z
+ Another potential candidate for the position of emergency supervisor would be Grace Yuh from CLK. We’ve seen that she is pretty thorough in her investigations and I believe she’d be very qualified in this instance. 
+ (Don’t know if she matches the other criteria regarding the absence of relationship with any of the directors) 
+
+
+POST 3 | vini | 2026-10-16T07:52:46.424Z | edited 2026-10-16T07:52:46.424Z
+ Thanks Philipp for putting this to the community. I agree that Terra governance should have the final say, and I welcome an independent review. The independence criteria in your post are good, and I’d support them for any appointment. A few facts are missing, though, and they matter for how the community might vote. 
+  1. A272 was more than a removal.  It had two messages: removing me from the member group, and changing the PF DAO threshold to 60%. After the removal that means 2 of 3, so two directors could pass anything on their own. Community can check it here:  Phoenix DAOs  
+  2. One failed vote is not a “persistent deadlock”.  Since A272, the board has passed 10 of 11 proposals (A273 to A283): payments, including monthly salaries for the other 3 directors (there has not yet been one for me deliberately by Phillip), liquidity moves and asset-staking updates, most of them proposed by Philipp and approved with/including my vote. The Foundation is functional. A proposal that didn’t reach the threshold simply failed. That is how a 3-of-4 board is meant to work. 
+  3. Item 4 asks community to interpret conflicting bylaws.  Art. 2.6.2 says the Emergency Supervisor “shall not have any authority to remove, replace, or direct the decision-making of the BORG, the Board”. Art. 2.4.5.4 says directors should facilitate a removal if a Supervisor instructs one. These two contradict each other. An emergency governance vote is not the right place to settle that, and certainly not by granting the removal power in advance. 
+  4. The bylaws already provide a standing referee that PF has never appointed.  Art. 2.5.1: “The BORG shall at all times have a supervisor… able and willing to supervise the management of the BORG.” The Emergency Supervisor in Art. 2.6.1 is described as an “additional” Supervisor. Before declaring an emergency, the board should appoint the permanent Supervisor the bylaws require. One of the candidates in this thread could fill that role, with the same independence criteria. 
+  On candidates , two suggestions in the spirit of Philipp’s criteria. First, every candidate should publicly disclose any personal or professional relationship with any of the four directors before a vote. Second, the Emergency Supervisor’s powers in Art. 2.6.2 are mainly legal (investigating, holding parties liable, bringing claims under  bylaws), so legal or governance expertise should come first than Terra familiarity. Art. 2.6.1 allows “one or more” Supervisors, so a pair (one legal/governance expert, one experienced Terra community member, both independent) would balance the two. 
+  To Conclude:  The community should be aware of context and what they are voting. If the community wants to decide who sits on the board, I’d accept a direct, transparent Terra governance vote on that question, rather than an emergency process built around one disputed vote. 
+ I remain committed to address any questions the community might have to this or any matter related to Terra. 
+ Thank you, Vini 
+
+
+POST 4 | 0xPhilipp | 2026-10-16T08:03:35.725Z | edited 2026-10-16T08:03:35.725Z
+ Grace Yuh does not meet the independence criteria. 
+ 
+ She is part of the leadership of another chain, 
+ I have prior AADAO-related history with her, 
+ and PF has ongoing strategic discussions related to Cosmos Labs. 
+ 
+
+
+POST 5 | 0xPhilipp | 2026-10-16T08:28:11.643Z | edited 2026-10-16T08:33:21.769Z
+ A272 was clear: a removal necessarily will always come with a move to 2-of-3 so one remaining Director could not unilaterally veto the Foundation, bylaws and the foundation board explicitly states that the majority decides. Routine payments passing afterwards do not erase a 2-2 deadlock on a fundamental Stewardship issue. The Bylaws are also not contradictory: the Emergency Supervisor cannot directly remove a Director, but can instruct Stewardship to facilitate removal. And the missing standing Supervisor is a separate governance issue, not a reason the Emergency Supervisor process suddenly cannot be used. 
+ This is again a diversion into procedure instead of addressing why the proposal exists. 
+ Community members and validators should read the actual substance and consider the risks Terra has been exposed to. While I have repeatedly been the one identifying problems, escalating them and putting out fires, serious security risks have been downplayed to the point where Terra came dangerously close to catastrophic liquidity loss. 
+ That is what this is about: mandate, contribution, governance, security judgment, trust and accountability. Not procedural word games. 
+ I will not accept potential legal exposure arising from potentially negligent conduct by another Director. When someone downplays existential security risks while questioning whether Terra should even remain focused on DeFi, I genuinely have to wonder whether you even hold meaningful assets on Terra yourself. 
+ And this is exactly why Terra Governance is being asked to appoint an independent Emergency Supervisor: not to accept my version of events, but to review the internal discussions, speak with all four Directors, assess the facts independently and determine how the Adverse Event should be resolved. The proposal explicitly leaves both outcomes open. 
+
+
+POST 6 | Vegas | 2026-10-16T10:15:39.694Z | edited 2026-10-16T10:15:39.694Z
+ Having considered the discussion and the relevant provisions of the bylaws, I believe the community should reconsider whether appointing a single Emergency Supervisor is the most appropriate approach, given the seriousness of the situation and the potential consequences of this appointment. 
+ Article 2.6.1 expressly allows for the appointment of one or more Emergency Supervisors. I therefore believe the proposal should be amended to provide for  at least three genuinely independent Emergency Supervisors , rather than placing such significant responsibility and influence in the hands of one individual. 
+ This is an important decision for the Foundation and the wider community. Regardless of anyone’s personal reputation or existing relationships, placing so much responsibility in the hands of a single person creates a concentration of influence that could be avoided. A small group of independent individuals would offer a better opportunity for balanced judgement, different perspectives and appropriate scrutiny. 
+  I would also ask that an open application process be established.  
+ Rather than selecting a specific individual or presenting the community with a predetermined choice of candidates, anyone from the community who meets clearly defined eligibility criteria should have the opportunity to apply. Each candidate should publish their relevant experience, proposed approach and compensation requirements, together with any professional, financial or other relevant relationships that could reasonably be perceived as affecting their independence. 
+ The community should have the opportunity to review these applications, ask questions and assess the candidates before voting. The selection process should be transparent, with the same requirements and standards applied to everyone. 
+ A person may be well regarded, experienced and trusted by many community members, and those qualities should certainly be considered. However, reputation alone cannot replace transparency. We may know that someone is a good person or has made valuable contributions, but that does not necessarily mean we know the full extent of their relationships, affiliations or potential conflicts of interest. These matters should be disclosed and assessed openly rather than left to assumptions. 
+ The mandate of the appointed Supervisors should also be clearly defined, including their powers, compensation, reporting obligations, decision-making arrangements and the process for resolving disagreements. The community should understand how the Supervisors will operate collectively and how their independence will be maintained throughout the appointment. 
+ The investigation itself should establish whether the circumstances satisfy the bylaws’ definition of an Adverse Event, examine the evidence regarding the alleged persistent deadlock, and assess any substantiated concerns about governance, accountability and risk management. All parties should have a fair opportunity to present their positions, and any findings should be evidence-based. 
+ It is equally important to clarify the limits of the Emergency Supervisors’ authority. Article 2.6.2 restricts their ability to remove or replace Directors or direct Board decision-making, while Article 2.4.5.4 addresses the facilitation of removals following an instruction from an Emergency Supervisor. The relationship between these provisions should be explained clearly so that the community understands the powers it is being asked to authorise. 
+  I also believe we should consider what happens after the current emergency has been resolved.  
+ Article 2.6.1 makes clear that Emergency Supervisors are not intended to remain indefinitely. Their appointment should therefore have a clearly defined scope, duration and conclusion, with transparent criteria for determining when the specific Adverse Event has been addressed. 
+ At the same time, resolving the immediate dispute should not prevent the Foundation from improving its longer-term governance and oversight. The investigation could help identify gaps in expertise, accountability or representation that would benefit from being addressed separately. 
+ Where additional expertise or perspectives are needed, the Foundation should consider appropriate ways to bring them in through transparent processes. This could include people with complementary experience in technical security ,markting ,reach, wider ecosystem and community relations. Any permanent supervisory appointment or other ongoing role should be handled separately under the relevant provisions of the bylaws, rather than automatically extending an emergency appointment beyond its intended purpose. 
+ The objective should not be to favour or target any particular Director. It should be to establish the facts, protect the ecosystem, and ensure that any necessary remedies follow a fair, transparent and properly authorised process. 
+  My request is therefore that the current proposal be amended to provide for at least three Emergency Supervisors and that an open, public application process be established before candidates are selected.  The community should have a genuine opportunity to evaluate the available candidates rather than being asked to place its confidence in one individual chosen in advance. 
+ This is a significant decision with potentially far-reaching consequences. The selection process must be as robust, transparent and independent as the responsibilities these individuals will be expected to undertake. We should use this opportunity not only to address the immediate situation but also to consider how the Foundation can develop stronger, more decentralised oversight in the future. 
+
+
+POST 7 | 0xPhilipp | 2026-10-16T11:28:26.261Z | edited 2026-10-16T12:18:53.937Z
+ We would prefer personal responses rather than walls of AI-generated text, but your points are pretty simple. 
+ 
+ 
+ Three Emergency Supervisors would be okay, as long as they meet the requirements and there is broad agreement within PF (and the community). We already reached that for the two names mentioned. 
+ However in this case a single supervisor would be a more efficient way of resolving this in a timely way so that we can get back to business. Hence the current prop asks the community to select one of 2 candidates. 
+ 
+ 
+ An open application process can be done through this forum thread. Anyone who wants to be considered can put themselves forward, show that they meet the stated requirements, disclose any relevant relationships, and explain why they are suitable. The community can then comment openly before the final candidates are selected. I’ll also coordinate with PF so our view on whether someone meets the criteria is given here transparently. If no suitable third person can be found, the proposal will still go ahead with only 1, so it should not block the process. Target for on-chain publishing is end of next week. 
+ 
+ 
+ PF structural changes should not be mixed into this process. The current issue needs to be resolved first. 
+ 
+ 
+ Yes, this process can have a major impact on the ecosystem. That is exactly why it is necessary. PF needs to get back into a position where it can actually act, especially with more security incidents, infrastructure problems and fires to put out. 
+ We need a Foundation that is pulling in the same direction and focused on protecting and growing Terra, not one consumed by internal political fights, downplaying security issues, lethargy and non-contribution or slowly turning Terra into Terra Classic through stagnation, risk aversion and an inability to act. 
+
+
+POST 8 | Vegas | 2026-10-16T11:49:12.534Z | edited 2026-10-16T11:56:54.903Z
+ As you know, English is not my first language, so yes, I use AI to help correct my grammar and express my thoughts more clearly. But I don’t think that should be the point of discussion; what matters is the substance of the arguments. 
+ I appreciate that you agree the Foundation needs improvement and that having three Emergency Supervisors is a reasonable approach. I also agree that the current situation needs to be addressed without unnecessary delays. 
+ Regarding the selection of candidates, I believe this should ultimately be decided through community governance. The application process should be open, transparent and give the community a genuine opportunity to assess the candidates, rather than leaving the decision mainly to the Foundation itself. 
+ On the question of improving the Foundation’s structure, my point was not to delay accountability. Quite the opposite. I believe we could use this opportunity to address the immediate problem while also laying the groundwork for a stronger and more decentralised structure in the future. 
+ If we are already appointing independent people to help resolve the current situation, why not take the opportunity to consider how we can bring more experience, different perspectives and new contributors into the Foundation? This could help us address not only the immediate dispute but also some of the structural weaknesses that may have contributed to it. 
+ Of course, the emergency process should have a clear mandate and should not be held up by broader reforms. But resolving the current issue and improving the Foundation do not have to be mutually exclusive. 
+ My concern remains that we should not place so much responsibility in the hands of one person, or predetermine the outcome before the process has run its course. We should give the community a meaningful role in selecting the people involved and ensure that the process is fair, transparent and independent. 
+ Ultimately, we all want a stronger Foundation that can protect and develop Terra. I believe we have an opportunity here not only to resolve the current situation, but also to take a positive step towards making the Foundation more accountable, decentralised and representative of the community. 
+
+
+POST 9 | 0xPhilipp | 2026-10-16T12:00:21.908Z | edited 2026-10-16T12:00:21.908Z
+ Thank you for the input. The current proposal follows the existing Bylaws and the process they provide for appointing an independent Emergency Supervisor. The immediate issue needs to be resolved first under the existing structure and governance framework. 
+ Suggestions regarding broader governance reform, additional oversight mechanisms or changes to the Foundation’s structure are noted and can be considered separately once the current process has concluded. 
+ For now, the focus should remain on resolving the matter before us through the process already defined. 
+
+
+POST 10 | Vegas | 2026-10-16T12:35:50.261Z | edited 2026-10-16T12:35:50.562Z
+ I agree this needs to be resolved as soon as possible. My suggestion is to open the process to the whole community, allowing anyone who meets the requirements to put themselves forward. Rather than proceeding with one Emergency Supervisor, I believe we should consider three independent supervisors, with the community assessing the candidates and deciding through governance who should serve. 
+
+
+POST 11 | Rarma | 2026-10-16T12:47:28.186Z | edited 2026-10-16T12:47:28.186Z
+ The proposal rests on item 1. Article 2.6.1 only allows an Emergency Supervisor “If there has been an Adverse Event”, and item 1 asks Terra governance to recognize “the persistent 2–2 Stewardship deadlock” as one. The record doesn’t show that. 
+ * A272 got 2 yes votes out of 4 (Philipp and MB yes, Rose no, Vini didn’t vote), short of the 75% every proposal needs. Article 3.1.3.2(c) requires that threshold for any Board action through the multisig, so “the majority decides” doesn’t apply, and 2 of 4 isn’t a majority anyway. 
+ * Since A272 opened, all 11 proposals have reached the threshold, including steward pay and liquidity moves. Vini voted yes on 9 of them. 
+ * No proposal in 283 has ever split 2-2. Failures are normal under a 3-of-4 threshold: 14 of the 271 proposals before A272 failed. 
+ Item 1 relies on the part of the definition covering anything materially adverse to the Foundation’s ability to perform its duties, “including without limitation any persistent deadlock or dysfunction of any Body”. One failed removal vote, while everything else passes, is the threshold doing its job. If the proposal rests on something else, such as the negligence post 5 alludes to, it should say so and set out the evidence. If the real question is who sits on the Board, Terra governance can be asked that directly, as Vini suggested. 
+
+
+POST 12 | Rebel_Defi | 2026-10-16T13:14:38.684Z | edited 2026-10-16T13:14:38.684Z
+ Have you read proposal A272? 
+ 
+   
+       
+
+       daodao.zone 
+   
+
+   
+    
+
+  DAO DAO  
+
+   Create a DAO to manage your community, protocol, or entire blockchain in just a few clicks. We support multisig, token-based, and NFT-based DAOs that can be as simple or complex as you want. Set up SubDAOs, manage interchain assets, and interact with... 
+
+
+   
+
+   
+    
+    
+   
+
+    
+ 
+
+ 
+  Risk Management / Trust:  Serious failures in the handling of material ecosystem risks. Written security concerns about Astroport’s dependency on Neutron governance were dismissed days before that risk materialized, potentially exposing about $4.4M of Terra liquidity. Material information concerning Astroport was also held through private communications without being equally shared with other Directors while a fork or takeover was being discussed. The combination of risk judgment, information handling and stepping away during the incident has resulted in a material breakdown of Director-level trust. 
+ 
+ Normally, you seem pretty interested in chain security (or lack thereof). 
+
+
+POST 13 | 0xPhilipp | 2026-10-16T13:53:37.514Z | edited 2026-10-16T14:14:31.135Z
+ Thank you for the input. The proposal A272 shows a clear internal dysfunction, that will not be resolved internally, updated the proposal text to make that more clear. 
+ We are following the Bylaws to appoint an independent Emergency Supervisor. Other PF members have already engaged with this process and agreed with the options being put forward, acknowledging the need for an independent review and resolution. 
+ Separately, I think, your Neutron governance attack report omitted that MB and I were the ones who identified and reported the issue and triggered the process for an immediate Neutron chain halt, while roughly $4.4M of Terra liquidity was exposed. 
+
+
+POST 14 | defi_patriot | 2026-10-17T09:29:03.912Z | edited 2026-10-17T09:29:03.912Z
+ Thanks to Vegas and Vini for the substance so far. I’ll keep this to what I think the appointing proposal needs to say before it goes on chain, so that whoever is appointed has the community’s confidence regardless of what they conclude. 
+  1. Three supervisors, open applications, written conflict disclosure.  Philipp has said three would be acceptable and that applications can come through this thread. I’d ask that the on-chain text commit to that rather than default to one, and that every candidate including the two already named, post a written disclosure covering. Any current or past grant, delegation, salary or contract from the Foundation or from a company a Director runs any TLA, Votion or Eris position of material size and any personal relationship with a Director. Not to disqualify anyone, but so the community can judge independence itself rather than take it on assurance. 
+  2. Terra pays them, not the Foundation.  The proposal offers up to $10,000 from Foundation funds. The Bylaws (2.6.6) allow compensation to be set by the Emergency process subject to Community approval, so I’d ask that it be paid from the community pool through the same governance vote, fixed in advance, and not conditional on the outcome. The people being reviewed should not be the people signing the reviewers pay. 
+  3. A mandate that includes both sides and the structure, with a published report.  The supervisors should hear each Director, review whatever any of them submits, and publish a written report to the community before any action is taken. The mandate should include the question the Bylaws already raise: 2.5.1 requires a standing Supervisor “at all times,” and none has ever been appointed. That one applies to all four Directors equally and is exactly what an independent reviewer should be asked about. 
+  4. The appointing vote should not pre-authorise a removal.  Supervisors investigate and recommend the community decides on the recommendation. Folding the remedy into the appointment turns a review into a mechanism chosen by one side, whichever side it is. 
+  5. If the outcome is a removal, the replacement comes with it.  A272 would have taken the board from four at 75% to three at 60%, which is two people. Any removal should be packaged with a replacement of equivalent technical competence so the Foundation never operates as a 2-of-3. I’d also ask the supervisors to consider whether one or two seats should be community elected or unpaid and term limited, so that at least some votes on the board are held by people whose income does not depend on the Foundation’s own decisions. That’s not a comment on anyone currently serving it’s a design question about where independent judgment comes from. 
+ None of this slows the process down. All of it can be in the text that goes on chain next week. 
+
+
+POST 15 | ValidatorOperator | 2026-10-17T09:41:40.223Z | edited 2026-10-17T09:41:40.223Z
+   There’s a lot of text here, so let me quickly summarise my understanding to bring everyone up to speed:   
+ — Despite otherwise being in agreement on literally every other proposal, Vini voted “no” on a  single proposal  that would have  directly benefited  0xPhilipp. 
+ — Claiming a “ deadlock ”, 0xPhilipp then tried to have Vini removed and move to 2-of-3 Rule 
+ — The vote to remove Vini failed, but 0xPhilipp  still withheld Vini’s pay  last month anyway. 
+ — 0xPhilipp is now proposing the  community pay $10,000  for someone to agree with him. 
+ — There is now a debate on who the patsy should be. 
+  … Did I miss anything or does that about sum it up?  
+
+
+POST 16 | 0xPhilipp | 2026-10-17T09:46:52.464Z | edited 2026-10-17T11:58:42.449Z
+ I guess you’re trolling. 
+          image  393×135 19.1 KB         
+ I don’t control PF, and any PF member can put forward proposals. I also cannot “withhold” anyone’s funds if the Board decides they should be paid. 
+ The claims that I am bribing someone to agree with me, or acting corruptly, are blatant allegations and I strongly reject them. I don’t take accusations like that lightly, Adam. 
+
+
+POST 17 | 0xPhilipp | 2026-10-17T09:56:27.373Z | edited 2026-10-17T09:56:27.373Z
+ Most of Vini and Vegas messages is redesigning the process which already is defined in our bylaws, rather than discussing the underlying issues. 
+ 
+ Three supervisors and disclosures are fine if suitable candidates are available. 
+ Payment source is largely irrelevant. The Bylaws allow compensation through either the PF or Terra Governance. Just easier to execute & manage. 
+ The mandate should stay limited to the Adverse Event. A fully public report may not be possible where confidential material is involved, especially considering this including private discussions, which are confidential based on the Bylaws. 
+ Removal is not pre-decided. The Bylaws already define what an Emergency Supervisor can do if they conclude removal is necessary. 
+ A replacement is not required as part of the same process. We have approached candidates, but unsurprisingly they do not want to join during an active internal conflict. 
+ 
+ Resolve the current issue first. Structural reform comes afterwards. 
+
+
+POST 18 | defi_patriot | 2026-10-17T10:31:07.674Z | edited 2026-10-17T10:31:07.674Z
+ Appreciate the direct answers. Taking them in order. 
+  Payment.  If the source is “largely irrelevant,” then there’s no cost to paying from the community pool through the appointing vote and a real benefit. Nobody can later say the reviewers were paid by the reviewed. Convenience shouldn’t be the reason to leave that open. 
+  Report.  Agreed that confidential material can’t all be public. The standard elsewhere is a public findings and recommendation summary with a confidential annex available to validators under an NDA. The community is being asked to vote on whatever comes out of this it should be able to read what it’s voting on. 
+  Scope.  “Limited to the Adverse Event” is fine, provided the mandate includes the question of whether one exists that’s the point Rarma raised and it hasn’t been answered. Determining the threshold is the first thing an independent reviewer should do, not something the appointing text assumes. 
+  Replacement.  If candidates won’t join during an active conflict, that’s the strongest argument for tying the two together, not separating them. Otherwise the Foundation runs as 2-of-3 at 60% for an open ended period. A simple fix, if the supervisors recommend removal, it takes effect on the appointment of a replacement, or the threshold stays at unanimity of the remaining three until then. That’s not structural reform it’s the terms of this one process. 
+  “Already defined in the Bylaws.”  The Bylaws say the supervisors are appointed “through the Terra Governance Process.” Setting the terms of that appointment is governance doing its job, not redesigning the process. Also the one standing requirement the Bylaws do impose a Supervisor “at all times” under 2.5.1 has never been met, which is reason enough for the community to be careful about the terms this time. 
+
+
+POST 19 | 0xPhilipp | 2026-10-17T11:56:09.245Z | edited 2026-10-17T11:56:09.245Z
+ Phoenix Foundation is a separate legal entity governed by Bylaws drafted with MetaLeX to cover precisely these kinds of situations. Terra Governance has specific powers over funding, veto and emergency processes, but neither the chain nor an individual forum user can simply rewrite that legal framework ad hoc. 
+ The process defined in the Bylaws needs to be followed by the Directors. This proposal is therefore an informational notice asking Terra Governance to appoint an independent Emergency Supervisor, so that the defined due process is being followed. Nothing more, nothing less. 
+
+
+POST 20 | David | 2026-10-17T13:41:43.581Z | edited 2026-10-17T21:36:06.289Z
+ I’ve read this proposal, reread the A272 prop, read the discussion to date and, importantly, the bylaws of the PF BORG for the first time. 
+ I’m viewing this prop and the broader discussion as focussing on establishing proper procedure to manage the current internal PF dispute. 
+ When A272 first came to attention, I publicly voiced that I had concerns about some of the allegations, specifically those relating to the Neutron/Astroport security breach and the reference to potentially converting Terra from being a defi chain to a meme coin. 
+ Without making any judgement, both those sets of allegations seemed existential to me and still do. So at that time I was of the view that it might be beneficial if the prop stalemated (which it has) and instead went to Terra for governance. I thought this would give opportunity for the chain to consider the context of the allegations and also for the director concerned to speak to them. 
+ Having now read the bylaws in full, I am of a bit different mind as influenced by the following clauses and developments: 
+ 
+ 
+ Whilst we can see that PF has not yet had a persistent general functional impasse at a voting level, the circumstances of A272 can be seen as constituting an Adverse Event under the definitions. I am considering 2 respects: 
+a/ wherein the charges constitute allegations of gross negligence notwithstanding potential harm to Terra was preemptively mitigated and, 
+b/ the extent of the dispute is such that, despite having only one obvious voting impasse, the conditions now exist for persistent dysfunction of the  BORG because there is unwillingness for all the directors to continue to work together without resolution of the dispute. 
+ 
+ 
+ Section 5 Confidential information provides clear direction on confidentialilty and PII. Essentially I read it that the contextual information around the allegations in the prop cannot be shared in a public forum because they are deemed by the board as confidential. In hindsight, this is the proper approach as board discussions and debate cannot generically be subject to public scrutiny, only the decisions and actions taken thereof. Terra Governance is thus the wrong place for a decision on the matter and I have to change my view to align with the bylaws/constitution of the BORG. 
+ 
+ 
+ While this is structurally an internal dispute for the BORG to resolve, it cannot be done by the current personnel structure because it’s a stalemated 4 person voting group, being defined as the members of the Multisig, with no tie breaking vote in place (aside: absence of a tiebreaker must be addressed too in my opinion). As this is stalemated and unchanging, a mechanism from the bylaws needs to be activated. For an adverse event, the appointment of an Emergency Supervisor/s is the localised solution (Section 2.6). The Emergency Supervisor is a temporary role and cannot be a long term or permanent role. 
+ 
+ 
+ I note that the bylaws do require that a Supervisor (not emergency) should also have been in place from the beginning and, depending on the laws of jurisdiction governing the BORG, they may have had some powers to help resolve this dispute although such powers aren’t clear in the bylaws. (Section 2.5). However the BORG has failed in it’s obligation to make that appointment which could arguably also be seen as a general adverse event that should also be considered by an appointed Emergency Supervisor given the current stalemated board. 
+ Practically, the board appoints a Supervisor, Terra Governance appoints an Emergency Supervisor/s 
+ 
+ 
+ There is an apparent willingness by all of the directors to abide by the direction of an emergency Supervisor/s. I used the term direction in the sense of advice as the bylaws constrain the Emergency Supervisors capacity to direct. 
+ 
+ 
+ This prop fulfills the requirements of the bylaws for the purpose of Terra Governance electing an Emergency Supervisor/s. 
+ 
+ 
+ Two excellent candidates have been put forward, acceptable to the board. Personally I would support either or both if that’s what the chain decides. 
+ My personal opinion is that it is unnecessary to have more than one Emergency Supervisor to resolve this situation. Further, to engender a whole discussion to expand the options also seems unnecessary and likely to be a significant time sync with potential for engendering disharmony. But if the weight of opinion goes that way then the Board should be open to revising the prop accordingly. 
+ If it was to be one appointed, then my personal election would be for the party with the greatest legal experience to help secure the credibility of the BORG and it’s processes and steer it to correctly remedy the current weaknesses. These aren’t really addressed in this prop but I think it would be a good idea to revise the prop to empower the Emergency Supervisor to also review PF for compliance with the bylaws and recommend appropriate remedial action. Of the two candidates, Martin is the one with the most relevant legal qualifications. 
+ 
+ Apart from resolving the A272 dispute the 2 structural things I would like to see modified are those I referenced above: 
+a. moving to an odd number of directors to ensure the presence of a tie breaking vote. This should be 5 or 7 max. Ideally all decisions could be resolved by consensus however strategically this may not always be possible and the board should be able to make decisions for action. 
+b. The appointment of an ongoing Supervisor as that is required under the bylaws. 
+While they are separate issues, I feel it would serve Terra’s interests for them to be resolved by advice in this process too so that they have the stamp of the independence of the Emergency Supervisor. 
+ 

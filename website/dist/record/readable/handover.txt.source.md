@@ -1,7 +1,7 @@
 # Source and provenance
 
 - **Artifact:** `website/dist/record/readable/handover.txt`
-- **SHA-256:** `479ce34a8446f2b67441efff963c2eeb75e32c7f31ad652b685782d4646cf4f6`
+- **SHA-256:** `a5987f39ffab033eeda77661c18f9e70058e39d6c1a4a554b8ffd7decb21376c`
 - **Artifact timestamp (UTC):** 2026-10-26T19:09:23.966853+00:00
 - **Classification:** Derived dataset
 - **Acquisition / transformation:** Local transformation using `website publication pipeline`.

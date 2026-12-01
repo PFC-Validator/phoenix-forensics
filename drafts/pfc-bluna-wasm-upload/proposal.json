@@ -1,0 +1,16 @@
+{
+  "messages": [
+    {
+      "@type": "/cosmwasm.wasm.v1.MsgAddCodeUploadParamsAddresses",
+      "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+      "addresses": [
+        "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8"
+      ]
+    }
+  ],
+  "metadata": "",
+  "deposit": "50000000uluna",
+  "title": "Authorize PFC to upload CosmWasm code for bLUNA maintenance",
+  "summary": "Add the PFC wallet (terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8) to Terra’s CosmWasm code-upload allowlist so PFC can upload updated code for the bLUNA smart contracts. A YES vote grants this address ongoing, chain-wide permission to upload CosmWasm code. Any migration of an existing bLUNA contract requires separate authorization from its contract administrator or through governance.",
+  "expedited": true
+}

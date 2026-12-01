@@ -1,0 +1,122 @@
+{
+  "chain": "phoenix-1",
+  "retrieved_utc": "2026-11-22T21:13:25+00:00",
+  "principal": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+  "method": "Two fee-wallet ballots were read from the Cosmos transaction API. Their transaction hashes were recomputed from the decoded RPC transaction bytes. Gauge state and the voting escrow checkpoints reproduce both voting weights. Native hub ballot changes are reported at their execution blocks. Record fields are selected from the linked sources.",
+  "fee_wallet_ballots": [
+    {
+      "proposal": 4855,
+      "title": "Phoenix Foundation: community selection of a fifth director and future appointments",
+      "submit_time": "2026-11-05T03:13:34.744529711Z",
+      "voting_end_time": "2026-11-12T03:16:22.108530845Z",
+      "timestamp": "2026-11-05T13:30:35Z",
+      "height": 23612512,
+      "code": 0,
+      "txhash": "F102C29C73332AF7F0F15BC4E71ADCABC58AEFBF07F4DD669A6FC41B0F2EDF48",
+      "gauge": "terra1z0cxlq62a9dsjhz7g7hhgpuplcl32c0qeckhm9jyggln0rxq6z8syesq8j",
+      "vote": "no_with_veto",
+      "vAMP": "77963.478606",
+      "tx_source": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/F102C29C73332AF7F0F15BC4E71ADCABC58AEFBF07F4DD669A6FC41B0F2EDF48",
+      "rpc_tx_bytes": "https://terra-rpc.publicnode.com/tx?hash=0xF102C29C73332AF7F0F15BC4E71ADCABC58AEFBF07F4DD669A6FC41B0F2EDF48",
+      "proposal_source": "https://terra-rest.publicnode.com/cosmos/gov/v1/proposals/4855",
+      "gauge_user_record": "https://terra-rest.publicnode.com/cosmwasm/wasm/v1/contract/terra1z0cxlq62a9dsjhz7g7hhgpuplcl32c0qeckhm9jyggln0rxq6z8syesq8j/smart/eyJwcm9wX2RldGFpbCI6eyJwcm9wb3NhbF9pZCI6NDg1NSwidXNlciI6InRlcnJhMXJnZ2dzc3BxdWF4anA0bG1lZ3g3YTNxNGw5bGc0NGhudTdyanhhIn19"
+    },
+    {
+      "proposal": 4856,
+      "title": "Removal of 0xPhilipp and a controlled transition",
+      "submit_time": "2026-11-17T14:19:34.411489073Z",
+      "voting_end_time": "2026-11-24T14:24:37.688877709Z",
+      "timestamp": "2026-11-19T18:52:59Z",
+      "height": 23824969,
+      "code": 0,
+      "txhash": "7E35F29B3926A86E526952576522FE782E72AC5E412A430B1E421973FF4A65C4",
+      "gauge": "terra1z0cxlq62a9dsjhz7g7hhgpuplcl32c0qeckhm9jyggln0rxq6z8syesq8j",
+      "vote": "no_with_veto",
+      "vAMP": "169832.260133",
+      "tx_source": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/7E35F29B3926A86E526952576522FE782E72AC5E412A430B1E421973FF4A65C4",
+      "rpc_tx_bytes": "https://terra-rpc.publicnode.com/tx?hash=0x7E35F29B3926A86E526952576522FE782E72AC5E412A430B1E421973FF4A65C4",
+      "proposal_source": "https://terra-rest.publicnode.com/cosmos/gov/v1/proposals/4856",
+      "gauge_user_record": "https://terra-rest.publicnode.com/cosmwasm/wasm/v1/contract/terra1z0cxlq62a9dsjhz7g7hhgpuplcl32c0qeckhm9jyggln0rxq6z8syesq8j/smart/eyJwcm9wX2RldGFpbCI6eyJwcm9wb3NhbF9pZCI6NDg1NiwidXNlciI6InRlcnJhMXJnZ2dzc3BxdWF4anA0bG1lZ3g3YTNxNGw5bGc0NGhudTdyanhhIn19"
+    }
+  ],
+  "escrow_calculation": [
+    {
+      "proposal": 4855,
+      "proposal_end_period": 210,
+      "checkpoint_raw_units": {
+        "power": "70779646912",
+        "start": 209,
+        "end": 313,
+        "slope": "680573528",
+        "fixed": "7864405222"
+      },
+      "computed_vote_micro_vAMP": "77963478606",
+      "source": "https://terra-rest.publicnode.com/cosmwasm/wasm/v1/contract/terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz/raw/AAdoaXN0b3J5ACx0ZXJyYTFyZ2dnc3NwcXVheGpwNGxtZWd4N2EzcTRsOWxnNDRobnU3cmp4YQAAAAAAAADR"
+    },
+    {
+      "proposal": 4856,
+      "proposal_end_period": 212,
+      "checkpoint_raw_units": {
+        "power": "155541091472",
+        "start": 210,
+        "end": 314,
+        "slope": "1495587418",
+        "fixed": "17282343497"
+      },
+      "computed_vote_micro_vAMP": "169832260133",
+      "source": "https://terra-rest.publicnode.com/cosmwasm/wasm/v1/contract/terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz/raw/AAdoaXN0b3J5ACx0ZXJyYTFyZ2dnc3NwcXVheGpwNGxtZWd4N2EzcTRsOWxnNDRobnU3cmp4YQAAAAAAAADS"
+    }
+  ],
+  "escrow_calculation_method": "Read the previous voting escrow checkpoint. Add the fixed amount to its bonus power, then subtract the weekly slope for each elapsed period until the proposal end period. Amounts are in millionths.",
+  "gauge_implementation": "https://github.com/erisprotocol/contracts-terra/blob/94286f152ef010cff0b7368f3f3a25fe3823af79/contracts/amp-governance/prop_gauges/src/vote.rs",
+  "gauge_config": {
+    "read": {
+      "owner": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+      "escrow_addr": "terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz",
+      "hub_addr": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+      "quorum_bps": 1000,
+      "use_weighted_vote": true
+    },
+    "source": "https://terra-rest.publicnode.com/cosmwasm/wasm/v1/contract/terra1z0cxlq62a9dsjhz7g7hhgpuplcl32c0qeckhm9jyggln0rxq6z8syesq8j/smart/eyJjb25maWciOnt9fQ=="
+  },
+  "hub_ballots_for_4856": [
+    {
+      "height": 23819434,
+      "timestamp": "2026-11-19T09:54:34Z",
+      "txhash": "C9574673A33D7CA57BE1AE9C348880E0E4289A2B1B42C4E0B020A87BE0856109",
+      "percent_of_hub_ballot": {
+        "No": "10.9",
+        "Abstain": "0.2",
+        "No with veto": "88.9"
+      },
+      "voter": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+      "tx_source": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/C9574673A33D7CA57BE1AE9C348880E0E4289A2B1B42C4E0B020A87BE0856109"
+    },
+    {
+      "height": 23824969,
+      "timestamp": "2026-11-19T18:52:59Z",
+      "txhash": "7E35F29B3926A86E526952576522FE782E72AC5E412A430B1E421973FF4A65C4",
+      "percent_of_hub_ballot": {
+        "No": "8.5",
+        "Abstain": "0.1",
+        "No with veto": "91.4"
+      },
+      "voter": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+      "tx_source": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/7E35F29B3926A86E526952576522FE782E72AC5E412A430B1E421973FF4A65C4"
+    },
+    {
+      "height": 23830652,
+      "timestamp": "2026-11-20T03:58:27Z",
+      "txhash": "9C09536759F3A529BC77503EE32817443E223E4128493148D8B0603DC4EDD707",
+      "percent_of_hub_ballot": {
+        "Yes": "42.2",
+        "No": "4.6",
+        "No with veto": "53.2"
+      },
+      "voter": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+      "tx_source": "https://terra-rest.publicnode.com/cosmos/tx/v1beta1/txs/9C09536759F3A529BC77503EE32817443E223E4128493148D8B0603DC4EDD707"
+    }
+  ],
+  "preceding_vote_query": "https://terra-rpc.publicnode.com/tx_search?query=%22proposal_vote.proposal_id%3D%274856%27+AND+proposal_vote.voter%3D%27terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk%27+AND+tx.height%3C23824969%22&order_by=%22desc%22&per_page=1",
+  "later_vote_note": "The later hub ballot was recorded on-chain on November 20 and was also returned by the native ballot query on November 22. Proposal 4856 voting was scheduled to end November 24."
+}

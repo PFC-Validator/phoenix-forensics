@@ -1,0 +1,17 @@
+{
+  "url": "https://gist.github.com/PFC-developer/9d3cebae67b5718b3a74699e40d921d9",
+  "id": "9d3cebae67b5718b3a74699e40d921d9",
+  "visibility": "unlisted",
+  "revision": "2a7ff17d5f8c475be40b91411720f2ebc827ef3e",
+  "files": {
+    "01-removal-and-transition.md": "1a4a0175183a856e7adf6bbc150d8c81c591e300a0d9ceee799080a349173e7d",
+    "02-governance-and-accountability.md": "51ae38cafd5bd9ef102827ef655f958c2c2f6a7da4ede5c811089c7c59b9b047"
+  },
+  "verification": "Both files read back from GitHub and matched local forum copy byte for byte. P1 Appendix A and all 2-of-3 provisions preserved unchanged; canonical and forum appendices match. Community-feedback revision checked for drafting consistency, not represented as a fresh independent legal review.",
+  "revision_comment": {
+    "id": 6474091,
+    "url": "https://gist.github.com/PFC-developer/9d3cebae67b5718b3a74699e40d921d9#gistcomment-6474091",
+    "body": "Integrate feedback from the community.\n\n- Clarify lawful implementation and the existing process for specific legal or execution obstacles.\n- Strengthen the control and software handover requirements, including global configuration, source/build access, independent operating readiness and a costed contingency plan.\n- Add public accountability reports every four months.\n- Require a community-approved framework for Board versus Terra Governance decisions, considering related financial exposure and control risk as well as spending amounts.\n\nThe 2-of-3 provisions, activation and expiry terms, removal/election rules, and transition spending safeguards remain unchanged.",
+    "created_at": "2026-11-14T23:42:21Z"
+  }
+}

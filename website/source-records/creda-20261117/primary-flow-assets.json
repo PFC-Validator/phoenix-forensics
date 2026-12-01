@@ -1,0 +1,698 @@
+[
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "borrow",
+    "denom": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
+    "raw_amount": 110000000000000000,
+    "usd_value": "530.654097399503",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "borrow",
+    "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+    "raw_amount": 715173064,
+    "usd_value": "715.088347660264",
+    "action_rows": 7
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "borrow",
+    "denom": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+    "raw_amount": 1000000,
+    "usd_value": "1.17934201",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "borrow",
+    "denom": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C",
+    "raw_amount": 10000000000000000,
+    "usd_value": "28.93510517989",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "borrow",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "raw_amount": 2000000000,
+    "usd_value": "1999.554",
+    "action_rows": 2
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "borrow",
+    "denom": "uluna",
+    "raw_amount": 1673864894136,
+    "usd_value": "104853.766054239648",
+    "action_rows": 80
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "repay",
+    "denom": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
+    "raw_amount": 115188251655589665,
+    "usd_value": "503.494005079159958589",
+    "action_rows": 2
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "repay",
+    "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+    "raw_amount": 709443573,
+    "usd_value": "709.358746081159",
+    "action_rows": 7
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "repay",
+    "denom": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+    "raw_amount": 1000003,
+    "usd_value": "1.1792921573658585",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "repay",
+    "denom": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C",
+    "raw_amount": 10000001043653018,
+    "usd_value": "28.935108199710984713",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "repay",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "raw_amount": 2007198405,
+    "usd_value": "2006.13860424216",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "repay",
+    "denom": "uluna",
+    "raw_amount": 1652378692203,
+    "usd_value": "76782.02251557097317",
+    "action_rows": 165
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
+    "raw_amount": 40004842,
+    "usd_value": "14.4143790442249534",
+    "action_rows": 2
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/46/bluechip/amplp",
+    "raw_amount": 17087944693,
+    "usd_value": "54171.7667348999582663",
+    "action_rows": 6
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/52/single/amplp",
+    "raw_amount": 36310263332,
+    "usd_value": "79513.1502705745253338",
+    "action_rows": 10
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/65/bluechip/amplp",
+    "raw_amount": 504600,
+    "usd_value": "1.0767561098874",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/66/single/amplp",
+    "raw_amount": 27155,
+    "usd_value": "0.054384339022917",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
+    "raw_amount": 202793333817609748,
+    "usd_value": "859.858057490392745787",
+    "action_rows": 5
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+    "raw_amount": 86574344803,
+    "usd_value": "86544.410629610696",
+    "action_rows": 11
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "raw_amount": 166227424,
+    "usd_value": "119250.695864195785957888",
+    "action_rows": 880
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+    "raw_amount": 10816475282,
+    "usd_value": "12368.3041991907853267",
+    "action_rows": 4
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C",
+    "raw_amount": 10000000000000000,
+    "usd_value": "39.633924473755",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "raw_amount": 7240463398,
+    "usd_value": "7238.58867519953",
+    "action_rows": 2
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+    "raw_amount": 82602640,
+    "usd_value": "10.135051291627272",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+    "raw_amount": 11019237251,
+    "usd_value": "2799.2447338703144267",
+    "action_rows": 11
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "supply",
+    "denom": "uluna",
+    "raw_amount": 19431639958,
+    "usd_value": "1841.124311025297",
+    "action_rows": 18
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
+    "raw_amount": 39675248,
+    "usd_value": "12.8395969780589605",
+    "action_rows": 4
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/46/bluechip/amplp",
+    "raw_amount": 17036833447,
+    "usd_value": "55790.4015280123888383",
+    "action_rows": 6
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/52/single/amplp",
+    "raw_amount": 36144845257,
+    "usd_value": "80754.1874005010502849",
+    "action_rows": 6
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/65/bluechip/amplp",
+    "raw_amount": 504515,
+    "usd_value": "1.077963879201407",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/66/single/amplp",
+    "raw_amount": 27150,
+    "usd_value": "0.05452014594876",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "denom": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
+    "raw_amount": 202854190027663528,
+    "usd_value": "841.685965265476863272",
+    "action_rows": 3
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+    "raw_amount": 86954995919,
+    "usd_value": "86933.480622686879",
+    "action_rows": 18
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "raw_amount": 151896831,
+    "usd_value": "117906.276751419148511160",
+    "action_rows": 13
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "denom": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+    "raw_amount": 4617192578,
+    "usd_value": "5230.4274139022247362",
+    "action_rows": 3
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "denom": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C",
+    "raw_amount": 10011760245566347,
+    "usd_value": "28.969133574130358548",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "raw_amount": 3000000000,
+    "usd_value": "2999.376",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "denom": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+    "raw_amount": 82870053,
+    "usd_value": "9.6440131992688953",
+    "action_rows": 1
+  },
+  {
+    "group": "identified_protocol_or_role_addresses",
+    "action": "withdraw",
+    "denom": "uluna",
+    "raw_amount": 19350203496,
+    "usd_value": "1886.13084247574172",
+    "action_rows": 16
+  },
+  {
+    "group": "public_community_daos",
+    "action": "supply",
+    "denom": "uluna",
+    "raw_amount": 2800000000000,
+    "usd_value": "204207.432",
+    "action_rows": 8
+  },
+  {
+    "group": "public_community_daos",
+    "action": "withdraw",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "raw_amount": 40144287,
+    "usd_value": "33414.539051162078669241",
+    "action_rows": 1
+  },
+  {
+    "group": "unlabelled",
+    "action": "borrow",
+    "denom": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
+    "raw_amount": 8047159206498745801,
+    "usd_value": "37101.752997971386552704",
+    "action_rows": 127
+  },
+  {
+    "group": "unlabelled",
+    "action": "borrow",
+    "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+    "raw_amount": 241948962128,
+    "usd_value": "241924.889665653796",
+    "action_rows": 574
+  },
+  {
+    "group": "unlabelled",
+    "action": "borrow",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "raw_amount": 219407113,
+    "usd_value": "162457.993211672158118059",
+    "action_rows": 149
+  },
+  {
+    "group": "unlabelled",
+    "action": "borrow",
+    "denom": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+    "raw_amount": 22708553477,
+    "usd_value": "25982.9189267624614763",
+    "action_rows": 123
+  },
+  {
+    "group": "unlabelled",
+    "action": "borrow",
+    "denom": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C",
+    "raw_amount": 1016092877578271864,
+    "usd_value": "2967.844006865676112914",
+    "action_rows": 7
+  },
+  {
+    "group": "unlabelled",
+    "action": "borrow",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "raw_amount": 33123350000,
+    "usd_value": "33109.43070816",
+    "action_rows": 63
+  },
+  {
+    "group": "unlabelled",
+    "action": "borrow",
+    "denom": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+    "raw_amount": 366455264391,
+    "usd_value": "48029.9275692212908821",
+    "action_rows": 155
+  },
+  {
+    "group": "unlabelled",
+    "action": "borrow",
+    "denom": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+    "raw_amount": 265785373782,
+    "usd_value": "50345.3327692840908903",
+    "action_rows": 129
+  },
+  {
+    "group": "unlabelled",
+    "action": "borrow",
+    "denom": "uluna",
+    "raw_amount": 10570578607609,
+    "usd_value": "614468.24711089591862",
+    "action_rows": 769
+  },
+  {
+    "group": "unlabelled",
+    "action": "repay",
+    "denom": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
+    "raw_amount": 8095309864897389145,
+    "usd_value": "35848.742233691500057776",
+    "action_rows": 248
+  },
+  {
+    "group": "unlabelled",
+    "action": "repay",
+    "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+    "raw_amount": 237945791207,
+    "usd_value": "237893.565899915330",
+    "action_rows": 578
+  },
+  {
+    "group": "unlabelled",
+    "action": "repay",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "raw_amount": 210755686,
+    "usd_value": "157379.491120774384083969",
+    "action_rows": 171
+  },
+  {
+    "group": "unlabelled",
+    "action": "repay",
+    "denom": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+    "raw_amount": 22206505475,
+    "usd_value": "25273.9062969343076574",
+    "action_rows": 157
+  },
+  {
+    "group": "unlabelled",
+    "action": "repay",
+    "denom": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C",
+    "raw_amount": 1022485494545305984,
+    "usd_value": "2619.722051143446656560",
+    "action_rows": 21
+  },
+  {
+    "group": "unlabelled",
+    "action": "repay",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "raw_amount": 25018198391,
+    "usd_value": "25007.607673312827",
+    "action_rows": 28
+  },
+  {
+    "group": "unlabelled",
+    "action": "repay",
+    "denom": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+    "raw_amount": 363655696074,
+    "usd_value": "45468.7656042358370285",
+    "action_rows": 188
+  },
+  {
+    "group": "unlabelled",
+    "action": "repay",
+    "denom": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+    "raw_amount": 255981698738,
+    "usd_value": "47364.2933475169614144",
+    "action_rows": 139
+  },
+  {
+    "group": "unlabelled",
+    "action": "repay",
+    "denom": "uluna",
+    "raw_amount": 8554821757354,
+    "usd_value": "461520.55282550362878",
+    "action_rows": 848
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
+    "raw_amount": 614029913523,
+    "usd_value": "240691.0008596392266064",
+    "action_rows": 376
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/46/bluechip/amplp",
+    "raw_amount": 81975840679,
+    "usd_value": "258771.5843399598733895",
+    "action_rows": 106
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/52/single/amplp",
+    "raw_amount": 82986996711,
+    "usd_value": "180572.1139646641479630",
+    "action_rows": 95
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/65/bluechip/amplp",
+    "raw_amount": 57042699123,
+    "usd_value": "121740.3591042179061948",
+    "action_rows": 23
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/66/single/amplp",
+    "raw_amount": 20416543792,
+    "usd_value": "41331.6655978146961484",
+    "action_rows": 37
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
+    "raw_amount": 10784684437917677924,
+    "usd_value": "47990.224488349118560540",
+    "action_rows": 376
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+    "raw_amount": 404373624365,
+    "usd_value": "404308.812123821257",
+    "action_rows": 348
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "raw_amount": 739650349,
+    "usd_value": "558601.615590174114429922",
+    "action_rows": 898
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+    "raw_amount": 71087385789,
+    "usd_value": "82055.4001495869155905",
+    "action_rows": 146
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C",
+    "raw_amount": 10746268579180471996,
+    "usd_value": "34679.318732418426302786",
+    "action_rows": 27
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "raw_amount": 61266874003,
+    "usd_value": "61250.599684570840",
+    "action_rows": 72
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+    "raw_amount": 1050965635410,
+    "usd_value": "134793.9856031377510208",
+    "action_rows": 483
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+    "raw_amount": 502655516184,
+    "usd_value": "101524.3748664845431902",
+    "action_rows": 455
+  },
+  {
+    "group": "unlabelled",
+    "action": "supply",
+    "denom": "uluna",
+    "raw_amount": 8927739324720,
+    "usd_value": "504492.39967657836547",
+    "action_rows": 1467
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
+    "raw_amount": 410705445822,
+    "usd_value": "142186.7588341447649332",
+    "action_rows": 102
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/46/bluechip/amplp",
+    "raw_amount": 81791487802,
+    "usd_value": "261877.5883944849614975",
+    "action_rows": 36
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/52/single/amplp",
+    "raw_amount": 82544318421,
+    "usd_value": "183206.4495635630809067",
+    "action_rows": 51
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/65/bluechip/amplp",
+    "raw_amount": 26585810051,
+    "usd_value": "56818.3112421622078568",
+    "action_rows": 11
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/66/single/amplp",
+    "raw_amount": 18161432920,
+    "usd_value": "37332.4423224800408154",
+    "action_rows": 22
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
+    "raw_amount": 10198234745861867868,
+    "usd_value": "45699.184992262581544503",
+    "action_rows": 128
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+    "raw_amount": 404804059592,
+    "usd_value": "404771.878060269639",
+    "action_rows": 318
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+    "raw_amount": 601103303,
+    "usd_value": "452879.257999524310869592",
+    "action_rows": 223
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+    "raw_amount": 70901862010,
+    "usd_value": "81115.8817019421819548",
+    "action_rows": 103
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C",
+    "raw_amount": 10751483954707758652,
+    "usd_value": "33393.400949886617268733",
+    "action_rows": 26
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+    "raw_amount": 35613361110,
+    "usd_value": "35599.702448267776",
+    "action_rows": 50
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+    "raw_amount": 642826546866,
+    "usd_value": "82672.3428735553772987",
+    "action_rows": 169
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+    "raw_amount": 431149523488,
+    "usd_value": "77979.0358481419681898",
+    "action_rows": 250
+  },
+  {
+    "group": "unlabelled",
+    "action": "withdraw",
+    "denom": "uluna",
+    "raw_amount": 8404263649318,
+    "usd_value": "464088.08906355784908",
+    "action_rows": 959
+  }
+]

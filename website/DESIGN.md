@@ -322,3 +322,11 @@ The existing type scale includes 14–17px navigation, notes and figure support,
 fluid page/section headings. Source Sans 3 carries reading text; Public Sans
 carries headings. Heading tracking remains -0.025em. No new motion is introduced;
 the canonical motion controller is unchanged. Printed pages omit both indexes.
+
+## Submitted proposal comparison — 17 November 2026
+
+The overview opens with a forest field containing the two proposal purposes and a dated voting deadline. The comparison below uses large proposal identifiers, open columns divided by a fine rule, plain-language aims and separate voting/full-text links. A pale-green approval sequence explains 4856’s three-approval transition; the adjacent note explains 4857’s whole-Board scope. The comparison stacks at 720px. Keep this spacing scoped to `#two-proposals` so other comparisons retain their existing gutters. Proposal identifiers use a 3.5–5.5rem clamp and -.035em tracking. Essential content and navigation require no animation or JavaScript.
+
+## Creda flow review
+
+Use dated metrics, category share bars, readable full addresses, transaction-linked tables and two seven-node flow diagrams. Diagrams use the approved green-and-white skin, orthogonal connectors and separate desktop/mobile geometry; arrow widths do not encode amounts. Static content remains readable without scripts. The standalone diagram exports use system font fallbacks so each remains a single offline file. Tables carry exact amounts and evidence qualifications. The PDF reuses the diagram model and report data.

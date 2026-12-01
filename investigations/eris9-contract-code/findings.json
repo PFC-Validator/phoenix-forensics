@@ -1,0 +1,31 @@
+{
+  "captured_utc": "2026-10-29T01:49:54.232685+00:00",
+  "contracts": [
+    {
+      "contract": "hub",
+      "address": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+      "code_id": 1257,
+      "binary_version_marker": "eris-staking-hub 1.5.0",
+      "sha256": "A8A1613C8BBFD3896B9A273DB2DEF08F7F681D08D423B7B7D1025E0856D0FB10",
+      "current_code_migration_height": 4090846,
+      "upload_timestamp": null,
+      "migration_timestamp": null
+    },
+    {
+      "contract": "ics20",
+      "address": "terra1e0mrzy8077druuu42vs0hu7ugguade0cj65dgtauyaw4gsl4kv0qtdf2au",
+      "code_id": 2724,
+      "binary_version_marker": "crates.io:cw20-ics20 1.1.2",
+      "sha256": "3D447C39BD379644E70CB8BB1FE08D2CAF05677D47C7C7F201B67D73259480A6",
+      "current_code_migration_height": 9872146,
+      "upload_timestamp": null,
+      "migration_timestamp": null
+    }
+  ],
+  "limitations": [
+    "Version labels identify the downloaded binary; an exact source-commit match has not been reproduced.",
+    "Historical block and store_code transaction queries returned HTTP 500 or 403 across multiple public providers. Upload and migration timestamps are unresolved.",
+    "The hub history response is not chronologically ordered; order by block height.",
+    "Proposal 9 updates migration admins, not code or internal configuration ownership."
+  ]
+}

@@ -1,0 +1,2406 @@
+[
+  {
+    "file_offset": 90,
+    "text": "~~~~~~"
+  },
+  {
+    "file_offset": 279,
+    "text": "abort"
+  },
+  {
+    "file_offset": 291,
+    "text": "db_read"
+  },
+  {
+    "file_offset": 305,
+    "text": "db_write"
+  },
+  {
+    "file_offset": 320,
+    "text": "db_remove"
+  },
+  {
+    "file_offset": 336,
+    "text": "db_scan"
+  },
+  {
+    "file_offset": 350,
+    "text": "db_next"
+  },
+  {
+    "file_offset": 364,
+    "text": "addr_validate"
+  },
+  {
+    "file_offset": 384,
+    "text": "addr_canonicalize"
+  },
+  {
+    "file_offset": 408,
+    "text": "addr_humanize"
+  },
+  {
+    "file_offset": 428,
+    "text": "secp256k1_verify"
+  },
+  {
+    "file_offset": 451,
+    "text": "secp256k1_recover_pubkey"
+  },
+  {
+    "file_offset": 482,
+    "text": "ed25519_verify"
+  },
+  {
+    "file_offset": 503,
+    "text": "ed25519_batch_verify"
+  },
+  {
+    "file_offset": 530,
+    "text": "debug"
+  },
+  {
+    "file_offset": 542,
+    "text": "query_chain"
+  },
+  {
+    "file_offset": 1260,
+    "text": "memory"
+  },
+  {
+    "file_offset": 1269,
+    "text": "instantiate"
+  },
+  {
+    "file_offset": 1284,
+    "text": "execute"
+  },
+  {
+    "file_offset": 1295,
+    "text": "migrate"
+  },
+  {
+    "file_offset": 1306,
+    "text": "query"
+  },
+  {
+    "file_offset": 1315,
+    "text": "interface_version_8"
+  },
+  {
+    "file_offset": 1338,
+    "text": "allocate"
+  },
+  {
+    "file_offset": 1350,
+    "text": "deallocate"
+  },
+  {
+    "file_offset": 1364,
+    "text": "requires_stargate"
+  },
+  {
+    "file_offset": 1385,
+    "text": "requires_iterator"
+  },
+  {
+    "file_offset": 1406,
+    "text": "requires_cosmwasm_1_1"
+  },
+  {
+    "file_offset": 1431,
+    "text": "__data_end"
+  },
+  {
+    "file_offset": 1444,
+    "text": "__heap_base"
+  },
+  {
+    "file_offset": 9512,
+    "text": "A0lj\""
+  },
+  {
+    "file_offset": 33976,
+    "text": "!A0k\""
+  },
+  {
+    "file_offset": 62506,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 62532,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 62549,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 74077,
+    "text": "j   ! "
+  },
+  {
+    "file_offset": 74103,
+    "text": "j \" # "
+  },
+  {
+    "file_offset": 80721,
+    "text": "A<j )7"
+  },
+  {
+    "file_offset": 81049,
+    "text": "A j '7"
+  },
+  {
+    "file_offset": 81476,
+    "text": "A(j (7"
+  },
+  {
+    "file_offset": 81617,
+    "text": "kA k!\""
+  },
+  {
+    "file_offset": 82352,
+    "text": "A j '7"
+  },
+  {
+    "file_offset": 83109,
+    "text": "A(j '7"
+  },
+  {
+    "file_offset": 84591,
+    "text": "A j '7"
+  },
+  {
+    "file_offset": 84856,
+    "text": " \"A k!\" "
+  },
+  {
+    "file_offset": 85031,
+    "text": "A j )7"
+  },
+  {
+    "file_offset": 85041,
+    "text": "A(j '7"
+  },
+  {
+    "file_offset": 85557,
+    "text": "A(j (7"
+  },
+  {
+    "file_offset": 86045,
+    "text": "A(j (7"
+  },
+  {
+    "file_offset": 86239,
+    "text": "A j '7"
+  },
+  {
+    "file_offset": 86249,
+    "text": "A(j (7"
+  },
+  {
+    "file_offset": 87180,
+    "text": "A(j (7"
+  },
+  {
+    "file_offset": 87190,
+    "text": "A j '7"
+  },
+  {
+    "file_offset": 92308,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 92890,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 97881,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 99297,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 101342,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 101594,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 102057,
+    "text": "A j $7"
+  },
+  {
+    "file_offset": 102067,
+    "text": "A(j %7"
+  },
+  {
+    "file_offset": 102689,
+    "text": "j $ % "
+  },
+  {
+    "file_offset": 103281,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 104716,
+    "text": "A j %7"
+  },
+  {
+    "file_offset": 106810,
+    "text": "A(lA(k!"
+  },
+  {
+    "file_offset": 109868,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 111111,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 111783,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 112334,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 113894,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 114898,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 116545,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 117958,
+    "text": "A j &7"
+  },
+  {
+    "file_offset": 117968,
+    "text": "A(j %7"
+  },
+  {
+    "file_offset": 118682,
+    "text": "A j %7"
+  },
+  {
+    "file_offset": 118692,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 118834,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 119059,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 119379,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 119603,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 119703,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 119948,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 120404,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 120914,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 121648,
+    "text": " ' (P\""
+  },
+  {
+    "file_offset": 122459,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 122612,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 122668,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 122785,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 122795,
+    "text": "A j %7"
+  },
+  {
+    "file_offset": 122844,
+    "text": " % 'V $ &V $ &Q"
+  },
+  {
+    "file_offset": 122878,
+    "text": " '!% &!$"
+  },
+  {
+    "file_offset": 122889,
+    "text": "A j + * % $ ) ("
+  },
+  {
+    "file_offset": 122940,
+    "text": "j ' & % $"
+  },
+  {
+    "file_offset": 123151,
+    "text": " ' & % $"
+  },
+  {
+    "file_offset": 123684,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 123772,
+    "text": " , - ) ("
+  },
+  {
+    "file_offset": 123823,
+    "text": " + * % $"
+  },
+  {
+    "file_offset": 124503,
+    "text": "A(j %7"
+  },
+  {
+    "file_offset": 125340,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 125489,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 125727,
+    "text": "A j %7"
+  },
+  {
+    "file_offset": 125737,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 126793,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 128210,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 128420,
+    "text": "A0lj!"
+  },
+  {
+    "file_offset": 128445,
+    "text": "j $ % "
+  },
+  {
+    "file_offset": 128770,
+    "text": "j ) +"
+  },
+  {
+    "file_offset": 128946,
+    "text": "j ( *"
+  },
+  {
+    "file_offset": 128968,
+    "text": "j ' & "
+  },
+  {
+    "file_offset": 129441,
+    "text": "j ' & , *"
+  },
+  {
+    "file_offset": 130353,
+    "text": "A(j %7"
+  },
+  {
+    "file_offset": 130791,
+    "text": "\"' %V "
+  },
+  {
+    "file_offset": 130805,
+    "text": "\"& $V $ &Q"
+  },
+  {
+    "file_offset": 130824,
+    "text": "j ' & % $"
+  },
+  {
+    "file_offset": 131133,
+    "text": "j $ %"
+  },
+  {
+    "file_offset": 133843,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 134138,
+    "text": "A j &7"
+  },
+  {
+    "file_offset": 134148,
+    "text": "A(j %7"
+  },
+  {
+    "file_offset": 135070,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 136067,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 137986,
+    "text": " % &P\""
+  },
+  {
+    "file_offset": 139381,
+    "text": "A(j '7"
+  },
+  {
+    "file_offset": 139391,
+    "text": "A j &7"
+  },
+  {
+    "file_offset": 140065,
+    "text": "A0j !)"
+  },
+  {
+    "file_offset": 140078,
+    "text": "A8j  )"
+  },
+  {
+    "file_offset": 140632,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 140812,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 141224,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 141628,
+    "text": "A j %7"
+  },
+  {
+    "file_offset": 141638,
+    "text": "A(j $7"
+  },
+  {
+    "file_offset": 162738,
+    "text": "tA k!"
+  },
+  {
+    "file_offset": 223321,
+    "text": "A@k ' & "
+  },
+  {
+    "file_offset": 223358,
+    "text": "j $ % "
+  },
+  {
+    "file_offset": 226265,
+    "text": "j ' & "
+  },
+  {
+    "file_offset": 226301,
+    "text": "j $ % "
+  },
+  {
+    "file_offset": 226767,
+    "text": " # \" "
+  },
+  {
+    "file_offset": 230027,
+    "text": "A0lj\""
+  },
+  {
+    "file_offset": 230439,
+    "text": "A0lA0k!"
+  },
+  {
+    "file_offset": 240458,
+    "text": "tA@j!"
+  },
+  {
+    "file_offset": 242183,
+    "text": "j # \"   "
+  },
+  {
+    "file_offset": 242905,
+    "text": "A0j ! "
+  },
+  {
+    "file_offset": 242921,
+    "text": "A j   "
+  },
+  {
+    "file_offset": 242928,
+    "text": " # \" "
+  },
+  {
+    "file_offset": 254870,
+    "text": "kA0n!"
+  },
+  {
+    "file_offset": 257514,
+    "text": "A@k!\""
+  },
+  {
+    "file_offset": 260256,
+    "text": "@ !  A"
+  },
+  {
+    "file_offset": 266423,
+    "text": "A0lA0k!"
+  },
+  {
+    "file_offset": 272032,
+    "text": "tA k!"
+  },
+  {
+    "file_offset": 273831,
+    "text": "!/ *("
+  },
+  {
+    "file_offset": 276256,
+    "text": "@!2 1"
+  },
+  {
+    "file_offset": 276626,
+    "text": "@!2 1"
+  },
+  {
+    "file_offset": 286302,
+    "text": "A@k 17"
+  },
+  {
+    "file_offset": 291078,
+    "text": "A;j!) "
+  },
+  {
+    "file_offset": 293048,
+    "text": "   !A"
+  },
+  {
+    "file_offset": 294295,
+    "text": "8\"3B "
+  },
+  {
+    "file_offset": 294302,
+    "text": "!1 2B "
+  },
+  {
+    "file_offset": 294905,
+    "text": "8\"3B "
+  },
+  {
+    "file_offset": 294912,
+    "text": "!1 2B "
+  },
+  {
+    "file_offset": 296393,
+    "text": "A(j 17"
+  },
+  {
+    "file_offset": 299748,
+    "text": "A j 97"
+  },
+  {
+    "file_offset": 299758,
+    "text": "A(j 87"
+  },
+  {
+    "file_offset": 299768,
+    "text": "A0j 77"
+  },
+  {
+    "file_offset": 299778,
+    "text": "A8j 47"
+  },
+  {
+    "file_offset": 299788,
+    "text": "A@k 37"
+  },
+  {
+    "file_offset": 302287,
+    "text": "@ , \"A"
+  },
+  {
+    "file_offset": 302706,
+    "text": "@ $ %A"
+  },
+  {
+    "file_offset": 302739,
+    "text": " , \"A"
+  },
+  {
+    "file_offset": 342595,
+    "text": "A@k\"\" "
+  },
+  {
+    "file_offset": 354134,
+    "text": " #   "
+  },
+  {
+    "file_offset": 354196,
+    "text": "j \" !"
+  },
+  {
+    "file_offset": 355447,
+    "text": "!# %B"
+  },
+  {
+    "file_offset": 355632,
+    "text": "j ' ( & $"
+  },
+  {
+    "file_offset": 356025,
+    "text": "\"2 )T"
+  },
+  {
+    "file_offset": 356052,
+    "text": "j ' ( & $"
+  },
+  {
+    "file_offset": 356106,
+    "text": " 2 )}\") )B"
+  },
+  {
+    "file_offset": 356127,
+    "text": "A0j 4 3 "
+  },
+  {
+    "file_offset": 356153,
+    "text": " & $ "
+  },
+  {
+    "file_offset": 356199,
+    "text": "A j ' ( & $"
+  },
+  {
+    "file_offset": 356217,
+    "text": "j + * % # "
+  },
+  {
+    "file_offset": 356272,
+    "text": " 1 0 ,B"
+  },
+  {
+    "file_offset": 356787,
+    "text": "F - ."
+  },
+  {
+    "file_offset": 356795,
+    "text": "Rr # %"
+  },
+  {
+    "file_offset": 357086,
+    "text": "!\" .!5 -!6 %!7 #!8 "
+  },
+  {
+    "file_offset": 357199,
+    "text": "A8j 67"
+  },
+  {
+    "file_offset": 358638,
+    "text": "j \" ! "
+  },
+  {
+    "file_offset": 364381,
+    "text": "jAxq "
+  },
+  {
+    "file_offset": 364893,
+    "text": "A|Ax "
+  },
+  {
+    "file_offset": 364910,
+    "text": "Axqj\""
+  },
+  {
+    "file_offset": 390464,
+    "text": "tA k!"
+  },
+  {
+    "file_offset": 392836,
+    "text": "A0lA0k!"
+  },
+  {
+    "file_offset": 397724,
+    "text": "tA k!"
+  },
+  {
+    "file_offset": 414230,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 414266,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 414283,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 449191,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 449227,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 449244,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 449598,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 449624,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 449641,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 464508,
+    "text": "A8j $B"
+  },
+  {
+    "file_offset": 464524,
+    "text": "A(j #B"
+  },
+  {
+    "file_offset": 468898,
+    "text": "A~sjj\""
+  },
+  {
+    "file_offset": 482999,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 483024,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 483330,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 483355,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 483603,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 483628,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 483934,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 483959,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 484217,
+    "text": "vrA?qA"
+  },
+  {
+    "file_offset": 484248,
+    "text": "vrA?qA"
+  },
+  {
+    "file_offset": 484422,
+    "text": "vrA?qA"
+  },
+  {
+    "file_offset": 484455,
+    "text": "tA<q!"
+  },
+  {
+    "file_offset": 484525,
+    "text": "tA0q!"
+  },
+  {
+    "file_offset": 508307,
+    "text": "   !A"
+  },
+  {
+    "file_offset": 512043,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 512353,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 512370,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 513724,
+    "text": "lkA0r:"
+  },
+  {
+    "file_offset": 513752,
+    "text": "pA0r:"
+  },
+  {
+    "file_offset": 513780,
+    "text": "pA0r:"
+  },
+  {
+    "file_offset": 513808,
+    "text": "pA0r:"
+  },
+  {
+    "file_offset": 513838,
+    "text": "pA0r:"
+  },
+  {
+    "file_offset": 513868,
+    "text": "pA0r:"
+  },
+  {
+    "file_offset": 513898,
+    "text": "pA0r:"
+  },
+  {
+    "file_offset": 513930,
+    "text": "pA0r:"
+  },
+  {
+    "file_offset": 513962,
+    "text": "pA0r:"
+  },
+  {
+    "file_offset": 513993,
+    "text": "nA0r:"
+  },
+  {
+    "file_offset": 515710,
+    "text": "vA0r:"
+  },
+  {
+    "file_offset": 515830,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 515870,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 515887,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 518844,
+    "text": "tkA>j"
+  },
+  {
+    "file_offset": 520004,
+    "text": "tkA>j"
+  },
+  {
+    "file_offset": 522832,
+    "text": "jAxq\""
+  },
+  {
+    "file_offset": 523108,
+    "text": "jAxq\""
+  },
+  {
+    "file_offset": 523185,
+    "text": "A kAxqA"
+  },
+  {
+    "file_offset": 523497,
+    "text": "jAxqA"
+  },
+  {
+    "file_offset": 523518,
+    "text": "jAxqA"
+  },
+  {
+    "file_offset": 523990,
+    "text": "jAxq\""
+  },
+  {
+    "file_offset": 524568,
+    "text": "jAxq "
+  },
+  {
+    "file_offset": 526793,
+    "text": "jjjj!"
+  },
+  {
+    "file_offset": 527465,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 527501,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 527518,
+    "text": "vA?qA"
+  },
+  {
+    "file_offset": 528636,
+    "text": "trrrA"
+  },
+  {
+    "file_offset": 528694,
+    "text": "A`Ir "
+  },
+  {
+    "file_offset": 528700,
+    "text": "ApIrE"
+  },
+  {
+    "file_offset": 528751,
+    "text": "trrrA"
+  },
+  {
+    "file_offset": 532053,
+    "text": "jA|q "
+  },
+  {
+    "file_offset": 532388,
+    "text": "A~qAnG"
+  },
+  {
+    "file_offset": 533632,
+    "text": "jA|q\""
+  },
+  {
+    "file_offset": 535818,
+    "text": "jjA' "
+  },
+  {
+    "file_offset": 536567,
+    "text": "jA|q\""
+  },
+  {
+    "file_offset": 536774,
+    "text": "A|qj\""
+  },
+  {
+    "file_offset": 540443,
+    "text": "jA|q\""
+  },
+  {
+    "file_offset": 541004,
+    "text": "A~qAnG "
+  },
+  {
+    "file_offset": 543516,
+    "text": "kA@k "
+  },
+  {
+    "file_offset": 545051,
+    "text": "balancedenomamountblocktransactioncontractsendermsg"
+  },
+  {
+    "file_offset": 545119,
+    "text": "heighttimechain_idfundsaddressindexinforeward_infoglobal_config_addrdefault_yearly_take_rategaugeassetclearstart_afterlimitdistributiontotal_vplast_taken_stakenharvestedyearly_take_ratestake_configconfigassetsrecipientupdatetake_assetfor_assetinitial_balancesinitial_balancereward_infos/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-json-wasm-0.5.2/src/de/mod.rsb"
+  },
+  {
+    "file_offset": 545523,
+    "text": "!attempt to subtract with overflow"
+  },
+  {
+    "file_offset": 545566,
+    "text": "attempt to add with overflowb"
+  },
+  {
+    "file_offset": 545610,
+    "text": "ruealse"
+  },
+  {
+    "file_offset": 545662,
+    "text": "a Display implementation returned an error unexpectedly"
+  },
+  {
+    "file_offset": 545734,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/string.rs"
+  },
+  {
+    "file_offset": 545826,
+    "text": "Errorconfig"
+  },
+  {
+    "file_offset": 545846,
+    "text": "asset_reward_distribution"
+  },
+  {
+    "file_offset": 545882,
+    "text": "actionasset/set_asset_reward_distributionasset/update_asset_configassetasset_config"
+  },
+  {
+    "file_offset": 545974,
+    "text": "total"
+  },
+  {
+    "file_offset": 545990,
+    "text": ",asset/whitelist_assetsassetswhitelist"
+  },
+  {
+    "file_offset": 546039,
+    "text": "asset_reward_rate"
+  },
+  {
+    "file_offset": 546066,
+    "text": "asset/remove_assetsunclaimed_rewards"
+  },
+  {
+    "file_offset": 546110,
+    "text": "shares"
+  },
+  {
+    "file_offset": 546126,
+    "text": "asset/stakeuseramountsharecontracts/asset-staking/src/contract.rs"
+  },
+  {
+    "file_offset": 546216,
+    "text": "attempt to subtract with overflowasset/unstakerecipienttotal sharestotal balanceuser_asset_reward_rate"
+  },
+  {
+    "file_offset": 546328,
+    "text": "asset/claim_rewardsreward_amountasset/distribute_take_rateTAKE_RECIPIENTskiptakeasset/distribute_bribesasset/distribute_bribes_callbackasset_bribes"
+  },
+  {
+    "file_offset": 546484,
+    "text": "asset/distribute_take_callbackasset/update_rewardsasset/update_rewards_callbackrewardsasset/track_bribes_callbackbribeASSET_WHITELIST_CONTROLLERASSET_GAUGEve3-asset-staking1.8.2asset/instantiate"
+  },
+  {
+    "file_offset": 546712,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/vec/mod.rs"
+  },
+  {
+    "file_offset": 546804,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cosmwasm-std-1.5.7/src/math/decimal.rscalled `Result::unwrap()` on an `Err` value"
+  },
+  {
+    "file_offset": 547012,
+    "text": "Denominator must not be zero"
+  },
+  {
+    "file_offset": 547048,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cosmwasm-std-1.5.7/src/math/uint128.rs"
+  },
+  {
+    "file_offset": 547168,
+    "text": "Multiplication overflow"
+  },
+  {
+    "file_offset": 547248,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cosmwasm-std-1.5.7/src/exports.rs"
+  },
+  {
+    "file_offset": 547504,
+    "text": "okerrorve3_shared::msgs_asset_staking::Configtype: ; key: "
+  },
+  {
+    "file_offset": 547580,
+    "text": "cosmwasm_std::math::decimal::Decimalve3_shared::msgs_asset_staking::AssetConfigRuntimecosmwasm_std::math::uint128::Uint128boolalloc::vec::Vec<ve3_shared::msgs_asset_staking::AssetDistribution>(cosmwasm_std::math::uint128::Uint128, cosmwasm_std::math::uint128::Uint128)"
+  },
+  {
+    "file_offset": 547872,
+    "text": "a Display implementation returned an error unexpectedly"
+  },
+  {
+    "file_offset": 547944,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/string.rs"
+  },
+  {
+    "file_offset": 548036,
+    "text": "Cw20ExecuteMsgtransferrecipientamountburnsendcontractmsgincrease_allowancespenderexpiresdecrease_allowancetransfer_fromownersend_fromburn_frommintupdate_minternew_minterupdate_marketingprojectdescriptionmarketingupload_logoErrorVerificationErrsource"
+  },
+  {
+    "file_offset": 548304,
+    "text": "RecoverPubkeyErr,"
+  },
+  {
+    "file_offset": 548336,
+    "text": "GenericErr"
+  },
+  {
+    "file_offset": 548364,
+    "text": "InvalidBase64InvalidDataSizeexpected0"
+  },
+  {
+    "file_offset": 548416,
+    "text": "actual"
+  },
+  {
+    "file_offset": 548440,
+    "text": "InvalidHexInvalidUtf8NotFoundkindParseErrtarget_type"
+  },
+  {
+    "file_offset": 548508,
+    "text": "SerializeErrsource_typeOverflow"
+  },
+  {
+    "file_offset": 548556,
+    "text": "DivideByZero,"
+  },
+  {
+    "file_offset": 548584,
+    "text": "ConversionOverflow"
+  },
+  {
+    "file_offset": 548620,
+    "text": "Error parsing decimal '': "
+  },
+  {
+    "file_offset": 548664,
+    "text": "invalid Uint128 '' - "
+  },
+  {
+    "file_offset": 548704,
+    "text": "OverflowErroroperation"
+  },
+  {
+    "file_offset": 548744,
+    "text": "operand1operand2DivideByZeroErroroperandAddSubMulPowShrShlConversionOverflowError"
+  },
+  {
+    "file_offset": 548844,
+    "text": "value"
+  },
+  {
+    "file_offset": 548860,
+    "text": "Only a single asset is allowedAsset can't be the same as rewardAsset can't be the same as staking rewardAsset already whitelistedAsset not whitelistedAmount cannot be zeroInvalid DistributionYearly take rate needs to be less or equal 50%"
+  },
+  {
+    "file_offset": 549376,
+    "text": "infoamount"
+  },
+  {
+    "file_offset": 549404,
+    "text": "AssetBaseCosmosMsgbankcustomstargatetype_urlvalueibcwasmgovGovMsgvoteproposal_idBankMsgsendto_addressamountburnWasmMsgexecutecontract_addrmsgfundsinstantiateadmincode_idlabelmigratenew_code_idupdate_adminclear_adminVoteOptionyesnoabstainno_with_vetoAddr"
+  },
+  {
+    "file_offset": 549660,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cw-storage-plus-1.2.0/src/keys.rs"
+  },
+  {
+    "file_offset": 549777,
+    "text": "1attempt to subtract with overflow/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cw-storage-plus-1.2.0/src/path.rs"
+  },
+  {
+    "file_offset": 549926,
+    "text": "nativecw20"
+  },
+  {
+    "file_offset": 549954,
+    "text": "AssetInfoBaseconfig"
+  },
+  {
+    "file_offset": 549982,
+    "text": "whitelistasset_config"
+  },
+  {
+    "file_offset": 550014,
+    "text": "asset_reward_distribution"
+  },
+  {
+    "file_offset": 550050,
+    "text": "shares"
+  },
+  {
+    "file_offset": 550066,
+    "text": "total"
+  },
+  {
+    "file_offset": 550082,
+    "text": "contracts/asset-staking/src/query.rs"
+  },
+  {
+    "file_offset": 550150,
+    "text": "user_asset_reward_rate"
+  },
+  {
+    "file_offset": 550182,
+    "text": "asset_reward_rate"
+  },
+  {
+    "file_offset": 550210,
+    "text": "unclaimed_rewards"
+  },
+  {
+    "file_offset": 550238,
+    "text": "cosmwasm_std::math::uint128::Uint128ve3_shared::msgs_asset_staking::Configcw20::msg::Cw20ExecuteMsgve3_shared::msgs_asset_staking::StakedBalanceRescosmwasm_std::query::QueryRequest<cosmwasm_std::results::empty::Empty>ve3_shared::msgs_asset_staking::ExecuteMsgve3_shared::msgs_asset_staking::PendingRewardsResalloc::vec::Vec<ve3_shared::msgs_asset_staking::PendingRewardsDetailRes>alloc::vec::Vec<ve3_shared::msgs_asset_staking::UserStakedBalanceRes>alloc::vec::Vec<ve3_shared::msgs_asset_staking::AssetDistribution>cosmwasm_std::results::contract_result::ContractResult<cosmwasm_std::binary::Binary>bool(cosmwasm_std::math::uint128::Uint128, cosmwasm_std::math::uint128::Uint128)cw2::ContractVersionalloc::vec::Vec<ve3_shared::msgs_asset_staking::PendingRewardsRes>ve3_shared::msgs_asset_staking::AssetConfigRuntimealloc::vec::Vec<ve3_shared::msgs_asset_staking::AssetInfoWithRuntime>cosmwasm_std::math::decimal::Decimalcosmwasm_std::results::contract_result::ContractResult<cosmwasm_std::results::response::Response>cw20::query::Cw20QueryMsgalloc::vec::Vec<cw_asset::asset_info::AssetInfoBase<cosmwasm_std::addresses::Addr>>ve3_shared::helpers::assets::Assetsalloc::vec::Vec<ve3_shared::msgs_asset_staking::StakedBalanceRes>cw20::query::BalanceResponsecosmwasm_std::types::Envve3_shared::msgs_asset_staking::Cw20HookMsgve3_shared::msgs_asset_staking::InstantiateMsgcosmwasm_std::query::bank::BalanceResponsecosmwasm_std::types::MessageInfove3_shared::msgs_global_config::MigrateMsgve3_shared::msgs_asset_staking::QueryMsgQuerier contract error: "
+  },
+  {
+    "file_offset": 551794,
+    "text": "Querier system error: "
+  },
+  {
+    "file_offset": 551826,
+    "text": "Serializing QueryRequest: "
+  },
+  {
+    "file_offset": 551862,
+    "text": "EventtypeattributesAttributekeyvalueContractVersioncontractversioncontract_info"
+  },
+  {
+    "file_offset": 551950,
+    "text": "missing field ``"
+  },
+  {
+    "file_offset": 551982,
+    "text": "unknown field ``, there are no fields"
+  },
+  {
+    "file_offset": 552038,
+    "text": "`, expected ,"
+  },
+  {
+    "file_offset": 552066,
+    "text": "invalid length , expected "
+  },
+  {
+    "file_offset": 552110,
+    "text": "duplicate field `"
+  },
+  {
+    "file_offset": 552146,
+    "text": "unknown variant ``, there are no variants"
+  },
+  {
+    "file_offset": 552222,
+    "text": "invalid base64: "
+  },
+  {
+    "file_offset": 552246,
+    "text": "BankQuerysupplydenombalanceaddressall_balancesBalanceResponseamount"
+  },
+  {
+    "file_offset": 552322,
+    "text": "cw_asset::asset_info::AssetInfoBase<cosmwasm_std::addresses::Addr>/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/vec/mod.rs"
+  },
+  {
+    "file_offset": 552482,
+    "text": "StakeConfigdefaultastroportcontractreward_infosve3"
+  },
+  {
+    "file_offset": 552598,
+    "text": "ve3-asset-staking1.8.2previous_contract_nameprevious_contract_versionnew_contract_namenew_contract_versionMigrateMsgclear"
+  },
+  {
+    "file_offset": 552730,
+    "text": "IbcQueryport_idlist_channelschannelchannel_id"
+  },
+  {
+    "file_offset": 552818,
+    "text": "StakedBalanceResassetsharestotal_sharesconfigPoolStakersQuerystart_afterlimit"
+  },
+  {
+    "file_offset": 552922,
+    "text": "AssetDistributiondistributiontotal_vpPendingRewardsResstaked_asset_sharereward_asset"
+  },
+  {
+    "file_offset": 553030,
+    "text": "AssetConfigRuntimelast_taken_stakenharvestedyearly_take_ratestake_configV"
+  },
+  {
+    "file_offset": 553142,
+    "text": "AssetConfigAssetInfoWithRuntimeinfowhitelistedUserStakedBalanceResuserbalance"
+  },
+  {
+    "file_offset": 553238,
+    "text": "AllPendingRewardsQueryaddress"
+  },
+  {
+    "file_offset": 553278,
+    "text": "AllStakedBalancesQueryPendingRewardsDetailRessharestaked_assetAssetInfoWithConfig"
+  },
+  {
+    "file_offset": 553378,
+    "text": "Configreward_infoglobal_config_addrdefault_yearly_take_rategauge"
+  },
+  {
+    "file_offset": 553474,
+    "text": "QueryMsgwhitelisted_assetswhitelisted_asset_detailsreward_distributionstaked_balancepending_rewardsall_staked_balancesall_pending_rewardsall_pending_rewards_detailtotal_staked_balancespool_stakers"
+  },
+  {
+    "file_offset": 553758,
+    "text": "ExecuteMsgreceivestakerecipientunstakeclaim_rewardclaim_rewardsassetswhitelist_assetsremove_assetsupdate_asset_configset_asset_reward_distributionupdate_rewardsdistribute_take_rateupdatedistribute_bribescallbackAssetQuery"
+  },
+  {
+    "file_offset": 554102,
+    "text": "CallbackMsginitial_balancetrack_bribesfor_assetinitial_balancesdistribute_taketake_asset"
+  },
+  {
+    "file_offset": 554222,
+    "text": "Cw20HookMsg"
+  },
+  {
+    "file_offset": 554274,
+    "text": "Coindenomamount"
+  },
+  {
+    "file_offset": 554306,
+    "text": "Empty"
+  },
+  {
+    "file_offset": 554322,
+    "text": "a tuple of size 2"
+  },
+  {
+    "file_offset": 554454,
+    "text": "Cw20QueryMsgtoken_infoallowanceownerspendermintermarketing_infodownload_logoall_allowancesall_accountsBalanceResponseExpirationat_heightat_timenevero"
+  },
+  {
+    "file_offset": 554626,
+    "text": "IbcMsgtransferchannel_idto_addressamounttimeoutsend_packetdataclose_channelIbcTimeoutblocktimestampIbcTimeoutBlockrevisionheighttransactioncontracttimechain_idsenderfundsaddressindexSubMsgidmsggas_limitreply_onReplyOnalwayserrorsuccessneverResponsemessagesattributesevents"
+  },
+  {
+    "file_offset": 554946,
+    "text": "a Display implementation returned an error unexpectedly"
+  },
+  {
+    "file_offset": 555018,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/string.rs"
+  },
+  {
+    "file_offset": 555110,
+    "text": "Cw20ReceiveMsgErrorinvalid Uint64 '' - "
+  },
+  {
+    "file_offset": 555166,
+    "text": "BatchErrGenericErrInvalidHashFormatInvalidSignatureFormatInvalidPubkeyFormatInvalidRecoveryParamUnknownErrerror_codex"
+  },
+  {
+    "file_offset": 555322,
+    "text": "QueryRequestbankcustomstargatepathdataibcwasmWasmQuerysmartcontract_addrmsgrawkeycontract_info"
+  },
+  {
+    "file_offset": 555442,
+    "text": "a Display implementation returned an error unexpectedly"
+  },
+  {
+    "file_offset": 555514,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/string.rs"
+  },
+  {
+    "file_offset": 555606,
+    "text": "urlembeddedsvgpngErrorattempt to join into collection with len > usize::MAXmid > len"
+  },
+  {
+    "file_offset": 555698,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/str.rs"
+  },
+  {
+    "file_offset": 555802,
+    "text": "InvalidHashFormatInvalidSignatureFormatInvalidRecoveryParamUnknownErrerror_code"
+  },
+  {
+    "file_offset": 555898,
+    "text": "asset_reward_rate"
+  },
+  {
+    "file_offset": 555926,
+    "text": "shares"
+  },
+  {
+    "file_offset": 555942,
+    "text": "unclaimed_rewards"
+  },
+  {
+    "file_offset": 555970,
+    "text": "total"
+  },
+  {
+    "file_offset": 555986,
+    "text": "asset_config"
+  },
+  {
+    "file_offset": 556006,
+    "text": "contracts/asset-staking/src/query.rs"
+  },
+  {
+    "file_offset": 556064,
+    "text": "attempt to subtract with overflow"
+  },
+  {
+    "file_offset": 556116,
+    "text": "owner"
+  },
+  {
+    "file_offset": 556128,
+    "text": "attempt to add with overflowdenomamountDenominator must not be zero"
+  },
+  {
+    "file_offset": 556204,
+    "text": "Multiplication overflow"
+  },
+  {
+    "file_offset": 556236,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cosmwasm-std-1.5.7/src/math/uint128.rs"
+  },
+  {
+    "file_offset": 556372,
+    "text": "called `Result::unwrap()` on an `Err` value"
+  },
+  {
+    "file_offset": 556448,
+    "text": "QueryRequestbankcustomstargatepathdataibcwasmIbcQueryport_idlist_channelschannelchannel_idBankQuerysupplybalanceaddressall_balancesWasmQuerysmartcontract_addrmsgrawkeycontract_infove3_shared::msgs_bribe_manager::ExecuteMsgve3_shared::msgs_asset_staking::Cw20HookMsgve3_shared::msgs_asset_staking::ExecuteMsgcw20::msg::Cw20ExecuteMsgve3_shared::msgs_connector_alliance::ExecuteMsgcosmwasm_std::query::QueryRequest<cosmwasm_std::results::empty::Empty>cw20::query::Cw20QueryMsgve3_shared::adapters::astroport::Cw20Msgve3_shared::adapters::astroport::AstroportExecuteMsgcosmwasm_std::query::bank::BalanceResponsealloc::vec::Vec<cosmwasm_std::addresses::Addr>cosmwasm_std::addresses::Addrcw20::query::BalanceResponseQuerier contract error: "
+  },
+  {
+    "file_offset": 557192,
+    "text": "Querier system error: "
+  },
+  {
+    "file_offset": 557224,
+    "text": "Serializing QueryRequest: "
+  },
+  {
+    "file_offset": 557260,
+    "text": "Empty/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cw-storage-plus-1.2.0/src/path.rs"
+  },
+  {
+    "file_offset": 557386,
+    "text": "attempt to subtract with overflow"
+  },
+  {
+    "file_offset": 557430,
+    "text": "infoat_heightat_timenevernativecw20"
+  },
+  {
+    "file_offset": 557490,
+    "text": "a Display implementation returned an error unexpectedly"
+  },
+  {
+    "file_offset": 557562,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/string.rs"
+  },
+  {
+    "file_offset": 557670,
+    "text": "Cw20ExecuteMsgtransferrecipientburnsendcontractincrease_allowancespenderexpiresdecrease_allowancetransfer_fromsend_fromburn_frommintupdate_minternew_minterupdate_marketingprojectdescriptionmarketingupload_logourlembeddedsvgpngCw20QueryMsgtoken_infoallowancemintermarketing_infodownload_logoall_allowancesstart_afterlimitall_accountsCw20ReceiveMsgsenderError)missing field ``"
+  },
+  {
+    "file_offset": 558062,
+    "text": "unknown field ``, there are no fields"
+  },
+  {
+    "file_offset": 558118,
+    "text": "`, expected "
+  },
+  {
+    "file_offset": 558146,
+    "text": "duplicate field `"
+  },
+  {
+    "file_offset": 558198,
+    "text": "' - invalid Uint128 '"
+  },
+  {
+    "file_offset": 558238,
+    "text": "OverflowErroroperation"
+  },
+  {
+    "file_offset": 558278,
+    "text": "operand1operand2AddSubMulPowShrShl/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-json-wasm-0.5.2/src/de/mod.rs"
+  },
+  {
+    "file_offset": 558442,
+    "text": "AssetBaseExpiration"
+  },
+  {
+    "file_offset": 558491,
+    "text": "packages/ve3-shared/src/adapters/bribe_manager.rs"
+  },
+  {
+    "file_offset": 558573,
+    "text": "addressesAddress Type "
+  },
+  {
+    "file_offset": 558605,
+    "text": "address_listCONNECTOR__"
+  },
+  {
+    "file_offset": 558637,
+    "text": "only cw20BRIBE_MANAGERAstroportExecuteMsgclaim_rewardslp_tokensdepositwithdrawlp_tokenreceiveCw20MsgExecuteMsgreceiverassets|+"
+  },
+  {
+    "file_offset": 558769,
+    "text": "UnauthorizedUnauthorized missing right: (, "
+  },
+  {
+    "file_offset": 558837,
+    "text": "Callbacks can only be invoked by the contract itselfNot allowed to send funds with the execution.Not found: "
+  },
+  {
+    "file_offset": 558953,
+    "text": "Not supported: "
+  },
+  {
+    "file_offset": 558977,
+    "text": "Not supported: Asset InfoInsufficient balance: "
+  },
+  {
+    "file_offset": 559033,
+    "text": "Wrong deposit: "
+  },
+  {
+    "file_offset": 559057,
+    "text": "Contract_name does not match: prev: , new: "
+  },
+  {
+    "file_offset": 559117,
+    "text": ", containing: "
+  },
+  {
+    "file_offset": 559149,
+    "text": "nextperiodperiodsfeegaugeCw20HookMsgstakeunstakeupdate_configcallbackCallbackMsgconfigassetdistributiontotal_vpAssetDistributionyearly_take_ratestake_configAssetConfigAssetInfoWithConfigupdate_rewardsinitial_balancetrack_bribesfor_assetinitial_balancesdistribute_bribesdistribute_taketake_assetclaim_rewardwhitelist_assetsremove_assetsupdate_asset_configset_asset_reward_distributiondistribute_take_rateupdateBribeDistributionfuncstartendfunc_typespecificFuncTypelinearbezierease_in_out_cubicease_in_cubicease_out_cubicparametricallow_anyadd_bribebribefor_infowithdraw_bribesclaim_bribesclaim_rewards_callbackbond_rewards_callbackinitialAllianceDelegateMsgdelegationsAllianceUndelegateMsgundelegationsAllianceDelegationvalidatorAllianceRedelegationsrc_validatordst_validatorAllianceRedelegateMsgredelegationsdistribute_rebasealliance_delegatealliance_undelegatealliance_redelegateremove_validatordefaultastroportStakeConfigreward_infosve3"
+  },
+  {
+    "file_offset": 560113,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/core/src/str/pattern.rs"
+  },
+  {
+    "file_offset": 560209,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cw-asset-3.1.1/src/asset_info.rsnativecw20:{contract_addr}native:{denom}|native:"
+  },
+  {
+    "file_offset": 560361,
+    "text": "cw20:"
+  },
+  {
+    "file_offset": 560393,
+    "text": "std error encountered while handling assets: "
+  },
+  {
+    "file_offset": 560449,
+    "text": "overflow error encountered while handling assets: "
+  },
+  {
+    "file_offset": 560509,
+    "text": "invalid asset type ``; must be either `native` or `cw20`"
+  },
+  {
+    "file_offset": 560581,
+    "text": "invalid asset info ``; must be in the format ``"
+  },
+  {
+    "file_offset": 560653,
+    "text": "invalid asset ``; must be in the format `native:{denom}:{amount}` or `cw20:{contract_addr}:{amount}``="
+  },
+  {
+    "file_offset": 560769,
+    "text": "invalid asset amount ``; must be an 128-bit unsigned integer"
+  },
+  {
+    "file_offset": 560845,
+    "text": "failed to parse sdk coin string `"
+  },
+  {
+    "file_offset": 560897,
+    "text": "denom `` is not in the whitelist; must be `"
+  },
+  {
+    "file_offset": 560965,
+    "text": "asset `` is not found in asset list"
+  },
+  {
+    "file_offset": 561017,
+    "text": "native coins do not have the `` method"
+  },
+  {
+    "file_offset": 561073,
+    "text": "cannot cast asset  to cosmwasm_std::Coin"
+  },
+  {
+    "file_offset": 561129,
+    "text": "attempt to join into collection with len > usize::MAXmid > len"
+  },
+  {
+    "file_offset": 561201,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/str.rs"
+  },
+  {
+    "file_offset": 561325,
+    "text": "contract_info"
+  },
+  {
+    "file_offset": 561349,
+    "text": "contractversion"
+  },
+  {
+    "file_offset": 561405,
+    "text": "a Display implementation returned an error unexpectedly"
+  },
+  {
+    "file_offset": 561477,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/string.rs"
+  },
+  {
+    "file_offset": 561569,
+    "text": "Errorcw2::ContractVersion"
+  },
+  {
+    "file_offset": 561621,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-json-wasm-0.5.2/src/de/mod.rs"
+  },
+  {
+    "file_offset": 561741,
+    "text": "attempt to subtract with overflow"
+  },
+  {
+    "file_offset": 561783,
+    "text": "attempt to add with overflowcontractversioncw2::ContractVersiontype: ; key: "
+  },
+  {
+    "file_offset": 561891,
+    "text": "missing field ``<B"
+  },
+  {
+    "file_offset": 561923,
+    "text": "unknown field ``, there are no fields"
+  },
+  {
+    "file_offset": 561979,
+    "text": "`, expected \\B"
+  },
+  {
+    "file_offset": 562007,
+    "text": "duplicate field `"
+  },
+  {
+    "file_offset": 562071,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cw-storage-plus-1.2.0/src/iter_helpers.rs"
+  },
+  {
+    "file_offset": 562191,
+    "text": "Could not read 2 byte length/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cw-storage-plus-1.2.0/src/helpers.rs"
+  },
+  {
+    "file_offset": 562341,
+    "text": "attempt to add with overflow"
+  },
+  {
+    "file_offset": 562449,
+    "text": "only supports namespaces up to length 0xFFFFlD"
+  },
+  {
+    "file_offset": 562517,
+    "text": "NoneSome"
+  },
+  {
+    "file_offset": 562541,
+    "text": "FromUtf8Errorbytes"
+  },
+  {
+    "file_offset": 562577,
+    "text": "error"
+  },
+  {
+    "file_offset": 562601,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/base64-0.21.7/src/encode.rs"
+  },
+  {
+    "file_offset": 562709,
+    "text": "usize overflow when calculating b64 length"
+  },
+  {
+    "file_offset": 562769,
+    "text": "integer overflow when calculating buffer size/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/base64-0.21.7/src/engine/mod.rs"
+  },
+  {
+    "file_offset": 562925,
+    "text": "Invalid UTF8"
+  },
+  {
+    "file_offset": 562974,
+    "text": "attempt to add with overflow"
+  },
+  {
+    "file_offset": 563020,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/bnum-0.10.0/src/buint/radix.rs"
+  },
+  {
+    "file_offset": 563140,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cosmwasm-std-1.5.7/src/math/uint256.rsattempt to divide by zero"
+  },
+  {
+    "file_offset": 563284,
+    "text": "Cannot parse request:  in: "
+  },
+  {
+    "file_offset": 563328,
+    "text": "Cannot parse response: "
+  },
+  {
+    "file_offset": 563368,
+    "text": "No such contract: "
+  },
+  {
+    "file_offset": 563396,
+    "text": "No such code: "
+  },
+  {
+    "file_offset": 563420,
+    "text": "Unknown system errorUnsupported query type: "
+  },
+  {
+    "file_offset": 563472,
+    "text": "SystemErrorinvalid_requestinvalid_responseno_such_contractno_such_codeunknownunsupported_request"
+  },
+  {
+    "file_offset": 563616,
+    "text": "errorrequest4I"
+  },
+  {
+    "file_offset": 563644,
+    "text": "response4I"
+  },
+  {
+    "file_offset": 563668,
+    "text": "addrhI"
+  },
+  {
+    "file_offset": 563680,
+    "text": "code_id"
+  },
+  {
+    "file_offset": 563708,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/bnum-0.10.0/src/buint/mod.rs"
+  },
+  {
+    "file_offset": 563820,
+    "text": "attempt to shift left with overflow/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/bnum-0.10.0/src/buint/checked.rs"
+  },
+  {
+    "file_offset": 563992,
+    "text": "a Display implementation returned an error unexpectedly"
+  },
+  {
+    "file_offset": 564064,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/string.rs"
+  },
+  {
+    "file_offset": 564156,
+    "text": "Error"
+  },
+  {
+    "file_offset": 564172,
+    "text": "cosmwasm_std::results::system_result::SystemResult<cosmwasm_std::results::contract_result::ContractResult<cosmwasm_std::binary::Binary>>Verification error: "
+  },
+  {
+    "file_offset": 564336,
+    "text": "Recover pubkey error: "
+  },
+  {
+    "file_offset": 564368,
+    "text": "Generic error: "
+  },
+  {
+    "file_offset": 564392,
+    "text": "Invalid Base64 string: "
+  },
+  {
+    "file_offset": 564424,
+    "text": "Invalid data size: expected= actual=\\L"
+  },
+  {
+    "file_offset": 564476,
+    "text": "Invalid hex string: "
+  },
+  {
+    "file_offset": 564504,
+    "text": "Cannot decode UTF8 bytes into string: "
+  },
+  {
+    "file_offset": 564552,
+    "text": " not found"
+  },
+  {
+    "file_offset": 564580,
+    "text": "Error parsing into type : "
+  },
+  {
+    "file_offset": 564624,
+    "text": "Error serializing type "
+  },
+  {
+    "file_offset": 564664,
+    "text": "Overflow: "
+  },
+  {
+    "file_offset": 564684,
+    "text": "Divide by zero: `M"
+  },
+  {
+    "file_offset": 564708,
+    "text": "Conversion error: AddSubMulPowShrShlCannot  with  and "
+  },
+  {
+    "file_offset": 564788,
+    "text": "Cannot divide  by zero"
+  },
+  {
+    "file_offset": 564828,
+    "text": "Denominator must not be zeroMultiplication overflowContractResultokerror1N"
+  },
+  {
+    "file_offset": 564964,
+    "text": "a Display implementation returned an error unexpectedly"
+  },
+  {
+    "file_offset": 565036,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/string.rs"
+  },
+  {
+    "file_offset": 565128,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/core/src/str/pattern.rsError"
+  },
+  {
+    "file_offset": 565228,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cosmwasm-std-1.5.7/src/math/decimal.rsMultiplication overflow"
+  },
+  {
+    "file_offset": 565360,
+    "text": "called `Result::unwrap()` on an `Err` value"
+  },
+  {
+    "file_offset": 565436,
+    "text": "Value too big"
+  },
+  {
+    "file_offset": 565468,
+    "text": "Error parsing fractionalUnexpected number of dotsError parsing wholeCannot parse more than  fractional digits"
+  },
+  {
+    "file_offset": 565608,
+    "text": "attempt to multiply with overflow"
+  },
+  {
+    "file_offset": 565668,
+    "text": "Division failed - denominator must not be zero"
+  },
+  {
+    "file_offset": 565740,
+    "text": "Division failed - multiplication overflow"
+  },
+  {
+    "file_offset": 565808,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cosmwasm-std-1.5.7/src/math/uint128.rsDenominator must not be zero"
+  },
+  {
+    "file_offset": 565996,
+    "text": "attempt to add with overflow"
+  },
+  {
+    "file_offset": 566048,
+    "text": "attempt to subtract with overflow"
+  },
+  {
+    "file_offset": 566108,
+    "text": "Parsing u128: "
+  },
+  {
+    "file_offset": 566132,
+    "text": "AddSubMulPowShrShlOverflowErroroperation"
+  },
+  {
+    "file_offset": 566188,
+    "text": "operand1"
+  },
+  {
+    "file_offset": 566212,
+    "text": "operand2"
+  },
+  {
+    "file_offset": 566236,
+    "text": "Decimal range exceededUint128Uint256"
+  },
+  {
+    "file_offset": 566296,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/core/src/iter/traits/accum.rs"
+  },
+  {
+    "file_offset": 566406,
+    "text": "attempt to add with overflow/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/vec/mod.rs<T"
+  },
+  {
+    "file_offset": 566526,
+    "text": "missing field ``"
+  },
+  {
+    "file_offset": 566558,
+    "text": "duplicate field `"
+  },
+  {
+    "file_offset": 566594,
+    "text": "unknown variant ``, there are no variants"
+  },
+  {
+    "file_offset": 566654,
+    "text": "`, expected "
+  },
+  {
+    "file_offset": 566682,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-json-wasm-0.5.2/src/de/mod.rs"
+  },
+  {
+    "file_offset": 566804,
+    "text": "attempt to subtract with overflow"
+  },
+  {
+    "file_offset": 566875,
+    "text": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+  },
+  {
+    "file_offset": 566986,
+    "text": "?456789:;<="
+  },
+  {
+    "file_offset": 567042,
+    "text": " !\"#$%&'()*+,-./0123"
+  },
+  {
+    "file_offset": 567195,
+    "text": "invalid base64: "
+  },
+  {
+    "file_offset": 567220,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cosmwasm-std-1.5.7/src/sections.rs"
+  },
+  {
+    "file_offset": 567342,
+    "text": "attempt to multiply with overflow"
+  },
+  {
+    "file_offset": 567394,
+    "text": "Cannot read section length"
+  },
+  {
+    "file_offset": 567462,
+    "text": "errorrequestresponseaddrcode_idkind"
+  },
+  {
+    "file_offset": 567502,
+    "text": "attempt to add with overflow/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/bnum-0.10.0/src/buint/mod.rs"
+  },
+  {
+    "file_offset": 567642,
+    "text": "!attempt to subtract with overflow"
+  },
+  {
+    "file_offset": 567683,
+    "text": "#attempt to shift left with overflow"
+  },
+  {
+    "file_offset": 567728,
+    "text": "attempt to shift right with overflow/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/bnum-0.10.0/src/buint/radix.rs"
+  },
+  {
+    "file_offset": 567898,
+    "text": "attempt to calculate the remainder with a divisor of zero"
+  },
+  {
+    "file_offset": 567962,
+    "text": "attempt to divide by zero"
+  },
+  {
+    "file_offset": 568022,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/bnum-0.10.0/src/buint/checked.rs"
+  },
+  {
+    "file_offset": 568134,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/bnum-0.10.0/src/digit.rs"
+  },
+  {
+    "file_offset": 568238,
+    "text": "Utf8Errorvalid_up_to"
+  },
+  {
+    "file_offset": 568274,
+    "text": "error_len"
+  },
+  {
+    "file_offset": 568302,
+    "text": "Invalid hash formatInvalid signature formatInvalid recovery parameter. Supported values: 0 and 1.Unknown error: "
+  },
+  {
+    "file_offset": 568422,
+    "text": "Batch errorGeneric errorInvalid public key formatokerrorM\\"
+  },
+  {
+    "file_offset": 568518,
+    "text": "a Display implementation returned an error unexpectedly"
+  },
+  {
+    "file_offset": 568590,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/alloc/src/string.rs"
+  },
+  {
+    "file_offset": 568698,
+    "text": "Error"
+  },
+  {
+    "file_offset": 568730,
+    "text": "TL;DR: Value must not be empty in Storage::set but in most cases you can use Storage::remove instead. Long story: Getting empty values from storage is not well supported at the moment. Some of our internal interfaces cannot differentiate between a non-existent key and an empty value. Right now, you cannot rely on the behaviour of empty values. To protect you from trouble later on, we stop here. Sorry for the inconvenience! We highly welcome you to contribute to CosmWasm, making this more solid one way or the other.P]"
+  },
+  {
+    "file_offset": 569258,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cosmwasm-std-1.5.7/src/imports.rs`_"
+  },
+  {
+    "file_offset": 569398,
+    "text": "addr_validate errored: "
+  },
+  {
+    "file_offset": 569430,
+    "text": "input too long for addr_validateaddr_canonicalize errored: "
+  },
+  {
+    "file_offset": 569498,
+    "text": "input too long for addr_canonicalizeaddr_humanize errored: "
+  },
+  {
+    "file_offset": 569566,
+    "text": "MessageTooLong must not happen. This is a bug in the VM."
+  },
+  {
+    "file_offset": 569662,
+    "text": "Error code 2 unused since CosmWasm 0.15. This is a bug in the VM."
+  },
+  {
+    "file_offset": 569754,
+    "text": "InvalidHashFormat must not happen. This is a bug in the VM."
+  },
+  {
+    "file_offset": 569870,
+    "text": "Region pointer is null"
+  },
+  {
+    "file_offset": 569902,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/cosmwasm-std-1.5.7/src/memory.rs"
+  },
+  {
+    "file_offset": 570014,
+    "text": "Region starts at null pointer"
+  },
+  {
+    "file_offset": 570078,
+    "text": "Control character found in string.EOF while parsing a list.EOF while parsing an object.EOF while parsing a string.EOF while parsing a JSON value.Expected this character to be a `':'`.Expected a high surrogate (D800"
+  },
+  {
+    "file_offset": 570295,
+    "text": "DBFF).Expected this character to be either a `','` ora `']'`.Expected a low surrogate (DC00"
+  },
+  {
+    "file_offset": 570389,
+    "text": "DFFF).Expected this character to be either a `','` or a `'}'`.Expected to parse either a `true`, `false`, or a `null`.Expected this character to start a JSON value.Invalid escape sequence.Invalid number.Invalid typeInvalid unicode code point.Object key is not a string.Found a lone surrogate, which can exist in JSON but cannot be encoded to UTF-8.JSON has non-whitespace trailing characters after the value.JSON has a comma after the last value in an array or map.JSON is nested too deeply, exceeded the recursion limit./usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-json-wasm-0.5.2/src/de/unescape.rs"
+  },
+  {
+    "file_offset": 571034,
+    "text": "attempt to add with overflowNon-hex ASCII character found"
+  },
+  {
+    "file_offset": 571118,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-json-wasm-0.5.2/src/de/mod.rs"
+  },
+  {
+    "file_offset": 571266,
+    "text": "Buffer is full"
+  },
+  {
+    "file_offset": 571290,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-json-wasm-0.5.2/src/ser/mod.rs"
+  },
+  {
+    "file_offset": 571398,
+    "text": "attempt to subtract with overflowfalse"
+  },
+  {
+    "file_offset": 571454,
+    "text": "/rustc/9b00956e56009bab2aa15d7bff10916599e3d6d6/library/core/src/iter/adapters/enumerate.rs"
+  },
+  {
+    "file_offset": 571568,
+    "text": "attempt to add with overflowinternal error: entered unreachable code: "
+  },
+  {
+    "file_offset": 571648,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/base64-0.21.7/src/engine/general_purpose/decode_suffix.rs"
+  },
+  {
+    "file_offset": 571822,
+    "text": "attempt to subtract with overflow"
+  },
+  {
+    "file_offset": 571890,
+    "text": "Impossible: must only have 0 to 8 input bytes in last chunk, with no invalid lengths"
+  },
+  {
+    "file_offset": 572078,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/base64-0.21.7/src/encode.rs"
+  },
+  {
+    "file_offset": 572186,
+    "text": "Invalid byte , offset ."
+  },
+  {
+    "file_offset": 572234,
+    "text": "Encoded text cannot have a 6-bit remainder.Invalid last symbol "
+  },
+  {
+    "file_offset": 572322,
+    "text": "Invalid padding/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/base64-0.21.7/src/engine/general_purpose/decode.rs"
+  },
+  {
+    "file_offset": 572457,
+    "text": "1attempt to subtract with overflow"
+  },
+  {
+    "file_offset": 572516,
+    "text": "attempt to add with overflowsk"
+  },
+  {
+    "file_offset": 572992,
+    "text": "/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/base64-0.21.7/src/engine/general_purpose/mod.rs"
+  },
+  {
+    "file_offset": 573328,
+    "text": "`explicit panic/usr/local/cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.209/src/de/mod.rs"
+  },
+  {
+    "file_offset": 573468,
+    "text": "` or `"
+  },
+  {
+    "file_offset": 573500,
+    "text": "one of , "
+  },
+  {
+    "file_offset": 573572,
+    "text": "/rust/deps/dlmalloc-0.2.6/src/dlmalloc.rsassertion failed: psize >= size + min_overhead"
+  },
+  {
+    "file_offset": 573676,
+    "text": "assertion failed: psize <= size + max_overhead"
+  },
+  {
+    "file_offset": 573740,
+    "text": "memory allocation of  bytes failed"
+  },
+  {
+    "file_offset": 573792,
+    "text": "library/std/src/alloc.rs,q"
+  },
+  {
+    "file_offset": 573832,
+    "text": "cannot modify the panic hook from a panicking threadTq"
+  },
+  {
+    "file_offset": 573892,
+    "text": "library/std/src/panicking.rs"
+  },
+  {
+    "file_offset": 574040,
+    "text": "Error"
+  },
+  {
+    "file_offset": 574072,
+    "text": "capacity overflow"
+  },
+  {
+    "file_offset": 574100,
+    "text": "library/alloc/src/raw_vec.rs`r"
+  },
+  {
+    "file_offset": 574144,
+    "text": "a formatting trait implementation returned an error"
+  },
+  {
+    "file_offset": 574212,
+    "text": "library/alloc/src/fmt.rs"
+  },
+  {
+    "file_offset": 574255,
+    "text": ")) should be <= len (is `at` split index (is "
+  },
+  {
+    "file_offset": 574324,
+    "text": "cannot parse integer from empty stringinvalid digit found in stringnumber too large to fit in target typenumber too small to fit in target typenumber would be zero for non-zero typelibrary/core/src/fmt/mod.rs)..0123456789abcdef"
+  },
+  {
+    "file_offset": 574560,
+    "text": ":[called `Option::unwrap()` on a `None` value"
+  },
+  {
+    "file_offset": 574632,
+    "text": "panicked at :"
+  },
+  {
+    "file_offset": 574664,
+    "text": "index out of bounds: the len is  but the index is "
+  },
+  {
+    "file_offset": 574776,
+    "text": "     { ,  {"
+  },
+  {
+    "file_offset": 574790,
+    "text": "} }(("
+  },
+  {
+    "file_offset": 574798,
+    "text": "]library/core/src/fmt/num.rs"
+  },
+  {
+    "file_offset": 574844,
+    "text": "0x00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899assertion failed: *curr > 19"
+  },
+  {
+    "file_offset": 575128,
+    "text": "range start index  out of range for slice of length dv"
+  },
+  {
+    "file_offset": 575196,
+    "text": "range end index "
+  },
+  {
+    "file_offset": 575228,
+    "text": "slice index starts at  but ends at "
+  },
+  {
+    "file_offset": 575280,
+    "text": "invalid utf-8 sequence of  bytes from index "
+  },
+  {
+    "file_offset": 575340,
+    "text": "incomplete utf-8 byte sequence from index "
+  },
+  {
+    "file_offset": 575588,
+    "text": "[...]begin <= end ( <= ) when slicing ``"
+  },
+  {
+    "file_offset": 575663,
+    "text": "byte index  is not a char boundary; it is inside  (bytes ) of `"
+  },
+  {
+    "file_offset": 575767,
+    "text": " is out of bounds of `"
+  },
+  {
+    "file_offset": 575815,
+    "text": "library/core/src/str/mod.rs"
+  },
+  {
+    "file_offset": 575859,
+    "text": "library/core/src/unicode/printable.rs"
+  },
+  {
+    "file_offset": 576020,
+    "text": "';>NO"
+  },
+  {
+    "file_offset": 576072,
+    "text": ")14:EFIJNOde\\"
+  },
+  {
+    "file_offset": 576130,
+    "text": "./'(U"
+  },
+  {
+    "file_offset": 576174,
+    "text": " #%&(38:HJLPSUVXZ\\^`cefksx}"
+  },
+  {
+    "file_offset": 576765,
+    "text": "./?\\]_"
+  },
+  {
+    "file_offset": 576793,
+    "text": ")147:;=IJ]"
+  },
+  {
+    "file_offset": 576823,
+    "text": ")14:;EFIJ^de"
+  },
+  {
+    "file_offset": 576844,
+    "text": "):;EIW[\\^_de"
+  },
+  {
+    "file_offset": 576903,
+    "text": "INOWY^_"
+  },
+  {
+    "file_offset": 576953,
+    "text": "FGNOXZ\\^~"
+  },
+  {
+    "file_offset": 577011,
+    "text": "no7=?BE"
+  },
+  {
+    "file_offset": 577335,
+    "text": "library/core/src/unicode/unicode_data.rs@"
+  },
+  {
+    "file_offset": 577407,
+    "text": "library/core/src/escape.rs"
+  },
+  {
+    "file_offset": 577498,
+    "text": "+*0 ,o"
+  },
+  {
+    "file_offset": 577550,
+    "text": "L@4aP"
+  },
+  {
+    "file_offset": 577558,
+    "text": "QOo!R"
+  }
+]

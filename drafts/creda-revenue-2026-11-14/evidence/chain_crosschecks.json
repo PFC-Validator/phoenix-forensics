@@ -1,0 +1,315 @@
+[
+  {
+    "hash": "BC03266CC9B3E28936F5BD3ED7C9D5A55A5ADECF599E6C8E9387BF3D8572FDDA",
+    "indexer_type": "BORROW",
+    "timestamp": "2026-11-14T16:00:57Z",
+    "height": "23748542",
+    "code": 0,
+    "events": [
+      {
+        "type": "wasm",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+            "index": true
+          },
+          {
+            "key": "action",
+            "value": "creda-portfolio/borrow",
+            "index": true
+          },
+          {
+            "key": "portfolio",
+            "value": "terra1ly68gz0a8wsgk3hw5fxw4827mg8gsunx5wvf76",
+            "index": true
+          },
+          {
+            "key": "asset",
+            "value": "native:uluna:72000000000",
+            "index": true
+          },
+          {
+            "key": "value",
+            "value": "2324.65248",
+            "index": true
+          },
+          {
+            "key": "vamount",
+            "value": "57257497806",
+            "index": true
+          },
+          {
+            "key": "borrow_apr",
+            "value": "0.16542988974612204",
+            "index": true
+          },
+          {
+            "key": "lthf",
+            "value": "1.050259020887650662",
+            "index": true
+          },
+          {
+            "key": "borrowed_value",
+            "value": "4933.3935502701372",
+            "index": true
+          },
+          {
+            "key": "collateral_value",
+            "value": "5571.334494365768906",
+            "index": true
+          },
+          {
+            "key": "supplied_value",
+            "value": "5571.334494365768906",
+            "index": true
+          },
+          {
+            "key": "lt_value",
+            "value": "5181.34107976016508258",
+            "index": true
+          },
+          {
+            "key": "ltv_value",
+            "value": "5014.2010449291920154",
+            "index": true
+          },
+          {
+            "key": "msg_index",
+            "value": "0",
+            "index": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "hash": "A6FE99FB2B501B061D66C24C21CB6476A42ABEA4422046B8053218E0B2FEB0C3",
+    "indexer_type": "LIQUIDATE",
+    "timestamp": "2026-11-14T02:34:55Z",
+    "height": "23740177",
+    "code": 0,
+    "events": [
+      {
+        "type": "wasm",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+            "index": true
+          },
+          {
+            "key": "action",
+            "value": "creda-portfolio/flashloan",
+            "index": true
+          },
+          {
+            "key": "asset",
+            "value": "native:ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB:36483904",
+            "index": true
+          },
+          {
+            "key": "fee",
+            "value": "0",
+            "index": true
+          },
+          {
+            "key": "msg_index",
+            "value": "0",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "wasm",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+            "index": true
+          },
+          {
+            "key": "action",
+            "value": "creda-portfolio/liquidate",
+            "index": true
+          },
+          {
+            "key": "borrowed_value",
+            "value": "73.600700770707",
+            "index": true
+          },
+          {
+            "key": "collateral",
+            "value": "native:uluna",
+            "index": true
+          },
+          {
+            "key": "collateral_value",
+            "value": "112.7358932408618626",
+            "index": true
+          },
+          {
+            "key": "debt_repaid",
+            "value": "native:ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB:36483904",
+            "index": true
+          },
+          {
+            "key": "debt_repaid_usd",
+            "value": "36.467814598336",
+            "index": true
+          },
+          {
+            "key": "debt_vamount_repaid",
+            "value": "32685084",
+            "index": true
+          },
+          {
+            "key": "liquidated",
+            "value": "1088233175",
+            "index": true
+          },
+          {
+            "key": "liquidated_vamount",
+            "value": "1025147085",
+            "index": true
+          },
+          {
+            "key": "liquidation_bonus_liquidator",
+            "value": "97940986",
+            "index": true
+          },
+          {
+            "key": "liquidation_bonus_protocol",
+            "value": "10882331",
+            "index": true
+          },
+          {
+            "key": "liquidation_bonus_usd",
+            "value": "3.6467814598336",
+            "index": true
+          },
+          {
+            "key": "liquidator",
+            "value": "terra14452q6ypfn7xaque0hu8y9420xwu3y9gq7zw8f9rc82tx7rk2hlq8a7ca3",
+            "index": true
+          },
+          {
+            "key": "lt_value",
+            "value": "81.169843133420541072",
+            "index": true
+          },
+          {
+            "key": "lthf",
+            "value": "1.1028406290083321",
+            "index": true
+          },
+          {
+            "key": "lthf_before",
+            "value": "0.99985315414956403",
+            "index": true
+          },
+          {
+            "key": "ltv_value",
+            "value": "78.91512526860330382",
+            "index": true
+          },
+          {
+            "key": "max_liquidation_usd",
+            "value": "110.068515369043",
+            "index": true
+          },
+          {
+            "key": "portfolio",
+            "value": "terra1f0p979gm6evwkhz8ahw0vxvgsjs3gtf4ff0hhn",
+            "index": true
+          },
+          {
+            "key": "supplied_value",
+            "value": "112.7358932408618626",
+            "index": true
+          },
+          {
+            "key": "msg_index",
+            "value": "0",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "wasm",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+            "index": true
+          },
+          {
+            "key": "action",
+            "value": "creda-portfolio/callback_flash_loan",
+            "index": true
+          },
+          {
+            "key": "expected_balance_increase",
+            "value": "36483904",
+            "index": true
+          },
+          {
+            "key": "fee_amount",
+            "value": "0",
+            "index": true
+          },
+          {
+            "key": "new_balance",
+            "value": "72967808",
+            "index": true
+          },
+          {
+            "key": "new_borrow_vtotal",
+            "value": "164521676",
+            "index": true
+          },
+          {
+            "key": "new_supply_vtotal",
+            "value": "235115441",
+            "index": true
+          },
+          {
+            "key": "previous_balance",
+            "value": "36483904",
+            "index": true
+          },
+          {
+            "key": "previous_borrow_vtotal",
+            "value": "197206760",
+            "index": true
+          },
+          {
+            "key": "previous_supply_vtotal",
+            "value": "235115441",
+            "index": true
+          },
+          {
+            "key": "profit",
+            "value": "0",
+            "index": true
+          },
+          {
+            "key": "reserve_after",
+            "value": "4986745.52561371241530146",
+            "index": true
+          },
+          {
+            "key": "reserve_before",
+            "value": "4986745.52561371241530146",
+            "index": true
+          },
+          {
+            "key": "msg_index",
+            "value": "0",
+            "index": true
+          }
+        ]
+      }
+    ]
+  }
+]

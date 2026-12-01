@@ -1,0 +1,369 @@
+{
+  "snapshot_date": "2026-11-14",
+  "metrics_acquired": "2026-11-14T16:05:27.957866+00:00",
+  "metrics_height": "23748588",
+  "portfolios_acquired": "2026-11-14T16:06:55.794633+00:00",
+  "history_cutoff": "2026-11-14T16:00:57.490Z",
+  "history_first_event": "2025-11-01T07:37:33.042Z",
+  "history_last_event": "2026-11-14T16:00:57.490Z",
+  "contract_supply_usd": "385872.219522644596265118",
+  "contract_debt_usd": "93338.690005330457503274",
+  "indexed_portfolios": 199,
+  "positive_supply_portfolios": 117,
+  "positive_debt_portfolios": 49,
+  "zero_supply_and_debt_portfolios": 82,
+  "indexed_action_rows": 22993,
+  "distinct_transaction_ids": 22993,
+  "distinct_chain_hashes": 14976,
+  "indexed_types": {
+    "SUPPLY": 8820,
+    "WITHDRAW": 5473,
+    "BORROW": 2188,
+    "REPAY": 2555,
+    "CHANGE_COLLATERAL": 3803,
+    "CHANGE_EMODE": 91,
+    "LIQUIDATE": 63
+  },
+  "groups": [
+    {
+      "group": "public_community_daos",
+      "label": "Public / community DAO positions",
+      "indexed_portfolios": 3,
+      "positive_supply_portfolios": 2,
+      "positive_debt_portfolios": 0,
+      "supply_usd": "102791.86226192967392390709138484984665280809802427",
+      "collateral_only_supply_usd": "0",
+      "debt_usd": "0",
+      "supply_percent_of_contract": "26.638834583399548767662356950206028391091505935222"
+    },
+    {
+      "group": "tla_pooled_position",
+      "label": "TLA pooled contract position",
+      "indexed_portfolios": 1,
+      "positive_supply_portfolios": 1,
+      "positive_debt_portfolios": 0,
+      "supply_usd": "46551.990449825533763863225314169791405992851085708",
+      "collateral_only_supply_usd": "0",
+      "debt_usd": "0",
+      "supply_percent_of_contract": "12.064094820667355193908197716204699384763959343740"
+    },
+    {
+      "group": "identified_protocol_or_role_addresses",
+      "label": "Other identified protocol / role addresses",
+      "indexed_portfolios": 8,
+      "positive_supply_portfolios": 5,
+      "positive_debt_portfolios": 4,
+      "supply_usd": "16864.498360296841781653702422575742554394788370924",
+      "collateral_only_supply_usd": "0E-16",
+      "debt_usd": "3872.2762357194914402280585341856607795466607564010",
+      "supply_percent_of_contract": "4.3704878213724744337776184557844897013422873656202"
+    },
+    {
+      "group": "unlabelled",
+      "label": "Unlabelled portfolio addresses",
+      "indexed_portfolios": 187,
+      "positive_supply_portfolios": 109,
+      "positive_debt_portfolios": 45,
+      "supply_usd": "219663.86845059254663779642463014261458256503685226",
+      "collateral_only_supply_usd": "113944.23699665526022570000000000000000000000000000",
+      "debt_usd": "89466.413769610966063045941465814339220453339243598",
+      "supply_percent_of_contract": "56.926582774560621563732178284393689453129672218366"
+    }
+  ],
+  "historical_group_flows": [
+    {
+      "group": "public_community_daos",
+      "label": "Public / community DAO positions",
+      "action": "SUPPLY",
+      "action_rows": 1374,
+      "portfolio_count": 3,
+      "transaction_count": 1258,
+      "indicative_usd": "271563.7644388125633650"
+    },
+    {
+      "group": "public_community_daos",
+      "label": "Public / community DAO positions",
+      "action": "WITHDRAW",
+      "action_rows": 2,
+      "portfolio_count": 1,
+      "transaction_count": 2,
+      "indicative_usd": "58804.64374561832"
+    },
+    {
+      "group": "public_community_daos",
+      "label": "Public / community DAO positions",
+      "action": "BORROW",
+      "action_rows": 0,
+      "portfolio_count": 0,
+      "transaction_count": 0,
+      "indicative_usd": "0"
+    },
+    {
+      "group": "public_community_daos",
+      "label": "Public / community DAO positions",
+      "action": "REPAY",
+      "action_rows": 0,
+      "portfolio_count": 0,
+      "transaction_count": 0,
+      "indicative_usd": "0"
+    },
+    {
+      "group": "tla_pooled_position",
+      "label": "TLA pooled contract position",
+      "action": "SUPPLY",
+      "action_rows": 1267,
+      "portfolio_count": 1,
+      "transaction_count": 1267,
+      "indicative_usd": "648285.504761859387996454"
+    },
+    {
+      "group": "tla_pooled_position",
+      "label": "TLA pooled contract position",
+      "action": "WITHDRAW",
+      "action_rows": 1538,
+      "portfolio_count": 1,
+      "transaction_count": 1422,
+      "indicative_usd": "615659.4319845235581427"
+    },
+    {
+      "group": "tla_pooled_position",
+      "label": "TLA pooled contract position",
+      "action": "BORROW",
+      "action_rows": 0,
+      "portfolio_count": 0,
+      "transaction_count": 0,
+      "indicative_usd": "0"
+    },
+    {
+      "group": "tla_pooled_position",
+      "label": "TLA pooled contract position",
+      "action": "REPAY",
+      "action_rows": 0,
+      "portfolio_count": 0,
+      "transaction_count": 0,
+      "indicative_usd": "0"
+    },
+    {
+      "group": "identified_protocol_or_role_addresses",
+      "label": "Other identified protocol / role addresses",
+      "action": "SUPPLY",
+      "action_rows": 1108,
+      "portfolio_count": 10,
+      "transaction_count": 1088,
+      "indicative_usd": "790700.764012012499614175"
+    },
+    {
+      "group": "identified_protocol_or_role_addresses",
+      "label": "Other identified protocol / role addresses",
+      "action": "WITHDRAW",
+      "action_rows": 1092,
+      "portfolio_count": 10,
+      "transaction_count": 1070,
+      "indicative_usd": "774201.615564026788382954"
+    },
+    {
+      "group": "identified_protocol_or_role_addresses",
+      "label": "Other identified protocol / role addresses",
+      "action": "BORROW",
+      "action_rows": 92,
+      "portfolio_count": 8,
+      "transaction_count": 92,
+      "indicative_usd": "108129.176946489305"
+    },
+    {
+      "group": "identified_protocol_or_role_addresses",
+      "label": "Other identified protocol / role addresses",
+      "action": "REPAY",
+      "action_rows": 177,
+      "portfolio_count": 7,
+      "transaction_count": 177,
+      "indicative_usd": "80031.128271330529176"
+    },
+    {
+      "group": "unlabelled",
+      "label": "Unlabelled portfolio addresses",
+      "action": "SUPPLY",
+      "action_rows": 5071,
+      "portfolio_count": 188,
+      "transaction_count": 5071,
+      "indicative_usd": "3191789.949674155043752667"
+    },
+    {
+      "group": "unlabelled",
+      "label": "Unlabelled portfolio addresses",
+      "action": "WITHDRAW",
+      "action_rows": 2841,
+      "portfolio_count": 147,
+      "transaction_count": 2822,
+      "indicative_usd": "2857440.361937382779894098"
+    },
+    {
+      "group": "unlabelled",
+      "label": "Unlabelled portfolio addresses",
+      "action": "BORROW",
+      "action_rows": 2096,
+      "portfolio_count": 111,
+      "transaction_count": 2096,
+      "indicative_usd": "1216388.3369664867768319"
+    },
+    {
+      "group": "unlabelled",
+      "label": "Unlabelled portfolio addresses",
+      "action": "REPAY",
+      "action_rows": 2378,
+      "portfolio_count": 98,
+      "transaction_count": 2378,
+      "indicative_usd": "1038376.647053028208339937"
+    }
+  ],
+  "reconciliation": {
+    "supply_usd_residual": "-1.5789755624826200480423922566684E-13",
+    "debt_usd_residual": "-1E-45",
+    "unmatched_position_assets": [],
+    "by_asset": [
+      {
+        "denom": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+        "supply_virtual_unit_residual": "0",
+        "borrow_virtual_unit_residual": "0"
+      },
+      {
+        "denom": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+        "supply_virtual_unit_residual": "0",
+        "borrow_virtual_unit_residual": "0"
+      },
+      {
+        "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
+        "supply_virtual_unit_residual": "0",
+        "borrow_virtual_unit_residual": "0"
+      },
+      {
+        "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/46/bluechip/amplp",
+        "supply_virtual_unit_residual": "0",
+        "borrow_virtual_unit_residual": "0"
+      },
+      {
+        "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/52/single/amplp",
+        "supply_virtual_unit_residual": "0",
+        "borrow_virtual_unit_residual": "0"
+      },
+      {
+        "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/65/bluechip/amplp",
+        "supply_virtual_unit_residual": "0",
+        "borrow_virtual_unit_residual": "0"
+      },
+      {
+        "denom": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/66/single/amplp",
+        "supply_virtual_unit_residual": "0",
+        "borrow_virtual_unit_residual": "0"
+      },
+      {
+        "denom": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
+        "supply_virtual_unit_residual": "-40",
+        "borrow_virtual_unit_residual": "0"
+      },
+      {
+        "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+        "supply_virtual_unit_residual": "0",
+        "borrow_virtual_unit_residual": "0"
+      },
+      {
+        "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+        "supply_virtual_unit_residual": "0",
+        "borrow_virtual_unit_residual": "0"
+      },
+      {
+        "denom": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+        "supply_virtual_unit_residual": "0",
+        "borrow_virtual_unit_residual": "0"
+      },
+      {
+        "denom": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C",
+        "supply_virtual_unit_residual": "0",
+        "borrow_virtual_unit_residual": "0"
+      },
+      {
+        "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+        "supply_virtual_unit_residual": "0",
+        "borrow_virtual_unit_residual": "0"
+      },
+      {
+        "denom": "uluna",
+        "supply_virtual_unit_residual": "0",
+        "borrow_virtual_unit_residual": "0"
+      }
+    ]
+  },
+  "method": [
+    "Position USD = portfolio virtual units / market virtual total × market supplied or borrowed USD. Decimal precision 50 digits.",
+    "Metrics and portfolios were collected sequentially, not at a common block. Values are estimates.",
+    "Four disjoint groups are attributed by credited portfolio_id, never initiating sender_id. Public governance-role wallet balances are not counted as DAO funds.",
+    "TLA and routing-contract portfolios may represent many underlying people; labels establish a contract role, not ultimate ownership.",
+    "Historical gross action USD is the protocol indexer value at each event; it is indicative, not snapshot-price valuation or audited realized cash flow.",
+    "Gross supply, withdrawal, borrow and repayment totals include recycling, routing and collateral movement. Do not sum them as volume, fresh liquidity, revenue or investor capital.",
+    "SUPPLY includes collateral-only ampLP markets. Report token-denominated totals separately; never sum unlike tokens.",
+    "The indexer query selected empty=false. Some returned rows have zero balances. Unlabelled does not mean independent or unrelated.",
+    "Historical all-event period begins November 2025 preview, not solely the December invite launch."
+  ],
+  "sources": [
+    {
+      "file": "metrics.txt",
+      "sha256": "c879fac0327564e46e1fde683209d89f13398a57c7bb7588fb6105129a3dd65e"
+    },
+    {
+      "file": "metrics.meta.json",
+      "sha256": "d1150a373c6fe914fa06867328bde0f9baab3b34f9f714dcc61ea4dc9d7a287c"
+    },
+    {
+      "file": "indexer.txt",
+      "sha256": "61bd800e28368be476b5135404965ed7df1a3924594bc6ac1b3f4ac449bad15e"
+    },
+    {
+      "file": "indexer.meta.json",
+      "sha256": "6b745c403701c89bb4fd3773eabc076c7348d049fc915e754a4b23070024bb8c"
+    },
+    {
+      "file": "activity-events.json.gz",
+      "sha256": "b1e83a19ecd61ecac0d6108700eb1db90a89d7e268d387e919e51d580add279d"
+    },
+    {
+      "file": "history_manifest.json",
+      "sha256": "718f8d8e58963d063c0d16a9ce73bc4ee810c8bdfe042f14209fd16148a93e49"
+    },
+    {
+      "file": "dao_labels.json",
+      "sha256": "1d8139aea6b39feee10ec8636bef2e0de56a5450e4fd07270131f5c6caa5cb36"
+    },
+    {
+      "file": "active_contract_checks.json",
+      "sha256": "23590c9ff66a0414998086ffe6ab91b2f1ab8ca7aeaa36a3d7f34f97158462f4"
+    },
+    {
+      "file": "take_owner.json",
+      "sha256": "0d1b84b2615d4c2d3658d672bf1d40aadf4483e9b7d0531390577064cee9ecd9"
+    },
+    {
+      "file": "take_owner.meta.json",
+      "sha256": "15272b64a5f79fedd737ad5ace432ed2b5acbefe6f29721b0a2019f14cf3d3b7"
+    },
+    {
+      "file": "take_roles.json",
+      "sha256": "76548a3261ec4806821678e4c2d88b02818f4b6ad08f22bf9aa4ebac1043eec7"
+    },
+    {
+      "file": "take_roles.meta.json",
+      "sha256": "ba592c5cb6d01ff7a5518d8454a812527f074cb77a3c03086b1e554577a8900f"
+    },
+    {
+      "file": "board-members.json",
+      "sha256": "681d7e7284666f5828b5560852d40814166d6fbc3556901ded8abd40dff57f80"
+    },
+    {
+      "file": "thinktank-members.json",
+      "sha256": "c40b01d2c49b6609e6d763b7a0bfe52a5cd60ef51ab50222114b4a27c233b97a"
+    },
+    {
+      "file": "eris-multisig-voters.json",
+      "sha256": "34d93f328ebcdf97f4ee654e3f4c7a89449b10868023cbe382abb3ac23f87c14"
+    }
+  ]
+}

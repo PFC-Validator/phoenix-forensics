@@ -1,0 +1,148 @@
+{
+  "Creda lender withdrawal": {
+    "transactions": 6,
+    "assets": [
+      {
+        "kind": "native",
+        "asset": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+        "amount_raw": "10016355"
+      },
+      {
+        "kind": "native",
+        "asset": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+        "amount_raw": "54218240"
+      },
+      {
+        "kind": "native",
+        "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/46/bluechip/amplp",
+        "amount_raw": "14073978644"
+      }
+    ],
+    "txhashes": [
+      "2F901C400BF3162AF345408ECAE966DBC32910CDA39712F8169483AC41596C98",
+      "39D4E0DE491CB75E9002D2EF7004B868A7389841215626DC49AAEF2B824E86DD",
+      "58EA1AB50048CC0C068ECD66C88D17533FCE25A01F655BCBF4152FEAFC8028F7",
+      "761D85139580C4947EC0B5847E56C5E2C2096151A25F9399B10FC09ACA16A095",
+      "82398419A5637383D1D4399153BB911B3098334BDA6028C8BB68BF6A3D193646",
+      "ABB988A4123EC96359F646BF1060F701E31EC4416D76E817D1C3FADCDB4FE06A"
+    ]
+  },
+  "Creda loan proceeds": {
+    "transactions": 6,
+    "assets": [
+      {
+        "kind": "native",
+        "asset": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+        "amount_raw": "1000000"
+      },
+      {
+        "kind": "native",
+        "asset": "uluna",
+        "amount_raw": "353000000000"
+      }
+    ],
+    "txhashes": [
+      "A4F5A42B5D878E351DCF1FC18D167E698EF9E3D1AB221192206F80E8821576D9",
+      "B847D4691E947FCC9946CC62C6745C8014BFF168E63D18806FC5D425D8C8EED4",
+      "C5D1A76E53EBA63F7FEE51C98C519102C6E74E554CCEF433B1BE2AF711A58B67",
+      "CECF29C5BD9677C26F403FEB09618DE74BEC2C40F2615BED07FBB63332649A44",
+      "E54983A77DB1D8732344E35B62296CBE58E6D15F6017FF6AD07DB530A275DF81",
+      "EE03F1D47167E3988537F5BCF46F6C41E785F57A0A8FFEDC3E37467E9DF966D7"
+    ]
+  },
+  "Creda protocol reserve collection": {
+    "transactions": 13,
+    "assets": [
+      {
+        "kind": "native",
+        "asset": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+        "amount_raw": "387756045"
+      },
+      {
+        "kind": "native",
+        "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
+        "amount_raw": "2009766950"
+      },
+      {
+        "kind": "native",
+        "asset": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+        "amount_raw": "5320621"
+      },
+      {
+        "kind": "native",
+        "asset": "ibc/A356EC90DC3AE43D485514DA7260EDC7ABB5CFAA0654CE2524C739392975AD3C",
+        "amount_raw": "159243802301471"
+      },
+      {
+        "kind": "native",
+        "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/52/single/amplp",
+        "amount_raw": "380196465"
+      },
+      {
+        "kind": "cw20",
+        "asset": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+        "amount_raw": "13719394"
+      },
+      {
+        "kind": "native",
+        "asset": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
+        "amount_raw": "9391719491336476"
+      },
+      {
+        "kind": "native",
+        "asset": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+        "amount_raw": "19700"
+      },
+      {
+        "kind": "cw20",
+        "asset": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+        "amount_raw": "25059335"
+      },
+      {
+        "kind": "native",
+        "asset": "uluna",
+        "amount_raw": "32214318243"
+      },
+      {
+        "kind": "native",
+        "asset": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/46/bluechip/amplp",
+        "amount_raw": "219517956"
+      }
+    ],
+    "txhashes": [
+      "0545540F98343AD7172D78DC31D11BF542E517A07A5BE84EB651403E46A3B0C1",
+      "069AE6DED4055CD463F774BCCFC5AA26F13C11AE8708D7356607282EA4437CA9",
+      "151CA711F7EB6C68F4171C152913F8D622D2BC86EA4C1E1A4A37926E29309B0B",
+      "3BBE3C5EBB718C5C4D7AFC57DD72F50009BB45C4A799B04AB385A8B4DDC0D04C",
+      "6A80B913DA6A51C78B9DCFE0DD70BD126A1ACBB3869675D4AE07357DF6E4F9DA",
+      "710B1E0B08C785CCA141171047F855AFE5A68B8627F51F8F7A23C08997C109C9",
+      "80C93A4FC405444E89B750042B52BEF6096A946393460AE541222C77C7FA3C75",
+      "8462D4C83198F2D340DCDECBD626D645FBA9CAFD660E31BC7718A35BAFFDF06C",
+      "BAA8178C9FDF2ED5D691694E01605671636F780167246AD6362D98555909E665",
+      "C07BB0CBE1576C6E44305B60D3783619C6461B9D9AEF5594E44B438B1069BF94",
+      "CC6EE22AFE8121B2675A735102E99408DCBB61CD2D8744FF0CED9F527AB10055",
+      "FBCFCFC708B4D1B6293F1A7941A0C99C26D88E9F49EEE19E5557351B6527B76C",
+      "FC26C098DB64435E9A3164A99E2B992684CFDE5A7794F59263A5B31FD03FDC6A"
+    ]
+  },
+  "Other Creda transfer": {
+    "transactions": 3,
+    "assets": [
+      {
+        "kind": "native",
+        "asset": "uluna",
+        "amount_raw": "33599554"
+      },
+      {
+        "kind": "native",
+        "asset": "ibc/8D52B251B447B7160421ACFBD50F6B0ABE5F98D2C404B03701130F12044439A1",
+        "amount_raw": "10000"
+      }
+    ],
+    "txhashes": [
+      "27EC79AB7173719109C5ECC1A973603A13E91890E53294D2CB7F841C71CE039B",
+      "E7F12A7E0D00BE7C409A93EFE6EEA918422BE9B6F594F7C23587B0317A27D505",
+      "EEFB573FB4B9F1AE2CD185668E8B2693368866A9F5A78D9FFAA6D8C00BC95DD5"
+    ]
+  }
+}

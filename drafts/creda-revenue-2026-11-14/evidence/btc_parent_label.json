@@ -1,0 +1,13 @@
+{
+  "url": "https://terra2.tdrsys.com/cosmwasm/wasm/v1/contract/terra1yglrzqw4rvpqt7fj0fes92rl3np8rvnkd6pu84fdatmycs5pvkhqdgjrm7/smart/eyJjb25maWciOnt9fQ==",
+  "response": {
+    "data": {
+      "name": "GMC (Terra) - Please Un-Stake and Migrate to Osmosis ",
+      "description": "We have moved to Osmosis! - Check in on TG for help or more information https://t.me/Galactic_Mining_Club\n\nMigrate link: https://app.backbonelabs.io/nfts/launchpad/migrations/galactic_mining_club\n\nNew DAO: https://daodao.zone/dao/osmo1s8ulqxted9un22elzff6ja9tyhmhfge9ld4h633fa7vhuy2sy0yq0hx9a8/home",
+      "image_url": "ipfs://QmdqyAFvJzbtNZKczhe4kQCZRPFUFm64ZtRzWBknUx5k31",
+      "automatically_add_cw20s": true,
+      "automatically_add_cw721s": true,
+      "dao_uri": null
+    }
+  }
+}

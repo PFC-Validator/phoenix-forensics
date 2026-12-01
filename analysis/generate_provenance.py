@@ -1,4 +1,4 @@
-import base64,datetime,hashlib,json,pathlib,re
+import base64,datetime,hashlib,json,pathlib,re,sys
 from urllib.parse import urlsplit
 from pipeline_utils import WALLET_CAPTURES, capture_status
 ROOT=pathlib.Path(__file__).resolve().parents[1]
@@ -60,6 +60,24 @@ def board_upstream():
 
 def for_path(rel):
     p=rel.as_posix()
+    if p.startswith('data/treasury/otc_20261201/'):
+        name=rel.name
+        capture=(rel.parent/'source_records.json.gz').as_posix()
+        chain=['http://15.204.43.42:26657','http://15.204.43.42:1317']
+        prices=['https://data-api.binance.vision/api/v3/klines']
+        if name=='source_records.json.gz':
+            return info('Historical source extracts',chain+prices,chain+prices,
+                        'Selected successful transaction receipts, decoded messages, block and search-index extracts, contract state and market candles. Exact locators and query scope are documented in the supplement.')
+        if name=='SHA256SUMS':
+            return info('Local integrity manifest',
+                        [(rel.parent/line.split('  ',1)[1]).as_posix() for line in (ROOT/rel).read_text().splitlines()],
+                        [capture], 'SHA-256 of the supplement files before sidecar generation.')
+        upstream=prices if name=='candles.csv' else chain
+        if name in ('fills.csv','offers.csv','README.md'):
+            upstream=chain+prices
+        return info('Verification notes' if name=='README.md' else 'Derived dataset',
+                    [capture],upstream,'Derived from the retained source records. See the supplement README for field definitions, selection rules and full-precision calculations.',
+                    notes='Verified offline by analysis/verify_treasury_otc.py. The cutoff is phoenix-1 height 24,001,772.')
     if p.startswith('data/eris_usage/'):
         prefix='data/eris_usage/'
         name=rel.name
@@ -113,13 +131,14 @@ def for_path(rel):
     if p=='data/governance_4853/effects_review_20261027.json':
         review=json.loads((ROOT/p).read_text())
         return info('Derived governance-effects review', ['data/native_4853/proposal.json','data/phoenix/key_proposals.json','data/phoenix/director_profiles.json',review['bylaws_source_url']]+[r['url'] for r in review['attributed_discussion']], [review['bylaws_source_url']]+[r['url'] for r in review['attributed_discussion']], 'Read-only comparison of proposal text, current bylaws and attributed public discussion; conditional equal-seat threshold arithmetic.', notes='Fresh bylaws matched the retained PDF byte-for-byte. Forum statements are attributed, not independently verified claims about private relationships. Removal and concentration are conditional risks; no predetermined outcome or legal resolution of conflicting bylaw clauses is asserted.')
-    if p.startswith('data/governance_4853/refresh_20261027/'):
-        manifest=json.loads((ROOT/'data/governance_4853/refresh_20261027/capture_manifest.json').read_text())
+    if p.startswith(('data/governance_4853/refresh_20261027/', 'data/governance_4853/refresh_20261030/')):
+        snapshot=pathlib.Path(p).parent
+        manifest=json.loads((ROOT/snapshot/'capture_manifest.json').read_text())
         name=pathlib.Path(p).name
         record=next((r for r in manifest if r['file']==name),None)
         if record:
             return direct([record['url']], 'Acquired '+record['captured_at']+'. Exact response bytes; hash and available response height recorded in capture_manifest.json. Sequential current-state reads, not a confirmed common-height snapshot.')
-        return derived(['data/governance_4853/refresh_20261027/'+r['file'] for r in manifest], 'analysis/refresh_4853.py', 'New dated snapshot; earlier 26 October evidence retained. Decimal arithmetic; Bech32 operator payload re-encoded for account ballots; bonded delegations only; hypothetical full-hub YES, excluding synthetic Alliance weight.')
+        return derived([(snapshot/r['file']).as_posix() for r in manifest], 'analysis/refresh_4853.py', 'New dated snapshot; earlier 26 October evidence retained. Decimal arithmetic; Bech32 operator payload re-encoded for account ballots; bonded delegations only; hypothetical full-hub YES replaces the existing hub ballot where present, otherwise inherited validator options; excludes synthetic Alliance weight.')
     if p.startswith('data/leads/'):
         path=ROOT/p
         if p.endswith('.capture.json'):
@@ -421,12 +440,18 @@ def write_sidecar(path):
     out.write_text('\n'.join(lines)+'\n')
 
 roots=[ROOT/'data',ROOT/'downloads',ROOT/'repos',ROOT/'website/source-records/original-pages',ROOT/'website/dist/record']
+# Optional scoped regeneration leaves the historical top-level register untouched.
+scoped=bool(sys.argv[1:])
+if scoped: roots=[ROOT/path for path in sys.argv[1:]]
 files=[]
 for base in roots:
     for path in base.rglob('*'):
         if path.is_file() and not path.name.endswith('.source.md') and '.git' not in path.parts:
             files.append(path)
 for path in files:write_sidecar(path)
+if scoped:
+    print('sidecars',len(files), '(scoped; historical register unchanged)')
+    raise SystemExit(0)
 index={'generated_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'file_count':len(files),'convention':'Each artifact has a sibling <filename>.source.md with immediate and upstream sources, acquisition/transformation, notes, and SHA-256. UPSTREAM_NOT_ESTABLISHED means no original public source is asserted.','files':[str(p.relative_to(ROOT))+'.source.md' for p in files]}
 (ROOT/'PROVENANCE.json').write_text(json.dumps(index,indent=2))
 (ROOT/'PROVENANCE.md').write_text('# Provenance register\n\nEvery artifact under `data/`, `downloads/`, `repos/`, `website/source-records/original-pages/`, and `website/dist/record/` has a sibling `*.source.md` file.\n\nEach sidecar identifies the immediate source and, where established, the upstream original chain/forum/GitHub record. It also records acquisition or transformation, timestamp basis, SHA-256, and limitations. Sidecar generation is deterministic; generation time appears only in this top-level register. `UPSTREAM_NOT_ESTABLISHED` means no source is inferred.\n\nFor the supplied packet, `data/source_index.json` is used to map preserved files to original URLs. The voting record and authority ledger additionally have operation-level upstream indexes.\n\nTotal artifacts with sidecars: **'+str(len(files))+'**.\n')

@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A product and architecture proposal for cross-chain exchange and portfolio management on Terra Phoenix.">
+<title>Can Terra become the home for a cross-chain portfolio?</title>
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #203e35;
+    --muted: #526459;
+    --accent: #28654f;
+    --tint: #e9f1ed;
+    --rule: #cddbd3;
+    --surface: #f5f8f6;
+    --forest: #173d32;
+    --mint: #b8dfbd;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 1rem; }
+  body { margin: 0; color: var(--ink); background: white; font: 17px/1.65 "Source Sans 3", system-ui, sans-serif; }
+  .frame { width: min(100% - 3rem, 1088px); margin-inline: auto; }
+  header { padding: clamp(2.75rem, 7vw, 6rem) 0 clamp(2.75rem, 7vw, 5rem); background: var(--forest); color: #f1f7f3; }
+  header p { margin: 0; }
+  .kicker { color: var(--mint); font-size: .84rem; font-weight: 650; letter-spacing: .07em; }
+  h1, h2, h3 { font-family: "Public Sans", system-ui, sans-serif; line-height: 1.16; text-wrap: pretty; }
+  h1 { max-width: 14ch; margin: .7rem 0 1.2rem; font-size: clamp(2.45rem, 6.2vw, 5.2rem); letter-spacing: -.05em; font-weight: 650; }
+  .lead { max-width: 47rem; color: #e2efe7; font-size: clamp(1.12rem, 2.3vw, 1.45rem); line-height: 1.45; }
+  nav { padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+  nav ul { display: flex; flex-wrap: wrap; padding: 0; margin: 0; gap: .25rem 1.15rem; list-style: none; font-size: .91rem; }
+  a { color: var(--accent); text-underline-offset: .17em; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  main { padding-bottom: 3rem; }
+  section { padding: clamp(2.25rem, 5vw, 4rem) 0; border-bottom: 1px solid var(--rule); }
+  section:last-child { border: 0; }
+  h2 { max-width: 29ch; margin: 0 0 1.1rem; font-size: clamp(1.8rem, 3.5vw, 2.8rem); letter-spacing: -.035em; }
+  h3 { margin: 1.75rem 0 .65rem; font-size: 1.27rem; letter-spacing: -.014em; }
+  p, .prose-list { max-width: 76ch; }
+  p { margin: .65rem 0 1rem; }
+  code { font-size: .88em; overflow-wrap: anywhere; }
+  .prose-list { padding-left: 1.45rem; }
+  li + li { margin-top: .52rem; }
+  nav li + li { margin-top: 0; }
+  .note { max-width: 76ch; margin: 1.3rem 0; padding: .85rem 1.2rem; border-left: 3px solid var(--accent); background: var(--tint); }
+  .note p { margin: 0; }
+  .sources { color: var(--muted); font-size: .85rem; }
+  .table-wrap, .diagram-container { overflow-x: auto; max-width: 100%; }
+  .table-wrap { margin: 1rem 0; }
+  table { width: 100%; min-width: 650px; border-collapse: collapse; text-align: left; font-size: .94rem; line-height: 1.46; }
+  th, td { padding: .8rem .9rem; vertical-align: top; border-bottom: 1px solid var(--rule); }
+  th { background: var(--surface); }
+  th:first-child { width: 23%; }
+  .ledger table { min-width: 0; font-variant-numeric: tabular-nums; }
+  .ledger th:first-child { width: 39%; }
+  .ledger td, .ledger th:not(:first-child) { text-align: right; }
+  .ledger td { white-space: nowrap; }
+  figure { margin: 1.5rem 0; padding: .75rem; border: 1px solid var(--rule); border-radius: 8px; background: var(--surface); }
+  svg { display: block; width: 100%; min-width: 960px; }
+  svg .node { fill: white; stroke: #658275; stroke-width: 1.3; }
+  svg .focal { fill: #d9ecdf; stroke: var(--accent); stroke-width: 1.7; }
+  svg .label { fill: var(--ink); font: 620 19px system-ui, sans-serif; }
+  svg .detail { fill: #405a4e; font: 14px system-ui, sans-serif; }
+  svg .zone { fill: var(--muted); font: 650 12px ui-monospace, monospace; letter-spacing: 1px; }
+  svg .connector { fill: none; stroke: var(--accent); stroke-width: 1.65; marker-end: url(#terra-defi-arrow); }
+  svg .async { stroke-dasharray: 5 4; }
+  figcaption { padding: .6rem .6rem .25rem; color: var(--muted); font-size: .88rem; max-width: 90ch; }
+  .worked-figure .panel { padding: .6rem .6rem .8rem; }
+  .worked-figure .panel + .panel { border-top: 1px solid var(--rule); }
+  .worked-figure h3 { margin: .3rem 0 .7rem; }
+  .worked-figure .grant { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .worked-figure .grant > div { padding: .6rem .8rem; border: 1px solid var(--rule); border-radius: 6px; background: white; }
+  .worked-figure .grant strong { display: block; }
+  .worked-figure .grant p { margin: .3rem 0 0; font-size: .91rem; }
+  .worked-figure .chain-totals { margin: .3rem 0 0; font-size: .9rem; }
+  .worked-figure .allocation-svg .connector { marker-end: url(#worked-allocation-arrow); }
+  .worked-figure .recovery-svg .connector { marker-end: url(#worked-recovery-arrow); }
+  .worked-figure .inner-rule { stroke: var(--rule); }
+  .worked-figure .interruption { fill: #faf2e4; stroke: #8e602e; stroke-width: 1.3; }
+  .worked-figure .amount { text-anchor: end; font-variant-numeric: tabular-nums; }
+  .scroll-hint { display: none; }
+  .diagram-mobile { display: none; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 1.65rem; max-width: 72rem; }
+  .split h3 { margin-top: .65rem; }
+  @media (max-width: 1060px) { .scroll-hint { display: inline; } }
+  @media (max-width: 640px) {
+    .frame { width: calc(100% - 2rem); }
+    .split { grid-template-columns: 1fr; gap: .35rem; }
+    .table-wrap:not(.ledger) table { min-width: 560px; }
+    .ledger table { font-size: .79rem; }
+    .ledger th:first-child { width: 34%; }
+    .ledger th, .ledger td { padding: .45rem .2rem; }
+    figure { padding: .5rem; }
+    .diagram-container, .scroll-hint { display: none; }
+    .diagram-mobile { display: block; padding: .25rem .6rem 0; }
+    .diagram-mobile ol { margin: 0; padding: 0; list-style: none; }
+    .diagram-mobile li { padding: .6rem .75rem; border: 1px solid var(--rule); border-radius: 6px; background: white; font-size: .9rem; }
+    .diagram-mobile li + li { margin-top: .55rem; }
+    .diagram-mobile strong { display: block; }
+    .diagram-mobile .coordinator { background: #d9ecdf; border-color: #658275; }
+    .worked-figure .diagram-mobile { padding: 0; }
+    .worked-figure .grant { grid-template-columns: 1fr; gap: .55rem; }
+    .worked-figure .callback-wait { background: #faf2e4; border-color: #8e602e; }
+  }
+  @media print {
+    .frame { width: 100%; }
+    header { padding: 0; color: var(--ink); background: white; }
+    .kicker, .lead { color: var(--muted); }
+    nav, .scroll-hint, .diagram-mobile { display: none; }
+    .diagram-container { display: block; }
+    section { padding-block: 1.25rem; }
+    .table-wrap, .diagram-container { overflow: visible; }
+    table, .table-wrap table, svg { min-width: 0; }
+    tr, figure { break-inside: avoid; }
+    .worked-figure { break-inside: auto; }
+    .worked-figure .panel { break-inside: avoid; }
+    h2, h3 { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="frame">
+    <p class="kicker">Product and architecture draft · November 30, 2026</p>
+    <h1>Can Terra become the home for a cross-chain portfolio?</h1>
+    <p class="lead">Terra could give users one place to set investment allocations, hold portfolio claims and request withdrawals, while solvers and local protocols execute on the chains where liquidity already sits.</p>
+  </div>
+</header>
+<nav aria-label="In this article"><div class="frame"><ul>
+  <li><a href="#products">Products</a></li>
+  <li><a href="#precedents">Precedents</a></li>
+  <li><a href="#architecture">Architecture</a></li>
+  <li><a href="#funding">Funding routes</a></li>
+  <li><a href="#worked-example">Worked example</a></li>
+  <li><a href="terra-defi-infrastructure.html">Infrastructure brief</a></li>
+  <li><a href="#privacy">Privacy and screening</a></li>
+  <li><a href="#safety">Fund protection</a></li>
+  <li><a href="#terra">Value for Terra</a></li>
+  <li><a href="#pilot">Pilot</a></li>
+</ul></div></nav>
+<main class="frame">
+<article aria-label="Terra cross-chain DeFi proposal">
+<section id="products" aria-labelledby="products-heading">
+  <h2 id="products-heading">Two products, one reason to start on Terra</h2>
+  <p>A Terra user who wants to trade into an asset on Base, or earn variable yield there, has to make several decisions before the money moves. Which version of USDC can travel? Who pays gas on the destination chain? If the transfer arrives and the trade fails, who can recover the balance? An integration partner has to answer the same questions for every route it supports.</p>
+  <p>Terra Phoenix (<code>phoenix-1</code>, with LUNA as its native gas asset) could make those tasks easier with two products. The exchange would help users get a specific asset on a specific chain. The portfolio would let them keep a Terra account and choose what happens to their money over time. The portfolio gives builders a stronger reason to integrate Terra. A swap can start and end elsewhere, while an account with live allocation instructions and redemption rights brings users back. <span class="sources"><a href="https://docs.terra.money/learn/protocol/">Terra protocol docs</a> · <a href="https://github.com/terra-money/mainnet">Phoenix mainnet configuration</a></span></p>
+  <div class="split">
+    <div>
+      <h3>Exchange by intent</h3>
+      <p>A user authorizes up to 1,000 USDC.inj on Terra in exchange for at least 995 native USDC on Base by a deadline. The quote names the recipient, fees and recovery terms. A solver can deliver from its own inventory and settle later, or the user can choose a slower transfer-first route with explicit recovery terms. Once the stablecoin arrives, a local DEX can swap it into the requested asset within the signed price bound. A partner can integrate quoting, status and recovery as a single interface.</p>
+    </div>
+    <div>
+      <h3>Portfolio by allocation</h3>
+      <p>A user funds a portfolio account from a Terra wallet and assigns 50% to lending, 30% to liquid reserves and 20% to liquidity provision on decentralized exchanges (DEX LPs). Each category can span several chains and venues. A user can split the lending allocation 60/40 between Morpho and Aave, specify another ratio, or approve a preset. Returns and losses accrue to the positions. The user's policy defines when to rebalance and how much it can cost.</p>
+    </div>
+  </div>
+  <p>The 401(k) analogy describes the allocation experience. Share values can fall, liquidity can dry up, and users should see fees, exposures and expected exit times before they commit. Start with stablecoin deposits. A later LUNA deposit option can quote an explicit sale into the settlement asset or route to a distinct LUNA-risk strategy.</p>
+  <h3>What Mars teaches about accounts and grants</h3>
+  <p>Mars v2’s Rover used a transferable NFT to identify the owner of a credit account. In the historical code reviewed, the wallet held the NFT and signed instructions. The Credit Manager received deposited coins and tracked idle balances by account ID and denomination. When an account lent assets, the Credit Manager sent them to the Red Bank for that account. A withdrawal debited the account and sent funds to the recipient. This is a useful distinction for Terra. A user’s wallet can control a claim while the assets sit in approved contracts and markets. <span class="sources"><a href="https://medium.com/the-interchain-foundation/launch-spotlight-mars-protocol-84ec78f3de12">Mars team interview with the Interchain Foundation</a> · <a href="https://github.com/nnsW3/contracts-mars/blob/e1d727fd57d46152a7b47a82c28d6f4a36dfcf71/contracts/credit-manager/src/deposit.rs">Archived Credit Manager deposits</a> · <a href="https://github.com/nnsW3/contracts-mars/blob/e1d727fd57d46152a7b47a82c28d6f4a36dfcf71/contracts/credit-manager/src/lend.rs">Lending from the account</a> · <a href="https://docs.valence.zone/libraries/cosmwasm/mars_lending.html">Valence’s Mars integration</a></span></p>
+  <p>Mars applied permissions at several levels. In the archived Credit Manager, ordinary account updates checked the NFT owner. A special fund-manager account let the NFT-owning manager operate the portfolio while forbidding that manager from directly depositing, withdrawing or refunding balances. Its designated vault contract could perform those operations. Mars separately checked whether assets and vaults were eligible. Mars v1 also exposed a separate uncollateralized credit limit by address and asset. That was a lending permission. Valence provides a closer precedent for an owner approving and removing third-party libraries on an interchain account. Mars later reported completing its wind-down under MRC-165. Any Terra design inspired by it needs an exit procedure users can exercise after operators leave. <span class="sources"><a href="https://github.com/nnsW3/contracts-mars/blob/e1d727fd57d46152a7b47a82c28d6f4a36dfcf71/contracts/credit-manager/src/execute.rs#L410-L451">Archived Credit Manager authorization</a> · <a href="https://github.com/nnsW3/contracts-mars/blob/e1d727fd57d46152a7b47a82c28d6f4a36dfcf71/contracts/credit-manager/src/utils.rs#L56-L65">Asset eligibility checks</a> · <a href="https://docs.rs/crate/mars-core/1.0.0">Published Mars v1 interface</a> · <a href="https://docs.valence.zone/accounts/interchain_accounts.html">Valence interchain account permissions</a> · <a href="https://x.com/mars_protocol/status/2038919794108326247">Mars wind-down announcement</a></span></p>
+  <p>For this proposal, give the owner a <strong>revocable grant</strong> for each approved keeper. A grant names the account, allowed operations and venues, chain and asset limits, maximum trade size, slippage, expiry and policy version. A keeper can execute a rebalance between authorized accounts. The user retains control of withdrawals, payout addresses, new permissions and risk increases. Terra and each destination station enforce these limits. A Terra revocation stops new local dispatches immediately, while a remote station needs authenticated notice to invalidate work it has already received. Short expiries and per-route limits bound that window. Settling funds already in flight follows the original recovery rules.</p>
+</section>
+<section id="precedents" aria-labelledby="precedents-heading">
+  <h2 id="precedents-heading">How original are the two ideas?</h2>
+  <p>The exchange is a familiar product. NEAR and Across already use intents, and Squid has combined bridging with local venue execution. Configurable portfolios and cross-chain vaults have close precedents too. The more specific proposition is a Terra-native portfolio account with verifiable remote positions, screened access where required, and recovery that partners can integrate. That combination is a hypothesis about what Terra users and integrators would value.</p>
+  <div class="table-wrap" role="region" aria-label="Product and incident precedents" tabindex="0">
+  <table>
+    <thead><tr><th scope="col">Precedent</th><th scope="col">What it demonstrated</th><th scope="col">What Terra can take from it</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">NEAR Intents and Across</th><td>NEAR documents competitive quoting and a verifier on NEAR. In November 2026 it reported over $37 billion in cumulative volume. Across documents destination fills fronted by relayers and later reimbursement.</td><td>Use existing order and settlement integrations where the route works. Measure Terra-touching repeat flow, completed fills and actual margin. Reported volume demonstrates usage. It leaves the economics of a Terra route open. <span class="sources"><a href="https://docs.near-intents.org/integration/market-makers/introduction">NEAR solver docs</a> · <a href="https://www.near.org/blog/near-intents-live-in-talos-oems">NEAR volume and Talos integration</a> · <a href="https://legacy.docs.across.to/guides/concepts/intent-lifecycle">Across settlement lifecycle</a></span></td></tr>
+      <tr><th scope="row">Squid</th><td>Its documented Axelar routes bridged a settlement asset and swapped on local venues. Squid says many of its newer intent products use different rails.</td><td>Ship the integration partners need and keep transport replaceable. Axelar is useful where its delivery, liquidity and recovery are competitive. <span class="sources"><a href="https://docs.squidrouter.com/additional-resources/architecture/liquidity-model">Squid liquidity model</a> · <a href="https://docs.squidrouter.com/additional-resources/architecture/faq">Squid architecture FAQ</a></span></td></tr>
+      <tr><th scope="row">THORChain and THORFi</th><td>THORChain combines native-asset vaults with RUNE-paired liquidity. It reported about $2.06 billion in Q2 2026 swap volume despite a five-week halt following a vault loss. Earlier, it paused and unwound THORFi lending and savings to address liabilities.</td><td>Native swaps show real demand and the cost of running shared vault infrastructure. Put strict limits on any pooled custody and isolate yield liabilities from exchange settlement and LUNA. <span class="sources"><a href="https://thorchain.org/faq">THORChain vaults and pools</a> · <a href="https://blog.thorchain.org/thorchain-quarterly-report-q2-2026">Q2 2026 report</a> · <a href="https://blog.thorchain.org/thorfi-unwind">THORFi unwind</a></span></td></tr>
+      <tr><th scope="row">Veda, ether.fi and Mellow</th><td>Ether.fi documents a live Veda-based USD vault and describes allocating to DeFi through its Liquid service. Mellow documents an interoperable vault with remote deposits and share settlement.</td><td>Vault infrastructure can be bought or integrated. The user-facing work is allocation, transparent pricing, reliable redemptions and support. These examples show deployment, with profitability and stressed-exit performance still open for diligence. <span class="sources"><a href="https://etherfi.gitbook.io/etherfi/liquid/liquid-usd-vault">ether.fi Liquid USD vault</a> · <a href="https://docs.veda.tech/">Veda architecture</a> · <a href="https://docs.mellow.finance/restaking-vaults/interoperable-vaults/architecture">Mellow interoperable vaults</a></span></td></tr>
+      <tr><th scope="row">Index Coop</th><td>Tokenized index products implemented a published rebalance methodology. Index Coop also documents wind-downs of underperforming products.</td><td>Keep the fund menu small and give every strategy a clear closure and redemption procedure. <span class="sources"><a href="https://docs.indexcoop.com/index-coop-community-handbook/products/legacy-products/defi-pulse-index-dpi">DeFi Pulse Index</a> · <a href="https://docs.indexcoop.com/index-coop-community-handbook/products/legacy-products">Legacy product policy</a></span></td></tr>
+      <tr><th scope="row">Anchor on the former Terra chain</th><td>Anchor marketed a yield near 20% on UST, according to the SEC complaint. UST lost its peg in 2022 and the ecosystem collapsed.</td><td>Publish where returns come from, show net results and expose concentration. Keep stablecoin settlement, incentives and portfolio liabilities independent of LUNA’s market price. <span class="sources"><a href="https://www.sec.gov/files/litigation/complaints/2023/comp-pr2023-32.pdf#page=23">SEC complaint on Anchor</a> · <a href="https://www.sec.gov/newsroom/press-releases/2024-73">SEC account of the verdict and settlement</a></span></td></tr>
+      <tr><th scope="row">Nomad</th><td>The FTC alleged that a contract update interacted with existing initialization state to expose the bridge, and that incident controls were inadequate.</td><td>Exercise upgrades on realistic deployed state, cap losses per route and practice the pause and recovery before approving a new adapter. <span class="sources"><a href="https://www.ftc.gov/news-events/news/press-releases/2025/12/ftc-will-require-illusory-systems-return-money-stolen-hackers-implement-information-security-program">FTC Nomad case</a> · <a href="https://search.ftc.gov/system/files/ftc_gov/pdf/NomadComplaintclean.pdf#page=5">FTC complaint</a></span></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section id="architecture" aria-labelledby="architecture-heading">
+  <h2 id="architecture-heading">What should Terra own?</h2>
+  <div class="table-wrap" role="region" aria-label="Two settlement models for Terra" tabindex="0">
+  <table>
+    <thead><tr><th scope="col">Model</th><th scope="col">What Terra owns</th><th scope="col">Trade-off</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Terra accounts with external swap execution</th><td>Portfolio ownership, user permissions, allocation policies, approved strategies and the redemption ledger. Terra-origin transactions use a bounded escrow or transfer adapter when the route calls for it.</td><td>Build around existing solvers and bridge providers. Fees and trade verification follow those integrations. An external-only swap may generate zero activity on Terra.</td></tr>
+      <tr><th scope="row">Terra intent settlement and accounts</th><td>Portfolio state plus order escrow, accepted destination fill evidence, release or refund, and a configurable fee at settlement.</td><td>More control over fills, policies and fees. Terra becomes a critical dependency for trades and inherits verifier integration, solver liquidity, timeout, uptime and dispute obligations. Funds originating elsewhere still need an authenticated custody and settlement design.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p><strong>Start with Terra accounts and external swap execution.</strong> Use the exchange to bring users into and out of Terra and serve integrations. Add Terra-native intent settlement after repeat flow shows outside providers leave a material gap in support, price, margins or recovery. Judge the first integration by liquidity and exit reliability on the Terra pair partners will actually use.</p>
+  <figure>
+    <div class="diagram-container" role="region" aria-label="Scrollable architecture diagram" tabindex="0">
+      <svg viewBox="0 0 960 600" role="img" aria-labelledby="terra-defi-title terra-defi-desc">
+        <title id="terra-defi-title">Terra accounts and cross-chain execution</title>
+        <desc id="terra-defi-desc">Exchange orders and Terra portfolio accounts use a common coordinator, then use separate verified message or asset movement paths to reach bounded contracts on partner chains.</desc>
+        <defs>
+          <marker id="terra-defi-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#28654f"/>
+          </marker>
+        </defs>
+        <path class="connector" d="M248 136 V157 Q248 165 256 165 H412 Q420 165 420 173 V196"/>
+        <path class="connector" d="M712 136 V157 Q712 165 704 165 H548 Q540 165 540 173 V196"/>
+        <path class="connector async" d="M420 268 V289 Q420 297 412 297 H256 Q248 297 248 305 V328"/>
+        <path class="connector" d="M540 268 V289 Q540 297 548 297 H704 Q712 297 712 305 V328"/>
+        <path class="connector async" d="M248 400 V460"/>
+        <path class="connector" d="M712 400 V460"/>
+        <text class="zone" x="96" y="44">PRODUCT ENTRY POINTS</text>
+        <rect class="node" x="96" y="64" width="304" height="72" rx="8"/>
+        <rect class="node" x="560" y="64" width="304" height="72" rx="8"/>
+        <text class="label" x="116" y="94">Exchange order</text><text class="detail" x="116" y="117">User signs a bounded outcome</text>
+        <text class="label" x="580" y="94">Terra portfolio account</text><text class="detail" x="580" y="117">User owns claims and sets allocation</text>
+        <rect class="node focal" x="308" y="196" width="344" height="72" rx="8"/>
+        <text class="label" x="328" y="226">Execution coordinator</text><text class="detail" x="328" y="249">Quotes, policy, tracking and recovery</text>
+        <text class="zone" x="96" y="311">TRANSPORT ADAPTERS</text>
+        <rect class="node" x="96" y="328" width="304" height="72" rx="8"/>
+        <rect class="node" x="560" y="328" width="304" height="72" rx="8"/>
+        <text class="label" x="116" y="358">Axelar GMP</text><text class="detail" x="116" y="381">Authenticated calls on tested lanes</text>
+        <text class="label" x="580" y="358">Circle CCTP V2 and IBC</text><text class="detail" x="580" y="381">USDC movement via Injective</text>
+        <text class="zone" x="96" y="444">LOCAL STATIONS</text>
+        <rect class="node" x="96" y="460" width="304" height="72" rx="8"/>
+        <rect class="node" x="560" y="460" width="304" height="72" rx="8"/>
+        <text class="label" x="116" y="490">Station command handler</text><text class="detail" x="116" y="513">Checks origin, action, expiry and caps</text>
+        <text class="label" x="580" y="490">Station asset accounts</text><text class="detail" x="580" y="513">Receive and use local DEXs or vaults</text>
+        <path d="M96 568 H124" fill="none" stroke="#28654f" stroke-width="1.65" stroke-dasharray="5 4"/>
+        <text class="detail" x="134" y="573">Authenticated messages</text>
+        <path d="M380 568 H408" fill="none" stroke="#28654f" stroke-width="1.65"/>
+        <text class="detail" x="418" y="573">Requests or funding path</text>
+      </svg>
+    </div>
+    <div class="diagram-mobile" role="group" aria-label="Terra accounts and cross-chain execution">
+      <ol>
+        <li><strong>Product entry points</strong> A signed exchange order or an allocation from a Terra portfolio account starts the request.</li>
+        <li class="coordinator"><strong>Execution coordinator</strong> Quotes, policy checks, tracking and recovery serve both products.</li>
+        <li><strong>Transport adapters</strong> Axelar GMP carries authenticated calls on tested lanes. Circle CCTP V2 and IBC move USDC via Injective.</li>
+        <li><strong>Local stations</strong> The command handler checks origin and limits. Asset accounts receive funds and use approved local DEXs or vaults.</li>
+      </ol>
+    </div>
+    <figcaption>A station can host both a command handler and separate asset accounts. The coordinator can propose and track actions. Custody and release follow contract rules and verified evidence. <span class="scroll-hint">Scroll the diagram horizontally to see both paths.</span></figcaption>
+  </figure>
+  <h3>Share execution infrastructure and isolate the money</h3>
+  <p>Both products can reuse a router, chain and asset registry, simulation and quotes, signed instruction format, screening policy, relayers, receipt indexer, gas management and incident tools. An exchange order has a defined end state and temporary escrow. A portfolio has persistent balances, net asset value (NAV), allocation permissions, losses and a withdrawal queue. Give each fund or managed mandate separate accounts and risk limits. Solver, vault and operator balances each need their own ledger and signing authority.</p>
+</section>
+<section id="funding" aria-labelledby="funding-heading">
+  <h2 id="funding-heading">How funds move and what stations do</h2>
+  <p><strong>Start with a documented dollar route.</strong> On Terra, an account accepts only the registered Injective-origin USDC denomination. A Terra-to-Base transfer would send USDC back through the correct IBC channel to Injective, where the station or partner prepares Circle-issued USDC for a CCTP V2 burn. Circle attests to the burn and a destination transaction mints native USDC on Base. On the return leg, burn on Base, mint on Injective, and forward via IBC to the Terra recipient. Validate the EVM-to-Cosmos handoff on Injective, token identity and the receiving account in both directions. Circle lists Standard Transfer for Injective. Its domain table shows no CCTP hooks or forwarding service for Injective, so plan an application or relayer handoff. <span class="sources"><a href="https://developers.circle.com/cctp/concepts/supported-chains-and-domains">Circle support and feature matrix</a> · <a href="https://www.circle.com/blog/now-available-native-usdc-cctp-on-injective">Circle’s Injective launch</a> · <a href="https://injective.com/blog/injective-usdc-canonical-standard">Injective’s Terra 2.0 migration announcement</a></span></p>
+  <p>The Cosmos chain registry lists the Injective/Terra connection as <code>channel-151</code> on Injective and <code>channel-255</code> on Terra and records the <code>USDC.inj</code> trace. Verify live channel and client health, the full denomination trace, and relayer behavior before enabling deposits. Treat Noble-origin USDC and Axelar-origin USDC as distinct assets. Circle stopped new Circle Mint issuance on Noble on October 13, 2026, says its Noble USDC contract and CCTP routes are scheduled to pause fully on January 12, 2027, and plans no Noble V2 deployment. Existing Noble balances need a documented migration or exit. <span class="sources"><a href="https://raw.githubusercontent.com/cosmos/chain-registry/master/_IBC/injective-terra2.json">IBC channel record</a> · <a href="https://raw.githubusercontent.com/cosmos/chain-registry/master/terra2/assetlist.json">Terra asset registry</a> · <a href="https://www.circle.com/blog/circle-is-discontinuing-support-for-usdc-and-cctp-v1-on-noble">Circle’s Noble wind-down</a></span></p>
+  <p><strong>Use Axelar GMP to carry authenticated instructions where supported.</strong> GMP lets a source application ask a destination contract to execute a call. It depends on the source and destination gateway or Cosmos integration, Axelar’s verification for that lane, relayers, finality, and prepaid or replenished gas. Axelar documents EVM GMP for chains such as Base and Arbitrum. Its token-bearing variants and Interchain Token Service have their own support and token model. A GMP approval proves the authorized message reached a verification stage. A separate execution receipt is needed to prove the intended outcome. <span class="sources"><a href="https://docs.axelar.dev/gmp/overview">Axelar GMP</a> · <a href="https://docs.axelar.dev/infrastructure">Axelar verification model</a> · <a href="https://docs.axelar.dev/gmp/integrations/evm/intro">EVM integration</a> · <a href="https://docs.axelar.dev/gmp/track-and-recover/transaction-states">GMP receipt states</a></span></p>
+  <p>For Phoenix, Terra docs identify Axelar-origin IBC assets and Terra Core documents IBC hooks. The chain registry records an Axelar/Phoenix IBC path, while Axelar’s published channel table explicitly lists Terra Classic. These establish useful pieces of an integration. Direct Phoenix GMP execution and authenticated return receipts remain unverified for this proposal. Test both directions with the actual chain name, channel, hook caller, permitted source address, gas and retry behavior. Meanwhile the portfolio could use independently verifiable partner settlement on a documented lane. If only a relay’s assertion is available, publish that trust assumption and keep the route away from automated ownership credits or uncapped custody. <span class="sources"><a href="https://docs.terra.money/learn/ibc/">Terra’s IBC asset guide</a> · <a href="https://docs.terra.money/spec/">Terra Core upgrade notes</a> · <a href="https://raw.githubusercontent.com/cosmos/chain-registry/master/_IBC/axelar-terra2.json">Axelar/Phoenix channel record</a> · <a href="https://docs.axelar.dev/infrastructure/network/chains-and-contracts">Axelar deployment list</a> · <a href="https://github.com/axelarnetwork/evm-cosmos-gmp-sample">Axelar Cosmos GMP reference implementation</a></span></p>
+  <h3>Stations turn a transfer route into usable infrastructure</h3>
+  <p>A station is a small set of destination contracts and accounts with explicit powers. On Base it could receive USDC, perform an approved local DEX swap, or deposit into a specific vault. It should expose a narrow list of operations, record receipts and route withdrawals only to an authorized destination. For the pilot, use Base as the first execution venue, Injective as the settlement-asset gateway and Arbitrum as the next candidate once demand or resilience justifies it. Verify venues, deployment addresses and available inventory for every asset. Wider GMP or CCTP coverage is a list of candidates, and native BTC would require a distinct integration.</p>
+  <div class="table-wrap" role="region" aria-label="Station funding by source" tabindex="0">
+  <table>
+    <thead><tr><th scope="col">Station balance</th><th scope="col">Who funds it</th><th scope="col">How it helps</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Solver inventory</th><td>Market makers use their own local USDC and gas. They can buy and sell on local venues and rebalance through CCTP or other approved routes.</td><td>Users can receive assets before the solver rebalances. Fund inventory on both sides, match opposite flow when possible and price the capital and finality risk. Size each lane using peak one-way demand during the replenishment window plus a defined buffer.</td></tr>
+      <tr><th scope="row">Operating gas</th><td>The operator or a partner prefunds a small capped native-gas balance or pays a supported relay or gas service.</td><td>Teams can submit destination transactions without making users maintain gas on every chain. Monitor runways, keep a secondary relayer and expose recoverable underfunded messages. <span class="sources"><a href="https://docs.axelar.dev/gmp/gas/gas-service">Axelar gas service</a></span></td></tr>
+      <tr><th scope="row">Strategy capital</th><td>Users or participating treasuries fund segregated accounts. A partner can contribute a disclosed incentive or its own liquidity under a distinct account.</td><td>Provides local execution and a defined withdrawal buffer. Assign every balance to its actual owner and strategy. Exclude user positions from solver inventory, gas sponsorship and operating capital.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>A Base wallet partner could accept native USDC straight into the authorized remote account, pay local gas and use a verified deposit receipt to establish the corresponding Terra claim. Start with Terra-origin funding and add this shortcut after proof and refund flows are proven. For a partner or ecosystem grant, fund measurable integration work, gas credits, or capped market-maker commitments against explicit milestones.</p>
+  <div class="note"><p>If USDC has arrived on Base and the local swap misses the minimum, funds belong in a claimable station balance, or the user can approve a new quote. A source-side refund is available only when the source funds are still in refundable escrow and settlement rules preclude a late paid fill. After an irreversible burn, track the pending mint and resume it or follow the route’s recovery procedure. A timer cannot reverse a burn.</p></div>
+</section>
+<section id="worked-example" aria-labelledby="worked-example-heading">
+  <h2 id="worked-example-heading">Worked example from deposit to withdrawal</h2>
+  <p>A user deposits 10,000 USDC.inj on Terra and sets two layers of targets. First they choose how much goes to each category. Then they set weights by venue and chain within each category. These example allocations assume USDC stays at $1, omit fees and use a hypothetical $20 gain. They illustrate the configuration and accounting, with specific markets and routes subject to testing. <span class="sources"><a href="https://docs.morpho.org/developers/contracts/addresses/">Morpho deployment addresses</a> · <a href="https://aave.com/partners/arbitrum">Aave on Arbitrum</a> · <a href="https://developers.circle.com/cctp/concepts/supported-chains-and-domains">CCTP domains</a></span></p>
+  <figure class="worked-figure" id="worked-figure" aria-labelledby="worked-figure-caption">
+    <div class="panel">
+      <h3>Where the 10,000 goes</h3>
+      <div class="diagram-container" role="region" aria-label="Initial allocation diagram" tabindex="0">
+        <svg class="allocation-svg" viewBox="0 0 960 252" role="img" aria-labelledby="worked-allocation-title worked-allocation-desc">
+          <title id="worked-allocation-title">Initial portfolio allocation by chain</title>
+          <desc id="worked-allocation-desc">A Terra deposit funds 5,000 in lending split 60 percent to Morpho on Base and 40 percent to Aave on Arbitrum, 3,000 in reserves split 80 percent to Terra and 20 percent to Arbitrum, and 2,000 in DEX pools split equally between Terra and Base.</desc>
+          <defs>
+            <marker id="worked-allocation-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0 0 L10 5 L0 10 Z" fill="#28654f"/>
+            </marker>
+          </defs>
+          <path class="connector" d="M408 72 V88 Q408 96 400 96 H168 Q160 96 160 104 V120"/>
+          <path class="connector" d="M480 72 V120"/>
+          <path class="connector" d="M552 72 V88 Q552 96 560 96 H792 Q800 96 800 104 V120"/>
+          <rect class="node focal" x="328" y="12" width="304" height="60" rx="8"/>
+          <text class="label" x="480" y="38" text-anchor="middle">10,000 USDC.inj on Terra</text>
+          <text class="detail" x="480" y="59" text-anchor="middle">User signs the allocation</text>
+          <rect class="node" x="16" y="120" width="288" height="116" rx="8"/>
+          <rect class="node" x="336" y="120" width="288" height="116" rx="8"/>
+          <rect class="node" x="656" y="120" width="288" height="116" rx="8"/>
+          <text class="label" x="32" y="150">50% Lending · 5,000</text>
+          <text class="label" x="352" y="150">30% Liquid reserves · 3,000</text>
+          <text class="label" x="672" y="150">20% DEX liquidity · 2,000</text>
+          <path class="inner-rule" d="M32 164 H288 M352 164 H608 M672 164 H928"/>
+          <text class="detail" x="32" y="188">60% Morpho · Base</text><text class="detail amount" x="288" y="188">3,000</text>
+          <text class="detail" x="32" y="213">40% Aave · Arbitrum</text><text class="detail amount" x="288" y="213">2,000</text>
+          <text class="detail" x="352" y="188">80% Cash · Terra</text><text class="detail amount" x="608" y="188">2,400</text>
+          <text class="detail" x="352" y="213">20% Cash · Arbitrum</text><text class="detail amount" x="608" y="213">600</text>
+          <text class="detail" x="672" y="188">50% DEX pool · Terra</text><text class="detail amount" x="928" y="188">1,000</text>
+          <text class="detail" x="672" y="213">50% DEX pool · Base</text><text class="detail amount" x="928" y="213">1,000</text>
+        </svg>
+      </div>
+      <div class="diagram-mobile">
+        <ol role="list" aria-label="Initial allocation of 10,000 USDC.inj">
+          <li><strong>50% Lending · 5,000</strong>60% Morpho on Base (3,000) and 40% Aave on Arbitrum (2,000).</li>
+          <li><strong>30% Liquid reserves · 3,000</strong>80% cash on Terra (2,400) and 20% cash on Arbitrum (600).</li>
+          <li><strong>20% DEX liquidity · 2,000</strong>50% in a Terra pool (1,000) and 50% in a Base pool (1,000).</li>
+        </ol>
+      </div>
+      <p class="chain-totals">Initial chain totals <strong>Terra 3,400</strong> · <strong>Base 4,000</strong> · <strong>Arbitrum 2,600</strong></p>
+    </div>
+    <div class="panel">
+      <h3>Who can move the funds</h3>
+      <div class="grant">
+        <div><strong>Keeper’s revocable grant</strong><p>Rebalance between approved stations and venues, within amount, slippage and expiry limits. Resume a pending operation and relay evidence.</p></div>
+        <div><strong>Owner approval required</strong><p>Withdraw to a wallet, change the payout address, authorize new venues or increase risk limits.</p></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>How instruction 42 recovers</h3>
+      <p class="chain-totals">New lending target <strong>40% Morpho</strong> · <strong>60% Aave</strong></p>
+      <div class="diagram-container" role="region" aria-label="Rebalance and callback recovery diagram" tabindex="0">
+        <svg class="recovery-svg" viewBox="0 0 960 272" role="img" aria-labelledby="worked-recovery-title worked-recovery-desc">
+          <title id="worked-recovery-title">Recovery after the rebalance callback fails</title>
+          <desc id="worked-recovery-desc">The Base station redeems and burns 1,012 USDC. When the callback fails, the aggregator marks the transfer as pending. A keeper reads queue instruction 42 and station state, resumes the original mint to Arbitrum, and relays verified evidence of the Aave deposit so Terra can confirm the operation once.</desc>
+          <defs>
+            <marker id="worked-recovery-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0 0 L10 5 L0 10 Z" fill="#28654f"/>
+            </marker>
+          </defs>
+          <path class="connector" d="M224 60 H256"/>
+          <path class="connector" d="M464 60 H496"/>
+          <path class="connector" d="M704 60 H736"/>
+          <path class="connector async" d="M360 112 V156"/>
+          <path class="connector async" d="M464 202 H496"/>
+          <path class="connector async" d="M600 156 V112"/>
+          <rect class="node" x="16" y="20" width="208" height="92" rx="8"/>
+          <rect class="node" x="256" y="20" width="208" height="92" rx="8"/>
+          <rect class="node" x="496" y="20" width="208" height="92" rx="8"/>
+          <rect class="node focal" x="736" y="20" width="208" height="92" rx="8"/>
+          <text class="label" x="32" y="49">Base station</text>
+          <text class="detail" x="32" y="74">Checks grant and redeems</text>
+          <text class="detail" x="32" y="95">1,012 USDC from Morpho</text>
+          <text class="label" x="272" y="49">CCTP transfer</text>
+          <text class="detail" x="272" y="74">Burn on Base</text>
+          <text class="detail" x="272" y="95">Mint on Arbitrum</text>
+          <text class="label" x="512" y="49">Arbitrum station</text>
+          <text class="detail" x="512" y="74">Matches the mint and</text>
+          <text class="detail" x="512" y="95">supplies Aave once</text>
+          <text class="label" x="752" y="49">Terra confirms</text>
+          <text class="detail" x="752" y="74">Verifies the Aave receipt</text>
+          <text class="detail" x="752" y="95">via callback or evidence</text>
+          <rect class="interruption" x="256" y="156" width="208" height="92" rx="8"/>
+          <text class="label" x="272" y="185">Callback fails</text>
+          <text class="detail" x="272" y="210">Burn verified on Base</text>
+          <text class="detail" x="272" y="231">1,012 USDC in transit</text>
+          <rect class="node" x="496" y="156" width="208" height="92" rx="8"/>
+          <text class="label" x="512" y="185">Keeper resumes</text>
+          <text class="detail" x="512" y="210">Reads queue 42 and station</text>
+          <text class="detail" x="512" y="231">state. Resumes same mint.</text>
+        </svg>
+      </div>
+      <div class="diagram-mobile">
+        <ol role="list" aria-label="Rebalance and callback recovery">
+          <li><strong>Base station</strong>Checks the grant and redeems 1,012 USDC from Morpho. The CCTP burn starts the transfer to Arbitrum.</li>
+          <li class="callback-wait"><strong>Callback fails after the burn</strong>The verified amount stays in transit. The keeper uses queue instruction 42 and station state to resume the original mint.</li>
+          <li><strong>Arbitrum station</strong>Matches the mint and supplies Aave once.</li>
+          <li><strong>Terra confirms</strong>Accepts the retried callback or equivalent verified evidence of the Aave deposit.</li>
+        </ol>
+      </div>
+    </div>
+    <figcaption id="worked-figure-caption">The inner percentages apply to each category. The recovery path continues the same operation after the burn. The aggregator shows the transfer as pending until the destination evidence is verified. <span class="scroll-hint">Scroll each diagram horizontally to see the full flow.</span></figcaption>
+  </figure>
+  <p>Only the 2,400 already held as cash on Terra can fund a local withdrawal immediately. LP positions have their own price, pool and exit-liquidity risk.</p>
+  <ol class="prose-list">
+    <li><strong>Deposit and authorize.</strong> The Terra account receives the registered token. The user signs the nested targets and a grant for an approved keeper. The secure queue records commitment <code>41</code> to the signed mandate and its funding plan. The keeper must present matching authorization and operate within the grant. The queue establishes which instruction was recorded. The Terra deposit transaction establishes when the funds arrived.</li>
+    <li><strong>Fund the stations.</strong> Of the 10,000, move 4,000 to Base and 2,600 to Arbitrum through the proposed Injective IBC and CCTP routes. Keep 3,400 on Terra. Each station directs funds to the approved lending position, LP pool or reserve for that account. The aggregator reconciles the Terra debits, destination receipts and resulting positions. An arrived transfer is a cash balance until evidence confirms the lending deposit or LP position.</li>
+    <li><strong>Rebalance within lending.</strong> Morpho grows from 3,000 to 3,020. Aave remains at 2,000, giving 5,020 in the lending category. The user keeps the overall 50/30/20 targets and changes the lending split to 40% Morpho and 60% Aave. A small drift band leaves the other categories alone. Instruction <code>42</code> authorizes moving 1,012 from Base to Arbitrum, targeting 2,008 at Morpho and 3,012 at Aave. The Base station validates the grant and its limits, redeems 1,012 and burns that amount for CCTP delivery to the Arbitrum station.</li>
+    <li><strong>The status callback to Terra fails after the burn.</strong> The aggregator reports 1,012 in transit once it verifies the redemption and burn, with only 4,008 still deployed in lending. A replacement keeper reads instruction <code>42</code> and the station’s stored operation status, resumes the original CCTP mint and matches the new funds on Arbitrum. The Arbitrum station can supply Aave once the approved assets are confirmed locally. The keeper retries the status message or submits equivalent evidence through the configured verifier. Terra only confirms the completed rebalance when it can verify the destination position. The operation ID and per-step consumption checks prevent a second redemption, burn, lending deposit or refund.</li>
+    <li><strong>Withdraw 500 on Terra.</strong> The user signs instruction <code>43</code>. The Terra account verifies the authorization and pays 500 from the 2,400 already held on Terra. The keeper’s rebalance grant gives it no power to redirect the payout. The remaining 9,520 comprises 5,020 in lending, 2,500 in liquid reserves (1,900 on Terra and 600 on Arbitrum), and 2,000 in LP positions. This payout needs no cross-chain transfer. A payout larger than available Terra cash would require a separately authorized return or redemption and remain queued until the funds arrive.</li>
+  </ol>
+  <div class="table-wrap ledger" role="region" aria-label="Worked example portfolio ledger in USDC equivalent" tabindex="0">
+  <table>
+    <thead><tr><th scope="col">Confirmed state</th><th scope="col">Lending</th><th scope="col">Liquid</th><th scope="col">DEX LP</th><th scope="col">In transit</th><th scope="col">Total</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Deposit accepted</th><td>0</td><td>10,000</td><td>0</td><td>0</td><td>10,000</td></tr>
+      <tr><th scope="row">Allocations confirmed</th><td>5,000</td><td>3,000</td><td>2,000</td><td>0</td><td>10,000</td></tr>
+      <tr><th scope="row">After hypothetical gain</th><td>5,020</td><td>3,000</td><td>2,000</td><td>0</td><td>10,020</td></tr>
+      <tr><th scope="row">Burn verified, callback failed</th><td>4,008</td><td>3,000</td><td>2,000</td><td>1,012</td><td>10,020</td></tr>
+      <tr><th scope="row">Aave deposit verified</th><td>5,020</td><td>3,000</td><td>2,000</td><td>0</td><td>10,020</td></tr>
+      <tr><th scope="row">500 paid to the user</th><td>5,020</td><td>2,500</td><td>2,000</td><td>0</td><td>9,520</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Amounts in the ledger are USDC equivalents. “Liquid” includes undeployed cash and reserves on all chains. The pending transfer is carried at its expected recoverable value and cannot fund a payout. Any withdrawal through Terra depends on cash available on Terra.</p>
+  <h3>When to retry and when to wait</h3>
+  <p>If the <em>original command</em> fails before execution, a worker checks destination state and can retry the same valid instruction under the route’s retry rules. If the command expires, resolving it requires evidence that excludes a late execution. If the burn is already final and the attestation or mint is delayed, the operation remains pending and the worker resumes that same mint. If it mints and the lending deposit fails, the aggregator shows station cash awaiting an authorized action. A provider outage or venue closure can trigger a user-approved cash fallback. The grant cannot silently substitute a different venue. <span class="sources"><a href="https://docs.axelar.dev/gmp/track-and-recover/transaction-states">Axelar message states</a> · <a href="https://docs.axelar.dev/gmp/track-and-recover/debug-failed-execution">Axelar recovery</a> · <a href="https://developers.circle.com/cctp/references/technical-guide">Circle CCTP technical guide</a></span></p>
+  <p>The <a href="terra-defi-infrastructure.html">companion infrastructure brief</a> develops the ordered log, aggregator and receipt interfaces as reusable services for DeFi applications.</p>
+</section>
+<section id="privacy" aria-labelledby="privacy-heading">
+  <h2 id="privacy-heading">What privacy can coexist with screening?</h2>
+  <p>Start with private quotes and private account data. Send RFQs only to necessary parties, avoid customer identities and full portfolios in on-chain messages, encrypt sensitive records, and define access and retention with the operator. Publish fund-level exposure and results while keeping off-chain user profiles private. Use scoped audit receipts that reveal the information needed for a specific case. On-chain deposits, withdrawals, amounts and timings may still let observers link activity.</p>
+  <p>Screen under a policy owned by an identified operator and reviewed for each jurisdiction. Validate payer and recipient information where required at intake and before fund release, including when policy or sanctions status changes during settlement. Use current OFAC list data alongside the other information required by the operator’s risk and legal assessment. Address matches and analytics alerts need a review process, applicable blocking or rejection treatment, recordkeeping, and a clear user status. Decide in advance what happens when a vendor is unavailable or when an alert appears after funds have moved. Never put names, case files or raw screening evidence into the public log. Dealers, custody, money transmission, pooled investment and advisory obligations depend on actual roles and launch jurisdictions. Have counsel review the split before live custody or public offering. <span class="sources"><a href="https://ofac.treasury.gov/media/913571/download?inline=+Notice">OFAC virtual-currency guidance</a> · <a href="https://ofac.treasury.gov/faqs/5">OFAC match guidance</a> · <a href="https://www.fincen.gov/resources/statutes-regulations/guidance/application-fincens-regulations-certain-business-models">FinCEN business-model guidance</a> · <a href="https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/transactions-involving-crypto-assets">SEC crypto-asset guidance</a></span></p>
+  <p>Later, eligible users could prove they hold an unexpired, non-revoked credential issued under a specified policy, with transaction-level disclosures to parties entitled to see them. A proof is only as strong as the issuer’s checks and the information it establishes. Design for revocation, false positives and issuer outages. Privacy Pools research offers a precedent for association proofs. NEAR’s Confidential Intents is a separate market precedent for demand to shield execution details. Pilot private quoting before adding shielded balances and evaluate the extra trust, recovery and legal requirements before adoption. <span class="sources"><a href="https://privacypools.com/whitepaper.pdf">Privacy Pools paper</a> · <a href="https://near.org/blog/announcing-general-availability-of-confidential-intents">NEAR Confidential Intents</a></span></p>
+</section>
+<section id="safety" aria-labelledby="safety-heading">
+  <h2 id="safety-heading">How would user funds be protected?</h2>
+  <ul class="prose-list">
+    <li><strong>Bind the authorization.</strong> Sign origin and destination domains, assets and limits, recipient, expiry, nonce, fee and recovery destination or rule. Contracts verify the exact order, registered remote sender and receipt type. Reject duplicated and stale messages. Make refunds and payouts mutually exclusive, including delayed-fill and chain-reorg scenarios.</li>
+    <li><strong>Limit the blast radius.</strong> Use separate contracts or constrained subaccounts per fund or mandate and separate solver, treasury and operator assets. Set deposit, outbound and in-flight limits by route, chain, adapter and strategy. Start with unlevered lending and a liquid buffer. Disable arbitrary calls and broad approvals. A guardian may halt new risk or lower caps. Raising caps, changing verifiers or upgrading custody needs an independent quorum, a timelock where practical, and public change records. <span class="sources"><a href="https://docs.morpho.org/curate/concepts/roles/">Morpho role separation</a></span></li>
+    <li><strong>Account for what can leave today.</strong> Mint shares only against confirmed, eligible deposits at a defined valuation. Reconcile each transfer from debited to final, recoverable or impaired, with a single owner and no double counting. Report NAV separately from available cash. Treat redemption as requested, claimable and paid, with published queue priority, valuation cutoff and pro rata loss or delay rules. Pause price-sensitive transitions when valuation fails and keep supported safe exits available. <span class="sources"><a href="https://eips.ethereum.org/EIPS/eip-7540">ERC-7540 asynchronous vault lifecycle</a> · <a href="https://docs.morpho.org/curate/concepts/liquidity/">Morpho liquidity curation</a></span></li>
+    <li><strong>Define exits when infrastructure fails.</strong> Test IBC timeouts, CCTP attestation or mint delay, missing gas, stalled GMP, chain halts, stablecoin depeg or freeze and vault illiquidity. Deploy an exit procedure that works without the main UI and state whether Terra finality is required. A Terra-halt fallback needs an authenticated ownership checkpoint, explicit activation, controls against duplicate claims and a reconciliation plan when Terra returns. Keep custody limited until the fallback works. Issuers and remote protocols can still delay or block access, and realized losses reduce claims. <span class="sources"><a href="https://docs.axelar.dev/gmp/track-and-recover/debug-failed-execution">Axelar recovery guidance</a> · <a href="https://www.circle.com/legal/usdc-terms">Circle’s USDC terms</a></span></li>
+    <li><strong>Prove the controls before scaling.</strong> Use independent audits and review the deployed configuration as well as the code. Run reconciliation and withdrawal drills with failed transfers, replayed receipts, stale data, compromised keys and unattended operator scenarios. Publish admin roles, route caps, liquid reserves, outstanding withdrawals and material incidents. State how loss is allocated and which cover, if any, applies.</li>
+  </ul>
+</section>
+<section id="terra" aria-labelledby="terra-heading">
+  <h2 id="terra-heading">How Terra would benefit</h2>
+  <p><strong>The chain earns a role if decisions and settlement live there.</strong> Terra-hosted deposits, allocation changes, receipts that update ownership, redemptions and optional intent settlement create native transactions. They can pay LUNA gas even if a sponsor pays it for the user. App fees go wherever contracts send them. A treasury share or community reinvestment requires a published fee split and governance authorization. Local LPs benefit only from routes that actually use Terra markets. Remote gas, DEX fees and strategy revenue generally accrue on those chains or to their service providers.</p>
+  <p><strong>The Terra Liquidity Alliance can help with local execution.</strong> Eris describes a gauge system that directs Terra staking rewards toward liquidity provision and can support chain-owned LP positions. A pilot could seek time-limited support for one demonstrated Terra funding or exit pair, such as LUNA/USDC.inj if a venue and pool qualify. Measure depth and price impact at a specified trade size, volume attributable to the pilot, subsidy per incremental dollar of volume, and depth retained after support ends. Confirm the live gauge, asset denomination, authority and spend before asking holders to fund it. Use public criteria, disclose conflicts and separate the people proposing incentives from those approving spend and accepting results. TLA rewards belong outside the return users are told to expect and outside any promise of redemption liquidity. <span class="sources"><a href="https://docs.erisprotocol.com/products/liquidity-hub/">Eris Alliance Liquidity Hub</a> · <a href="https://alliance-docs.terra.money/alliance/">Terra Alliance module</a> · <a href="https://theadao.com/tla-stats.html">Public TLA gauge tracker</a></span></p>
+  <p><strong>Track dollars that Terra retains.</strong> As an illustration, $10 million of monthly flow at an 8 basis-point app fee yields $8,000 gross. If variable operating costs average 3 basis points of volume, $5,000 remains before fixed costs and incentives. Show native gas paid, protocol revenue net of routing costs and subsidies, active repeat Terra accounts, liquidity added to Terra, and what local venues earn. Publish remote-only flow separately. If most activity and fees stay remote and users seldom use their Terra account, the case for Terra subsidy weakens.</p>
+</section>
+<section id="pilot" aria-labelledby="pilot-heading">
+  <h2 id="pilot-heading">Who should go first?</h2>
+  <div class="table-wrap" role="region" aria-label="Portfolio launch audiences" tabindex="0">
+  <table>
+    <thead><tr><th scope="col">Audience</th><th scope="col">Why they might use it</th><th scope="col">What the product must earn</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Screened self-directed individuals</th><td>A simple portfolio spread across a few strategies, automatic compounding, visible withdrawals and privacy around personal data.</td><td>Competitive small-ticket net results after gas, excellent recovery and support, clear risk and fee disclosures, and a lawful retail distribution model.</td></tr>
+      <tr><th scope="row">Ecosystem treasuries and professional users</th><td>Documented mandates, signer permissions, exposure caps, auditable records and reliable exits across chains. Larger tickets may absorb fixed execution costs more easily.</td><td>Agreed custody, policy and reporting with signed responsibilities. Use segregated mandates, cautious limits, independent approval for any public treasury and no requirement for a participant to buy LUNA.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Recruit one Terra wallet or venue and one independent treasury or professional partner. Use the treasury pilot to get agreement on reporting, recovery and actual operating costs. In parallel, test the retail allocation experience with simulated balances and testnet flows. Bring retail custody forward only if support, unit economics and distribution requirements hold up.</p>
+  <ol class="prose-list">
+    <li><strong>Prove the corridor.</strong> Run small two-way Terra–Injective–Base transfers and reproduce mint, denomination, fees, failure recovery and finality from receipts. Compare real quotes across available providers at the same sizes and times. Record median and tail completion time, all-in cost, fill rate, and how much cash each solver needs.</li>
+    <li><strong>Prove the mandate.</strong> Start a capped two-sleeve pilot with one unlevered lending venue and one liquid reserve. Exercise a full redemption and an incident while withdrawals are queued. Demonstrate that independent reconciliation can explain every balance, including transit and impairment, and that one compromised operator cannot drain the mandate.</li>
+    <li><strong>Prove the reason to expand.</strong> Set targets with partners for repeat use, fill and recovery time, net execution cost and Terra value retained before funding the pilot. Add a second venue or chain only if it improves these outcomes or reduces a measured concentration risk. Bring settlement in-house only if the measured gain exceeds verifier, security and operating costs.</li>
+  </ol>
+  <h3>Questions to settle with integration partners</h3>
+  <p>Who owns eligibility, incidents, liquidity and remote accounting? What is the max loss budget per route and who can lower it? How will users export tax lots and fees? Who earns rebates, positive slippage and vault revenue? What happens when IBC clients expire, an issuer ends support, a vault curator changes policy, or the sole wallet partner leaves? Can users move their positions or close them with a public tool when the service winds down?</p>
+  <p>Compare the pilot against a wallet that already routes swaps and offers a single-chain vault. That simpler product wins if it delivers equivalent outcomes with lower risk or cost, or if Terra users and partners have little reason to maintain a Terra account. The first evidence worth collecting is whether partners will bring repeat flow and whether those users can exit reliably under stress.</p>
+</section>
+</article>
+</main>
+</body>
+</html>
